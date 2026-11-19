@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-19",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "plumber",
+      "pos": "n.",
+      "phonetic": "/ˈplʌmər/",
+      "meaning": "水管工；水暖工",
+      "enExample": "The plumber said the pipe under the sink would need replacing before the weekend.",
+      "zhExample": "水管工说水槽下面的管子得在周末前换掉。",
+      "note": "plumb 原意是「铅」（拉丁语 plumbum，化学符号 Pb 就来自它）。早年水管用铅做，所以管水的人叫 plumber。注意 b 不发音，读 /ˈplʌmər/，别说成 plum-ber。同类：electrician 电工、carpenter 木工。"
+    },
+    {
+      "word": "leak",
+      "pos": "v. / n.",
+      "phonetic": "/liːk/",
+      "meaning": "漏水、渗漏；泄露（信息）；漏洞",
+      "enExample": "Water started to leak through the ceiling, so we put a bucket underneath and called the landlord.",
+      "zhExample": "天花板开始渗水，我们放了个桶接着，然后给房东打了电话。",
+      "note": "一个词管两个世界：物理上漏水，信息上泄密（a leak inside the team 指内部有人走漏消息）。三个必会搭配：leak out（泄露出去）、plug a leak（堵漏，引申为止损）、a gas leak（燃气泄漏）。"
+    },
+    {
+      "word": "damp",
+      "pos": "adj. / n.",
+      "phonetic": "/dæmp/",
+      "meaning": "潮湿的（阴冷、让人不舒服的那种湿）；湿气",
+      "enExample": "The bedroom feels damp every morning, which is why we bought a dehumidifier.",
+      "zhExample": "卧室每天早上都潮乎乎的，所以我们买了台除湿机。",
+      "note": "和 wet 差一个层次：wet 是湿透了，damp 是阴冷发潮、黏在身上那种不舒服。所以墙角的霉斑叫 damp patches，屋里的味道叫 a damp smell。名词 damp 就是「湿气」。"
+    },
+    {
+      "word": "ventilation",
+      "pos": "n.",
+      "phonetic": "/ˌventɪˈleɪʃn/",
+      "meaning": "通风；通风设备",
+      "enExample": "The kitchen has poor ventilation, so the whole flat smells of cooking oil after dinner.",
+      "zhExample": "厨房通风很差，所以晚饭后整个屋子都是油烟味。",
+      "note": "vent（通风口）+ -ilation（名词后缀）→ 通风。重音在 LA：vent-i-LA-tion，会读就会拼。报修高频说法：poor ventilation（通风不良）、a ventilation fan（排风扇）、check the ventilation（检查通风）。"
+    },
+    {
+      "word": "snag",
+      "pos": "n. / v.",
+      "phonetic": "/snæɡ/",
+      "meaning": "小故障、小麻烦；（被）挂住、钩破",
+      "enExample": "There was one snag with the repair: the replacement part would not arrive until Monday.",
+      "zhExample": "这次维修有个小问题：替换零件要到周一才到。",
+      "note": "比 problem 轻得多，专指「小磕绊」，语气很随意。动词画面感强：衣服被钉子 snag 住。商务口语里 hit a snag = 遇到小阻碍，比说 have a problem 地道得多。"
+    }
+  ],
+  "essay": {
+    "title": "给予中，我们收获的",
+    "author": "佚名",
+    "paragraphs": [],
+    "grammar": [
+      {
+        "point": "1. 省略关系代词的定语从句",
+        "example": "",
+        "note": "讲解：we hear 是修饰 the first small voice 的定语从句。关系代词 that 在从句中作及物动词 hear 的宾语；当先行词被序数词 first 修饰时，通常用 that 引导，而它作宾语时又可省略。文中 the message (that/which) you have been putting off 也是同类省略。补全后为 the first small voice that we hear。"
+      },
+      {
+        "point": "2. instead of + 动名词被动式 + 比较级",
+        "example": "",
+        "note": "讲解：instead of 是介词短语，后面只能接名词/动名词，故用 being depleted——这是动名词的被动式（be + 过去分词 → being + 过去分词），表示\"被耗尽\"。more whole 是比较级：whole 通常以 more 构成比较级；副词 strangely 修饰整个比较，传达\"出乎意料地更完整\"的语气。"
+      },
+      {
+        "point": "3. what 引导名词性从句作主语",
+        "example": "",
+        "note": "讲解：What returns 是 what 引导的主语从句，what 在从句中本身作主语，意为\"……的事物\"。全句是\"主—系—表\"结构：What returns（主语）+ is（系动词）+ connection（表语）。破折号后的 a warmth 是 connection 的同位语，that has no invoice… 又是修饰 warmth 的定语从句。可译为\"回流的是联结\"。"
+      },
+      {
+        "point": "4. not…but… 并列 + when 表语从句 + 最高级",
+        "example": "",
+        "note": "讲解：richest 是 rich 的最高级作表语。not when… but when… 是两个并列的 when 从句，补充说明\"在何时最富有\"，功能上相当于表语从句；not…but… 意为\"不是……而是……\"，形成鲜明对照。hold the most（握得最多）与 hands are open（双手张开）更进一步构成意象上的对比，收束全文主旨。"
+      }
+    ]
+  }
+}
