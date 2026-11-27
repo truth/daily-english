@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-22",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "stain",
+      "pos": "n. / v.",
+      "phonetic": "/steɪn/",
+      "meaning": "污渍、污点；染色、弄脏",
+      "enExample": "Red wine leaves a stubborn stain on the tablecloth, so wipe it up as soon as possible.",
+      "zhExample": "红酒会在桌布上留下顽固的污渍，所以要尽快把它擦掉。",
+      "note": "与 rain、train 押韵，好记。高频搭配：a coffee stain（咖啡渍）、remove a stain（去污）、be stained with（被弄脏）。近义词 spot 偏指小斑点，stain 更强调渗进去、难洗掉。"
+    },
+    {
+      "word": "sweep",
+      "pos": "v. / n.",
+      "phonetic": "/swiːp/",
+      "meaning": "扫、打扫；（视线等）掠过；扫视",
+      "enExample": "Please sweep the kitchen floor before the guests arrive; there are crumbs everywhere.",
+      "zhExample": "客人来之前请把厨房地板扫一下，到处都是碎屑。",
+      "note": "不规则动词：sweep - swept - swept，过去式别写成 sweeped。最常用搭配 sweep the floor（扫地）。引申用法也地道：a sweeping change（大变革）、The camera swept across the hall（镜头扫过大厅）。"
+    },
+    {
+      "word": "spare",
+      "pos": "adj. / v.",
+      "phonetic": "/sper/",
+      "meaning": "备用的、多余的；匀出、抽出（时间）",
+      "enExample": "Keep a spare phone charger in your bag so you are never stuck with a dead battery.",
+      "zhExample": "包里放一个备用充电器，这样手机没电时就不至于卡住。",
+      "note": "生活高频名词组合：a spare key（备用钥匙）、a spare tire（备胎）、spare time（空余时间）。动词也很实用：Can you spare me five minutes?（能匀我五分钟吗？）、spare no effort（不遗余力）。"
+    },
+    {
+      "word": "thermos",
+      "pos": "n.",
+      "phonetic": "/ˈθɜːrməs/",
+      "meaning": "保温杯；保温瓶",
+      "enExample": "Fill the thermos with hot water before you head out; it will stay warm all morning.",
+      "zhExample": "出门前把保温杯灌满热水，它能保温一整个上午。",
+      "note": "原本是德国品牌名，就像可乐成了品类名一样，thermos 在日常英语里就是保温杯的通称。高频说法：a thermos of coffee（一保温杯咖啡）、an insulated bottle（隔热水瓶，更书面的说法）。"
+    },
+    {
+      "word": "flashlight",
+      "pos": "n.",
+      "phonetic": "/ˈflæʃlaɪt/",
+      "meaning": "手电筒",
+      "enExample": "The power went out during the storm, so we found the flashlight in the drawer.",
+      "zhExample": "暴风雨时停电了，我们在抽屉里找到了手电筒。",
+      "note": "flash（闪光）+ light（灯）＝手电筒，拆开就能记住。注意英式英语叫 torch（也是火把的意思），美式用 flashlight。应急三件套顺便记了：flashlight / candles / batteries。"
+    }
+  ],
+  "essay": {
+    "title": "我们随身携带的图书馆",
+    "author": "佚名",
+    "paragraphs": [],
+    "grammar": [
+      {
+        "point": "1. what 引导主语从句（主—系—表结构）",
+        "example": "",
+        "note": "讲解：what 引导的是主语从句，本身在从句中充当成分：第一句 What stays 中 what 作主语（\"留下来的东西\"）；第二句 What we choose to revisit 中 what 作 revisit 的宾语（\"我们选择重温的东西\"）。两句都是\"主—系—表\"：What stays + is + particular；What we choose to revisit + becomes + the furniture。注意 what 从句整体作主语时谓语用单数（is / becomes）。第二句中的 quietly 是插入的副词，修饰整句语气，可提到句首或删去而不改变语法。"
+      },
+      {
+        "point": "2. what 引导宾语从句 + not 对比并列",
+        "example": "",
+        "note": "讲解：动词 shows 后接两个并列的 what 宾语从句：what happened（发生了什么，what 作主语）与 what it felt like（感觉如何，what 作 like 的宾语）。not 否定第二个从句，构成\"是 A，不是 B\"的强对比，是英语中极常用的收束式表达。类似结构：It tells you what is true, not what is comfortable. 注意 feel like 中的 like 是介词，不可省略。"
+      },
+      {
+        "point": "3. 省略关系代词的定语从句 + rather than 并列 + 插入语",
+        "example": "",
+        "note": "讲解：(that) we love 是修饰 The people 的定语从句；关系代词 that/whom 在从句中作 love 的宾语，因此可以省略。in the end 是插入语（\"说到底\"），用逗号隔开，删去不影响句子完整。be made of A rather than B 中 rather than 连接两个并列名词短语，意为\"是 A 而非 B\"，rather than 后的成分与前面保持形式对等（these unguarded moments ↔ their finest achievements）。"
+      },
+      {
+        "point": "4. 不定式作主语 + which 宾语从句 + be worth doing",
+        "example": "",
+        "note": "讲解：第一句主语是动词不定式 To remember gently，表语也是不定式 to lie / to decide——不定式作主表语时前后形式对称；分号连接两个独立分句，it 回指前面的不定式短语。which chair we will sit in 是 decide 的宾语从句，which chair 作 sit in 的宾语，介词 in 保留在从句末尾（口语与书面语均可）。第二句 worth keeping 是\"形容词 + 动名词\"结构：动名词用主动形式表达被动含义（\"值得被保留\"），不能写成 worth being kept。"
+      }
+    ]
+  }
+}

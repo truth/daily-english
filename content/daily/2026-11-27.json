@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-27",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "schedule",
+      "pos": "n. / v.",
+      "phonetic": "/ˈskedʒuːl/",
+      "meaning": "日程表；时间表；安排、排定",
+      "enExample": "Let's schedule the team meeting for Tuesday afternoon and send out the invite in advance.",
+      "zhExample": "咱们把团队会议定在周二下午，并提前把邀请发出去。",
+      "note": "美式读 SKED-jool，英式读 SHED-yool，两种都对。职场高频搭配：on schedule（按时）、behind schedule（延期）、ahead of schedule（提前）。作动词时 schedule a meeting 就是安排会议。"
+    },
+    {
+      "word": "brief",
+      "pos": "adj. / v. / n.",
+      "phonetic": "/briːf/",
+      "meaning": "简短的；简要介绍；简报",
+      "enExample": "Could you give me a brief update on the project before I join the client call?",
+      "zhExample": "在我参加客户电话会之前，你能简要跟我说一下项目进展吗？",
+      "note": "短小精悍的词：a brief meeting（短会）、in brief（简言之）。动词用法很职场：brief someone on something（向某人简要介绍某事）。名词 a brief 指简报或任务简介，法律语境里指案卷摘要。"
+    },
+    {
+      "word": "assign",
+      "pos": "v.",
+      "phonetic": "/əˈsaɪn/",
+      "meaning": "分配、指派（任务）；指定",
+      "enExample": "The manager will assign the tasks to each team member at the start of the sprint.",
+      "zhExample": "经理会在冲刺开始时把任务分配给每位团队成员。",
+      "note": "a（向）+ sign（标记）→ 给人打上标记、分派任务。两种语序都对：assign something to someone 或 assign someone something。名词是 assignment（任务/作业），职场和学校都常用。"
+    },
+    {
+      "word": "minutes",
+      "pos": "n.",
+      "phonetic": "/ˈmɪnɪts/",
+      "meaning": "会议纪要；会议记录（复数名词）",
+      "enExample": "Someone needs to take the minutes so we can check what was decided in the meeting later.",
+      "zhExample": "得有人做会议纪要，这样我们之后能核对会上定了什么。",
+      "note": "注意这里是复数名词，指会议记录，不是分钟。固定说法：take the minutes（做记录）、approve the minutes（通过纪要）。重音在前，读 MIN-its；别和 minute（一分钟）的发音弄混。"
+    },
+    {
+      "word": "recap",
+      "pos": "v. / n.",
+      "phonetic": "/ˈriːkæp/",
+      "meaning": "回顾、总结要点；扼要重述",
+      "enExample": "Let's recap the main points before we close the meeting and send the follow-up email.",
+      "zhExample": "散会和发跟进邮件之前，我们先把要点回顾一遍。",
+      "note": "re（再）+ cap（概括）→ 再概括一次。现代职场邮件里很常见：a quick recap（简单回顾）、to recap（总结一下）。比 summarize 更口语、更干脆，是会议收尾的高频词。"
+    }
+  ],
+  "essay": {
+    "title": "暮色：什么都不索取的一小时",
+    "author": "佚名",
+    "paragraphs": [],
+    "grammar": [
+      {
+        "point": "1. 三个并列 what 宾语从句 + leave + 宾语 + 过去分词宾补",
+        "example": "",
+        "note": "讲解：review 后接三个由 what 引导的宾语从句并列，what 在各自从句中分别作 did 的宾语、left 的宾语和 demand 的宾语，三者结构对称，形成\"做了的／没做的／将要来的\"三段式排比。第二个从句中 leave + 宾语 + undone 是 leave 复合宾语结构，过去分词 undone 作宾语补足语，表示\"使……处于未完成的状态\"（同类：leave the door open / leave the work unfinished）。"
+      },
+      {
+        "point": "2. that 定语从句 + 并列谓语 + 冒号引出直接引语",
+        "example": "",
+        "note": "讲解：that asks for no report 是修饰 the one hour 的限制性定语从句，that 在从句中作主语，不可省略（先行词被 the one 强调，关系词多用 that）。第二句主语 It 后面是三个并列谓语动词 arrives, lays, and says，共用同一主语，节奏紧凑，把暮色写成了一个 action 连续的动作主体。冒号后 you may stop now 是直接引语，省去了引号和 that，读起来更像一句耳语。"
+      },
+      {
+        "point": "3. why 表语从句 + without + 动名词 + as 引导的方式状语从句",
+        "example": "",
+        "note": "讲解：why we step outside... 是 why 引导的表语从句，置于 is 之后说明原因（对比：That is because... 后接具体原因）。without deciding to 中 to 后面省略了 step outside，避免重复——不定式符号 to 可单独保留指代前文动作。watching the light leave 是现在分词短语作伴随状语，其中 watch + 宾语 + 动词原形（watch the light leave）强调整个过程。as we have a thousand times before 是 as 引导的方式状语从句，have 后省略 watched the light leave，用现在完成时表示\"此前已有上千次\"。"
+      },
+      {
+        "point": "4. 省略关系代词的定语从句 + be allowed to do 被动 + 并列 that 宾语从句",
+        "example": "",
+        "note": "讲解：the day (that) it actually was 中关系代词在定语从句里作表语，可以省略；主句 Let the day be... 是 let + 宾语 + 省略 to 的不定式（宾补）结构。remind you that... and that... 后接两个由 that 引导的并列宾语从句，第二个 that 不可省略（并列宾从保留连词更清晰）。were allowed to be tired 是 be allowed to do 的被动结构，主语 you 是\"被允许\"的对象；until morning 是时间状语，呼应前文\"明天可以等到早晨再说\"。"
+      }
+    ]
+  }
+}

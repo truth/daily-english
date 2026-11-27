@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-21",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "recipe",
+      "pos": "n.",
+      "phonetic": "/ˈresəpi/",
+      "meaning": "食谱；配方；（做成某事的）方法、诀窍",
+      "enExample": "I followed the recipe step by step, but the soup still came out far too salty.",
+      "zhExample": "我一步步照着食谱做，可汤还是咸得厉害。",
+      "note": "读音是坑：三音节 RE-ci-pe，不是 re-CIPE，结尾 pe 读 /pi/ 轻音。引申义极常用 —— a recipe for disaster（注定出事的做法）、a recipe for success（成功的配方）。"
+    },
+    {
+      "word": "symptom",
+      "pos": "n.",
+      "phonetic": "/ˈsɪmptəm/",
+      "meaning": "症状；征兆、迹象",
+      "enExample": "A dry cough is the most common symptom, and it usually clears up within a week.",
+      "zhExample": "干咳是最常见的症状，通常一周内就会好转。",
+      "note": "p 不发音，读 SIM-tum；别和 symp-tom 拆开念。医学上指症状，社会话题里指征兆：a symptom of a deeper problem（更深层问题的征兆）。近义：sign 偏可见的迹象，symptom 偏身体或病灶发出的信号。"
+    },
+    {
+      "word": "agenda",
+      "pos": "n.",
+      "phonetic": "/əˈdʒendə/",
+      "meaning": "议程；议事日程；（个人隐藏的）目的、盘算",
+      "enExample": "The agenda for tomorrow's meeting has five items, and yours is the third one.",
+      "zhExample": "明天会议的议程有五项，你那一项排在第三。",
+      "note": "拉丁语 agenda 本是「该做的事」的复数，所以拼写带 a 结尾。职场三连：set the agenda（定议程）、on the agenda（在议程上/在计划中）、hidden agenda（不可告人的目的）——最后这个在会议桌上很致命。"
+    },
+    {
+      "word": "revise",
+      "pos": "v.",
+      "phonetic": "/rɪˈvaɪz/",
+      "meaning": "修改、修订（文稿、方案）；英式英语里还指复习",
+      "enExample": "The client asked us to revise the proposal and send it back before Friday.",
+      "zhExample": "客户要我们修改方案，周五前发回去。",
+      "note": "re（再）+ vise（看）→ 再看一遍 → 修改。重音在后：re-VISE。英式 revise for an exam = 复习考试，美式更常说 study for。名词是 revision。和 edit 的区别：revise 是改动内容，edit 是润色文字。"
+    },
+    {
+      "word": "confirm",
+      "pos": "v.",
+      "phonetic": "/kənˈfɜːrm/",
+      "meaning": "确认；证实；使（安排、座位等）生效",
+      "enExample": "Please confirm your booking by email at least twenty-four hours in advance.",
+      "zhExample": "请至少提前二十四小时用邮件确认你的预订。",
+      "note": "con（完全）+ firm（牢固）→ 把事坐实。邮件高频句：Just to confirm...（确认一下……）、Please confirm receipt（请确认收到）。读音注意：第二个音节重读，m 前的 r 要卷，/kən-FIRM/，不是 CON-firm。"
+    }
+  ],
+  "essay": null
+}

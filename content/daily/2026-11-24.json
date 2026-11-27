@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-24",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "drawer",
+      "pos": "n.",
+      "phonetic": "/drɔːr/",
+      "meaning": "抽屉",
+      "enExample": "Could you check the bottom drawer of the desk? I think I left the contract there.",
+      "zhExample": "你能看一下书桌最下面那个抽屉吗？我好像把合同落在那里了。",
+      "note": "draw（拉）+ er ＝ 可以拉出来的一格，就是抽屉。注意发音只读一个音节 /drɔːr/，r 前的 w 不发音，别念成 draw-er。常见搭配：top drawer（最上层抽屉）、a chest of drawers（五斗柜）。"
+    },
+    {
+      "word": "faucet",
+      "pos": "n.",
+      "phonetic": "/ˈfɔːsɪt/",
+      "meaning": "（美）水龙头",
+      "enExample": "The faucet in the kitchen has been dripping all night, so I need to tighten it or call a plumber.",
+      "zhExample": "厨房的水龙头滴了一整夜，我得把它拧紧，或者叫个水管工来。",
+      "note": "美式说 faucet，英式说 tap，同一个东西两种叫法。turn on the faucet 是开水，turn off 是关水。和 exercise（锻炼）只差开头几个字母，拼写时留意 s 的位置。"
+    },
+    {
+      "word": "battery",
+      "pos": "n.",
+      "phonetic": "/ˈbætəri/",
+      "meaning": "电池；电量",
+      "enExample": "My phone battery died in the middle of the video call, which made the whole meeting a bit awkward.",
+      "zhExample": "视频会议开到一半我手机没电了，整个会议都有点尴尬。",
+      "note": "按 bat-te-ry 三段记，联想蝙蝠 bat 随身背着电池。两个超实用说法：a dead battery（没电了）、low battery（电量低）。注意 battery 也可指一连串事物，如 a battery of tests（一连串测试）。"
+    },
+    {
+      "word": "stationery",
+      "pos": "n.",
+      "phonetic": "/ˈsteɪʃəneri/",
+      "meaning": "文具（不可数）",
+      "enExample": "The office manager orders stationery once a month, including pens, folders and sticky notes.",
+      "zhExample": "行政每月订一次文具，包括笔、文件夹和便利贴。",
+      "note": "极易混淆的一对：stationery 结尾是 e，指文具；stationary 结尾是 a，指静止的。记忆口诀：文具里有 pen（笔），笔和 e 都是细长的。stationery 不可数，别说 a stationery。"
+    },
+    {
+      "word": "detergent",
+      "pos": "n.",
+      "phonetic": "/dɪˈtɜːrdʒənt/",
+      "meaning": "洗涤剂；洗衣液",
+      "enExample": "Add a small cap of detergent before you start the washing machine, otherwise the clothes will not come out clean.",
+      "zhExample": "启动洗衣机前先加一小盖洗衣液，否则衣服洗不干净。",
+      "note": "词根 terg 表示擦洗、清除，同源词如 purge（清除）。生活里最常见的两种说法：laundry detergent（洗衣液）、dish detergent（洗洁精）。重音在第二音节，读 /dɪ-TER-jənt/。"
+    }
+  ],
+  "essay": {
+    "title": "知足的尺度",
+    "author": "佚名",
+    "paragraphs": [],
+    "grammar": [
+      {
+        "point": "1. that 同位语从句 + 嵌套 what 主语从句",
+        "example": "",
+        "note": "讲解：that 引导同位语从句，解释抽象名词 the sense 的具体内容——注意它不充当从句成分，也没有\"which/that 引导定从\"的指代作用（对比：the sense that/which I had 才是定语从句）。从句内部 what is here, tonight 又是一个 what 主语从句，what 在从句中作主语（\"此处此刻的东西\"），整体作 is enough 的主语。tonight 是插入的时间副词，前后逗号让它带上了停顿感。整句可译为\"那种觉得今晚眼前这一切已经足够的感受\"。"
+      },
+      {
+        "point": "2. 省略关系代词的定语从句 + while 时间状语从句",
+        "example": "",
+        "note": "讲解：(that) you stand on 修饰 the ground，关系代词在从句中作介词 on 的宾语，因此可以省略；介词 on 保留在从句末尾，不可丢掉（stand on the ground）。while you climb 是 while 引导的时间状语从句，此处强调两个动作同时进行：\"攀登时脚下始终踩着的地面\"。主句与从句共用 you，形成前后对称的修辞效果。"
+      },
+      {
+        "point": "3. 含蓄虚拟条件（would + without 动名词）与 as if 虚拟",
+        "example": "",
+        "note": "讲解：第一句没有 if，却用 without + 动名词 表达含蓄的虚拟条件，相当于 A seed would never become a tree if it did not reach for light。这是对现在情况的假设：主句用 would + 动词原形，与 without reaching 呼应。第二句 as if someone were listening 是 as if 引导的方式状语从句，表示与事实相反的假设，谓语用过去式 were（各人称均可），而非 was——\"仿佛真有人在听\"，其实并没有。"
+      },
+      {
+        "point": "4. not because... but because... 并列 + be meant to + how 宾语从句 + 不定式对照",
+        "example": "",
+        "note": "讲解：not because A, but because B 连接两个 because 原因状语从句，构成\"不是因为……而是因为……\"的强对比，前后结构完全对称。be meant to do 意为\"本意是要做……；注定要做……\"，此处用被动不定式 to be arrived at（到达地平线是\"被抵达\"的对象），介词 at 不可省略。how far we have come 是 judge 的宾语从句，用陈述语序（不是 how far have we come），现在完成时 have come 强调\"到目前为止走过的路\"。to pull us forward, not to judge... 是两个并列不定式，后一个被 not 否定，形成目的对照。"
+      }
+    ]
+  }
+}
