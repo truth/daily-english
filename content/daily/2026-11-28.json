@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-28",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "fare",
+      "pos": "n.",
+      "phonetic": "/feər/",
+      "meaning": "车费、票价（公交、地铁、出租车等）",
+      "enExample": "The bus fare went up again this month, so many commuters now ride bikes to save money.",
+      "zhExample": "这个月公交车费又涨了，所以很多通勤族现在骑自行车省钱。",
+      "note": "注意别和 fair（公平的）混淆，两者发音完全一样。高频搭配：bus fare（公交费）、taxi fare（打车费）、fare increase（票价上涨）。机场里的 taxi stand 旁边经常有 fare chart（价目表）。"
+    },
+    {
+      "word": "crosswalk",
+      "pos": "n.",
+      "phonetic": "/ˈkrɔːswɔːk/",
+      "meaning": "人行横道、斑马线",
+      "enExample": "Always use the crosswalk when crossing the street, even if it means walking a bit farther.",
+      "zhExample": "过马路一定要走斑马线，哪怕要多走几步路。",
+      "note": "cross（穿过）+ walk（步行）→ 行人过街的地方。美式叫 crosswalk，英式更常说 zebra crossing（斑马线，因黑白条纹像斑马）。相关表达：pedestrian crossing。"
+    },
+    {
+      "word": "lane",
+      "pos": "n.",
+      "phonetic": "/leɪn/",
+      "meaning": "车道；（乡间）小路；泳道、跑道",
+      "enExample": "Stay in the right lane if you plan to turn at the next intersection.",
+      "zhExample": "如果你打算在下一个路口转弯，就待在右侧车道。",
+      "note": "高频搭配：bus lane（公交专用道）、fast lane（快车道，引申为快节奏生活）、in the wrong lane（走错车道）。游泳时的一条泳道也叫 lane，游泳馆标语 Keep to your lane 就是各行其道。"
+    },
+    {
+      "word": "shuttle",
+      "pos": "n. / v.",
+      "phonetic": "/ˈʃʌtl/",
+      "meaning": "班车、摆渡车；往返穿梭运送",
+      "enExample": "The company runs a free shuttle between the office and the nearest subway station every ten minutes.",
+      "zhExample": "公司每十分钟有一趟免费班车，往返于办公楼和最近的地铁站。",
+      "note": "本意是织布机的梭子，因为来回穿梭而得名。职场生活都常用：airport shuttle（机场大巴）、shuttle bus（摆渡车）。作动词 shuttle between A and B 表示两点之间来回奔波。"
+    },
+    {
+      "word": "pedestrian",
+      "pos": "n. / adj.",
+      "phonetic": "/pəˈdestriən/",
+      "meaning": "行人；（引申）平淡乏味的",
+      "enExample": "The city is building more pedestrian zones downtown to make walking safer and more pleasant.",
+      "zhExample": "市政府正在市中心建更多步行区，让走路更安全、更舒服。",
+      "note": "来自拉丁语 pes（脚），字面意思就是用脚走路的人。常见搭配：pedestrian street（步行街）、pedestrian crossing（人行横道）。作形容词时表示平淡无奇，如 a pedestrian answer（平淡的回答），是阅读理解里的高频引申义。"
+    }
+  ],
+  "essay": {
+    "title": "失败留下的东西",
+    "author": "佚名",
+    "paragraphs": [],
+    "grammar": [
+      {
+        "point": "1. 省略关系代词的定语从句 + 三项名词短语并列（排比）",
+        "example": "",
+        "note": "讲解：三个定语从句都省略了关系代词 that / which——因为它们在从句中作宾语（we skip the chapter），作宾语时可省，作主语时不可省。三个名词短语 the chapter / the photograph / the sentence 并列作表语，后两个不带谓语，属于无动词分句，形成\"章—照片—句子\"由大到小的排比，读起来像轻轻落下的三笔，正好呼应\"失败是被略过的东西\"这一主题。"
+      },
+      {
+        "point": "2. the first time 引导时间关系 + 省略关系副词 + 以物作主语的拟人句",
+        "example": "",
+        "note": "讲解：Think of... 是祈使句开头，直接把读者拉进回忆现场。the first time 后接定语从句，关系副词 when 常被省略（同类：the day / the year / the place 后的关系副词也常省）。第二句用三个无生命主语 the page / the note / the recipe 搭配 stayed, refused, collapsed，构成拟人：其中 stay + adj. 是系表结构，refuse to do 表示\"不肯／怎么也不\"，比 could not 更有画面感，也避免了三个句子谓语重复。"
+      },
+      {
+        "point": "3. When 时间状语从句的被动语态 + why / what / who 三个从句并列",
+        "example": "",
+        "note": "讲解：When 引导时间状语从句，谓语 is taken away 是一般现在时被动语态（结果\"被拿走\"）；主句 only the reason remains 把 only 放在主语前强调\"只剩这一样\"。破折号后三个从句由 why / what / who 引导，在功能上是对 the reason 的同位说明：what 在从句中作 give 的宾语，who 作 became 的表语。be willing to do 意为\"愿意做\"；in the trying 是名词化表达，相当于 in the act of trying（在尝试之中）。"
+      },
+      {
+        "point": "4. not...but... 并列对比 + who 定语从句 + 疑问词 + 不定式",
+        "example": "",
+        "note": "讲解：not as... but as... 是并列介词短语的对比结构，否定前一种身份、肯定后一种，比单说 but 更有张力。两个 someone 后各接 who 引导的定语从句，who 在从句中作主语，不可省略。has learned 用现在完成时，强调\"已经学会\"对当下的影响。how to stand 是\"疑问词 + 不定式\"结构作 learned 的宾语，相当于 how one should stand；破折号在此起补充说明与转折强调作用。"
+      }
+    ]
+  }
+}
