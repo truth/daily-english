@@ -51,27 +51,136 @@
   "essay": {
     "title": "给予中，我们收获的",
     "author": "佚名",
-    "paragraphs": [],
+    "paragraphs": [
+      "We are taught to count what we keep, not what we give. A bank balance, a full shelf, a calendar with nothing on it — these feel like proof that we are doing well. So when someone asks something of us, the first small voice we hear is often, \"I can't afford it.\" We imagine giving as a subtraction: a piece of ourselves carried away, leaving us a little less.",
+      "But anyone who has truly given knows the arithmetic is wrong. A kind word spoken at the right moment costs nothing, yet it can stay with someone for years. An hour of patient listening empties no one's pocket. We give our time, our attention, our forgiveness — and somehow, instead of being depleted, we feel strangely more whole. Giving is not the spending of a finite resource. It is the opening of one.",
+      "Perhaps that is because giving quietly dissolves the wall between \"me\" and \"you.\" When I offer you something of myself, I can no longer pretend we are strangers. I step across the small distance that fear had built, and find that the gift was never really mine to lose. What returns is connection — a warmth that has no invoice, no expectation of being repaid.",
+      "So give something small today, and give it freely. Let someone take the seat, or the last word in an argument. Send the message you have been putting off. Give without keeping score, and notice what happens — not in what you receive, but in the quiet widening of the space inside you. We are richest not when we hold the most, but when our hands are open."
+    ],
+    "translations": [
+      "我们被教导去数算自己留下的，而非付出的。银行余额、满当的架子、一张空白的日程表——这些仿佛都是我们过得不错的凭据。所以当有人向我们有所求时，听到的第一个细微声音往往是：\"我给不起。\"我们把给予想象成一道减法：自己的一部分被拿走，于是我们少了一点。",
+      "但真正给予过的人都知道，这道算术是错的。一句在恰当时机说出的善言分文不花，却能在别人心里停留多年。一小时耐心的倾听，不会掏空任何人的口袋。我们付出时间、注意力、宽恕——不知怎的，我们非但没有被耗尽，反而感到一种奇异的完整。给予并非耗尽某种有限的资源，而是打开了一扇门。",
+      "也许是因为给予悄悄溶解了\"我\"与\"你\"之间的墙。当我向你献出自己的一部分，我再也无法假装我们是陌生人。我跨过恐惧筑起的那段小小距离，却发现那份礼物从来就不曾真正属于我、谈不上失去。回流的是联结——一种没有账单、不求偿还的暖意。",
+      "所以今天给出一点小小的东西，慷慨地给出。让别人先坐那个座位，或在争论中让出最后一句话。发出那条你一直搁置的消息。给予时不记分、不计较回报，然后留意发生了什么——不在于你收到了什么，而在于你内心那片空间安静地变宽了。我们最富有的时刻，不是握得最多的时候，而是双手张开的时候。"
+    ],
     "grammar": [
       {
         "point": "1. 省略关系代词的定语从句",
-        "example": "",
+        "example": "…the first small voice (that) we hear is often, \"I can't afford it.\"",
         "note": "讲解：we hear 是修饰 the first small voice 的定语从句。关系代词 that 在从句中作及物动词 hear 的宾语；当先行词被序数词 first 修饰时，通常用 that 引导，而它作宾语时又可省略。文中 the message (that/which) you have been putting off 也是同类省略。补全后为 the first small voice that we hear。"
       },
       {
         "point": "2. instead of + 动名词被动式 + 比较级",
-        "example": "",
+        "example": "…instead of being depleted, we feel strangely more whole.",
         "note": "讲解：instead of 是介词短语，后面只能接名词/动名词，故用 being depleted——这是动名词的被动式（be + 过去分词 → being + 过去分词），表示\"被耗尽\"。more whole 是比较级：whole 通常以 more 构成比较级；副词 strangely 修饰整个比较，传达\"出乎意料地更完整\"的语气。"
       },
       {
         "point": "3. what 引导名词性从句作主语",
-        "example": "",
+        "example": "What returns is connection — a warmth that has no invoice…",
         "note": "讲解：What returns 是 what 引导的主语从句，what 在从句中本身作主语，意为\"……的事物\"。全句是\"主—系—表\"结构：What returns（主语）+ is（系动词）+ connection（表语）。破折号后的 a warmth 是 connection 的同位语，that has no invoice… 又是修饰 warmth 的定语从句。可译为\"回流的是联结\"。"
       },
       {
         "point": "4. not…but… 并列 + when 表语从句 + 最高级",
-        "example": "",
+        "example": "We are richest not when we hold the most, but when our hands are open.",
         "note": "讲解：richest 是 rich 的最高级作表语。not when… but when… 是两个并列的 when 从句，补充说明\"在何时最富有\"，功能上相当于表语从句；not…but… 意为\"不是……而是……\"，形成鲜明对照。hold the most（握得最多）与 hands are open（双手张开）更进一步构成意象上的对比，收束全文主旨。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "count",
+        "pos": "v. 动词",
+        "meaning": "数算；把……算作，看重",
+        "enExample": "We should count our blessings, not our losses.",
+        "zhExample": "我们应当数算自己的福分，而非损失。",
+        "note": "地道用法：count what we keep 数算我们保留的东西；count on sb 依靠某人。；近义：reckon, tally, value | 反义：ignore, overlook"
+      },
+      {
+        "term": "afford",
+        "pos": "v. 动词",
+        "meaning": "负担得起；（有能力/时间）做得到",
+        "enExample": "I can't afford to lose this chance.",
+        "zhExample": "我承担不起失去这次机会。",
+        "note": "地道用法：I can't afford it 我给不起/负担不起；can't afford to do 承担不起做某事。；近义：manage, bear | 反义：lack, be unable to"
+      },
+      {
+        "term": "subtraction",
+        "pos": "n. 名词",
+        "meaning": "减法；扣除（动词为 subtract）",
+        "enExample": "Life is not a subtraction of joys but an addition of memories.",
+        "zhExample": "人生不是快乐的减法，而是记忆的加法。",
+        "note": "地道用法：imagine giving as a subtraction 把给予想象成减法。；近义：deduction, reduction | 反义：addition, increase"
+      },
+      {
+        "term": "deplete",
+        "pos": "v. 动词",
+        "meaning": "耗尽，使枯竭（文中 being depleted 为被动）",
+        "enExample": "Giving from the heart rarely depletes us.",
+        "zhExample": "发自内心的给予很少会耗尽我们。",
+        "note": "地道用法：be depleted 被耗尽；deplete resources 耗尽资源。；近义：exhaust, drain, use up | 反义：replenish, restore"
+      },
+      {
+        "term": "finite",
+        "pos": "adj. 形容词",
+        "meaning": "有限的，有尽头的",
+        "enExample": "Our time is finite, so spend it on what matters.",
+        "zhExample": "我们的时间有限，把它花在要紧的事上。",
+        "note": "地道用法：a finite resource 有限的资源；a finite number 有限的数目。；近义：limited, bounded | 反义：infinite, limitless"
+      },
+      {
+        "term": "dissolve",
+        "pos": "v. 动词",
+        "meaning": "溶解；消解，使消散",
+        "enExample": "A shared meal can dissolve years of suspicion.",
+        "zhExample": "一顿共同的饭能消解多年的猜疑。",
+        "note": "地道用法：dissolve the wall between A and B 消解 A 与 B 之间的墙；dissolve in water 溶于水。；近义：melt, dispel, break down | 反义：solidify, harden"
+      },
+      {
+        "term": "invoice",
+        "pos": "n. 名词",
+        "meaning": "账单，发票（也可作动词\"开发票\"）",
+        "enExample": "Kindness comes with no invoice and no deadline.",
+        "zhExample": "善意不带账单，也没有期限。",
+        "note": "地道用法：has no invoice 没有账单；send an invoice 寄账单。；近义：bill, charge | 相关：receipt 收据"
+      },
+      {
+        "term": "expectation",
+        "pos": "n. 名词",
+        "meaning": "期待，预期；期望值",
+        "enExample": "Give with no expectation of return.",
+        "zhExample": "给予时不期待回报。",
+        "note": "地道用法：no expectation of being repaid 不求偿还；live up to expectations 不负期望。；近义：anticipation, hope | 反义：despair"
+      },
+      {
+        "term": "put off",
+        "pos": "phr.v. 短语动词",
+        "meaning": "推迟，搁置（文中 putting off）",
+        "enExample": "Don't put off the call you keep meaning to make.",
+        "zhExample": "别再推迟那个你一直想打的电话。",
+        "note": "地道用法：put off doing sth 推迟做某事；put off the message 搁置那条消息。；近义：delay, postpone, defer | 反义：bring forward, do at once"
+      },
+      {
+        "term": "keep score",
+        "pos": "phr. 短语",
+        "meaning": "记分；计较得失（文中 keeping score）",
+        "enExample": "In friendship, stop keeping score.",
+        "zhExample": "在友谊里，别再计较得失。",
+        "note": "地道用法：give without keeping score 给予不计较；keep score in a relationship 在关系里算账。；近义：tally, count | 反义：let go, forgive and forget"
+      },
+      {
+        "term": "freely",
+        "pos": "adv. 副词",
+        "meaning": "自由地；慷慨地，不吝啬地",
+        "enExample": "Those who give freely often receive warmth in return.",
+        "zhExample": "慷慨付出的人常收获温暖的回馈。",
+        "note": "地道用法：give freely 慷慨给予；speak freely 畅所欲言。；近义：generously, openly | 反义：reluctantly, sparingly"
+      },
+      {
+        "term": "widen",
+        "pos": "v. 动词",
+        "meaning": "变宽，拓宽（文中 widening 为动名词）",
+        "enExample": "Travel widens not just the view but the mind.",
+        "zhExample": "旅行拓宽的不只是视野，还有心胸。",
+        "note": "地道用法：the widening of the space inside you 内心的开展；widen one's horizons 开阔眼界。；近义：expand, broaden | 反义：narrow, shrink"
       }
     ]
   }

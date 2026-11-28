@@ -51,27 +51,136 @@
   "essay": {
     "title": "失败留下的东西",
     "author": "佚名",
-    "paragraphs": [],
+    "paragraphs": [
+      "We are taught to count our wins. Trophies go on the shelf; names get remembered; stories are told at dinner. Failure is different. It is the chapter we skip, the photograph we never frame, the sentence we quietly cross out. Yet if you listen closely, failure has a voice, and it is often kinder than applause.",
+      "Think of the first time you tried something and simply could not do it. The page stayed blank, the note refused to hold its pitch, the recipe collapsed into a mess. You may have called yourself clumsy. But the truth is smaller and more useful: you were standing exactly at the edge of what you knew. Every edge is where growth begins.",
+      "Failure has a way of removing what is unnecessary. When the result is taken away, only the reason remains — why you wanted it, what you were willing to give, who you became in the trying. Success can flatter us into believing the outcome was the whole point. Failure returns us gently to the work itself, with its plain tools and honest hours.",
+      "So do not hide the unfinished pages. Keep them. They are not evidence against you; they are a record of attention. Tonight, think of one thing that did not go well, and thank it for what it taught you. Then begin again — not as someone who never falls, but as someone who has learned how to stand."
+    ],
+    "translations": [
+      "我们从小被教着去数算自己的胜利。奖杯摆上架子，名字被人记住，故事在餐桌上被反复讲述。失败却不一样。它是我们跳过的那一章，是从未装裱的那张照片，是被悄悄划掉的那个句子。然而若你仔细听，失败也有声音，而且往往比掌声更温和。",
+      "想想你第一次尝试某件事、却怎么也做不成的样子。纸页一片空白，音符不肯保持它该有的音高，菜谱塌成一团狼藉。你也许骂过自己笨手笨脚。但真相更小、也更有用：你当时正站在你所知世界的边缘上。每一道边缘，都是成长开始的地方。",
+      "失败有一种本事，会把不必要的东西拿走。当结果被抽掉，剩下的只有理由——你为什么想要它，你愿意付出什么，在尝试的过程中你变成了谁。成功会哄我们相信，结果就是全部的意义。失败则温柔地把我们带回工作本身，带着朴素的工具和诚实的时辰。",
+      "所以，别把那些没写完的纸页藏起来。留着它们。它们不是对你不利的证据，而是一份专注的记录。今晚，想一件没做好的事，谢谢你从它那里学到的东西。然后重新开始——不是作为一个从不跌倒的人，而是作为一个已经学会如何站起的人。"
+    ],
     "grammar": [
       {
         "point": "1. 省略关系代词的定语从句 + 三项名词短语并列（排比）",
-        "example": "",
+        "example": "It is the chapter (that) we skip, the photograph (that) we never frame, the sentence (that) we quietly cross out.",
         "note": "讲解：三个定语从句都省略了关系代词 that / which——因为它们在从句中作宾语（we skip the chapter），作宾语时可省，作主语时不可省。三个名词短语 the chapter / the photograph / the sentence 并列作表语，后两个不带谓语，属于无动词分句，形成\"章—照片—句子\"由大到小的排比，读起来像轻轻落下的三笔，正好呼应\"失败是被略过的东西\"这一主题。"
       },
       {
         "point": "2. the first time 引导时间关系 + 省略关系副词 + 以物作主语的拟人句",
-        "example": "",
+        "example": "Think of the first time (when) you tried something and simply could not do it. The page stayed blank, the note refused to hold its pitch, the recipe collapsed into a mess.",
         "note": "讲解：Think of... 是祈使句开头，直接把读者拉进回忆现场。the first time 后接定语从句，关系副词 when 常被省略（同类：the day / the year / the place 后的关系副词也常省）。第二句用三个无生命主语 the page / the note / the recipe 搭配 stayed, refused, collapsed，构成拟人：其中 stay + adj. 是系表结构，refuse to do 表示\"不肯／怎么也不\"，比 could not 更有画面感，也避免了三个句子谓语重复。"
       },
       {
         "point": "3. When 时间状语从句的被动语态 + why / what / who 三个从句并列",
-        "example": "",
+        "example": "When the result is taken away, only the reason remains — why you wanted it, what you were willing to give, who you became in the trying.",
         "note": "讲解：When 引导时间状语从句，谓语 is taken away 是一般现在时被动语态（结果\"被拿走\"）；主句 only the reason remains 把 only 放在主语前强调\"只剩这一样\"。破折号后三个从句由 why / what / who 引导，在功能上是对 the reason 的同位说明：what 在从句中作 give 的宾语，who 作 became 的表语。be willing to do 意为\"愿意做\"；in the trying 是名词化表达，相当于 in the act of trying（在尝试之中）。"
       },
       {
         "point": "4. not...but... 并列对比 + who 定语从句 + 疑问词 + 不定式",
-        "example": "",
+        "example": "Then begin again — not as someone who never falls, but as someone who has learned how to stand.",
         "note": "讲解：not as... but as... 是并列介词短语的对比结构，否定前一种身份、肯定后一种，比单说 but 更有张力。两个 someone 后各接 who 引导的定语从句，who 在从句中作主语，不可省略。has learned 用现在完成时，强调\"已经学会\"对当下的影响。how to stand 是\"疑问词 + 不定式\"结构作 learned 的宾语，相当于 how one should stand；破折号在此起补充说明与转折强调作用。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "count one's wins",
+        "pos": "phr. 短语",
+        "meaning": "数算自己的胜利；文中\"我们从小被教着去数算胜利\"",
+        "enExample": "Stop counting your wins and start counting your lessons.",
+        "zhExample": "别再数你的胜绩，开始数你的教训。",
+        "note": "地道用法：count one's blessings 数算福气；count on sb 依靠某人；count sth in/out 把某物算入／不计入。；近义：tally up, add up | 反义：ignore, overlook"
+      },
+      {
+        "term": "skip",
+        "pos": "v. 动词",
+        "meaning": "跳过，略过；文中\"我们跳过的那一章\"",
+        "enExample": "Don't skip the parts that make you uncomfortable.",
+        "zhExample": "别跳过那些让你不舒服的部分。",
+        "note": "地道用法：skip a chapter 跳过一章；skip breakfast 不吃早饭；skip over sth 略过某事。；近义：omit, pass over, leave out | 反义：include, go through"
+      },
+      {
+        "term": "frame",
+        "pos": "v. 动词",
+        "meaning": "装裱；文中\"从未装裱的那张照片\"（另可指\"措辞、陷害\"）",
+        "enExample": "She framed the drawing her son made at six.",
+        "zhExample": "她把儿子六岁时画的画装裱了起来。",
+        "note": "地道用法：frame a photograph 装裱照片；frame a reply carefully 谨慎措辞；be framed for a crime 被诬陷犯罪。；近义：mount, enclose, phrase | 相关：frame n. 框架、画框"
+      },
+      {
+        "term": "cross out",
+        "pos": "phr. 短语",
+        "meaning": "划掉，删去；文中\"被悄悄划掉的那个句子\"",
+        "enExample": "He crossed out the sentence and wrote it again.",
+        "zhExample": "他划掉那个句子，又重写了一遍。",
+        "note": "地道用法：cross sth out / off 把某物划掉；cross out a word 划掉一个词；区别于 cross over（穿过、转变）。；近义：strike out, delete, cancel | 反义：keep, retain"
+      },
+      {
+        "term": "applause",
+        "pos": "n. 名词",
+        "meaning": "掌声，喝彩；文中\"比掌声更温和\"",
+        "enExample": "The applause died down, but the lesson stayed.",
+        "zhExample": "掌声平息了，教训却留了下来。",
+        "note": "地道用法：a burst of applause 一阵掌声；deserve applause 值得称赞；动词 applaud sb 为某人鼓掌／赞许。；近义：clapping, praise, acclaim | 反义：silence, criticism"
+      },
+      {
+        "term": "refuse to do",
+        "pos": "phr. 短语",
+        "meaning": "拒绝做；用于物时表\"不肯、怎么也\"（拟人）；文中\"音符不肯保持它的音高\"",
+        "enExample": "The door refused to open, however hard she pushed.",
+        "zhExample": "门怎么也打不开，不管她多用力推。",
+        "note": "地道用法：refuse to answer 拒绝回答；refuse an offer 拒绝提议；名词 refusal。注意 refuse to do 与 refuse sb sth 不同。；近义：decline, reject, be unwilling to | 反义：accept, agree"
+      },
+      {
+        "term": "pitch",
+        "pos": "n. 名词",
+        "meaning": "音高；文中\"音符不肯保持它该有的音高\"",
+        "enExample": "She sang the last note at the wrong pitch.",
+        "zhExample": "她最后一个音唱跑了调。",
+        "note": "地道用法：hold / find the pitch 保持／找准音高；perfect pitch 绝对音感；sing at the right pitch 音准地唱。；近义：tone, note | 相关：tune 曲调；pitch v. 定音高、投掷"
+      },
+      {
+        "term": "clumsy",
+        "pos": "adj. 形容词",
+        "meaning": "笨拙的，不灵巧的；文中\"骂自己笨手笨脚\"",
+        "enExample": "My first attempt was clumsy, but it was mine.",
+        "zhExample": "我第一次尝试很笨拙，但那是属于我的尝试。",
+        "note": "地道用法：a clumsy attempt 笨拙的尝试；be clumsy with one's hands 手笨；副词 clumsily，名词 clumsiness。；近义：awkward, uncoordinated, inept | 反义：graceful, deft, skilful"
+      },
+      {
+        "term": "at the edge of",
+        "pos": "phr. 短语",
+        "meaning": "在……的边缘；文中\"站在你所知世界的边缘上\"",
+        "enExample": "Learning begins at the edge of what you know.",
+        "zhExample": "学习始于你已知之物的边缘。",
+        "note": "地道用法：at the edge of the forest 在森林边缘；at the edge of one's knowledge 在知识的边界；对比 on the edge of tears 快要哭了。；近义：on the brink of, at the fringe of | 反义：in the center of"
+      },
+      {
+        "term": "flatter sb into doing sth",
+        "pos": "phr. 短语",
+        "meaning": "哄使某人做某事（常指使其误判）；文中\"成功会哄我们相信\"",
+        "enExample": "Easy success flattered him into believing he needed no practice.",
+        "zhExample": "轻易的成功哄得他以为自己根本不需要练习。",
+        "note": "地道用法：flatter sb into thinking / believing... 哄得某人以为……；flatter sb with praise 用赞美奉承；名词 flattery。；近义：coax, lure, delude | 反义：warn, dissuade"
+      },
+      {
+        "term": "outcome",
+        "pos": "n. 名词",
+        "meaning": "结果，结局；文中\"结果就是全部的意义\"",
+        "enExample": "The outcome mattered less than the hours she put in.",
+        "zhExample": "结果远不如她投入的那些时辰重要。",
+        "note": "地道用法：the outcome of a game 比赛结果；a positive outcome 好的结果；与 result 近义但更强调最终结局。；近义：result, consequence, conclusion | 反义：cause, beginning"
+      },
+      {
+        "term": "evidence against sb",
+        "pos": "phr. 短语",
+        "meaning": "对某人不利的证据；文中\"它们不是对你不利的证据\"",
+        "enExample": "The draft was evidence of effort, not evidence against him.",
+        "zhExample": "那份草稿是努力的证明，不是对他不利的证据。",
+        "note": "地道用法：evidence against / for sb 不利于／有利于某人的证据；evidence of sth 某事的迹象；provide evidence 提供证据。；近义：proof, testimony | 反义：evidence in one's favour"
       }
     ]
   }

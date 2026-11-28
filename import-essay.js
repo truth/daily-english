@@ -70,7 +70,11 @@ function parseWordEx(cleaned) {
 // ---------- 双语段落 ----------
 // 兼容两套容器命名：旧版 .pair 与新版 .para
 function parsePairs(html) {
-  // 结构F（当前自动化常用）：.pair > .en(>span.lbl>EN + <p>) / .zh(>span.lbl>中文 + <p>)
+  // 结构G（11-09 起新模板）：.pair > .col.en-txt / .col.zh-txt（class 顺序不定，正文直接是 div 文本）
+  const reG = /<div class="pair">\s*<div class="[^"]*en-txt[^"]*">([\s\S]*?)<\/div>\s*<div class="[^"]*zh-txt[^"]*">([\s\S]*?)<\/div>/g;
+  const pairsG = extractAll(reG, html).map((m) => ({ en: clean(m[1]), zh: clean(m[2]) }));
+  if (pairsG.length) return pairsG;
+  // 结构F（早期自动化）：.pair > .en(>span.lbl>EN + <p>) / .zh(>span.lbl>中文 + <p>)
   // 注意：通用正则会把 <span class="lbl">EN</span> 里的 "EN" 一起吃进正文，必须优先单独匹配
   const reF = /<div class="pair">\s*<div class="en">\s*<span class="lbl">[\s\S]*?<\/span>\s*<p>([\s\S]*?)<\/p>[\s\S]*?<div class="zh">\s*<span class="lbl">[\s\S]*?<\/span>\s*<p>([\s\S]*?)<\/p>/g;
   const pairsF = extractAll(reF, html).map((m) => ({ en: clean(m[1]), zh: clean(m[2]) }));
@@ -99,7 +103,8 @@ function parseGrammar(html) {
   for (const m of extractAll(reC, html)) {
     const g = m[1];
     const point = (g.match(/<h3>([\s\S]*?)<\/h3>/) || [])[1] || "";
-    const example = (g.match(/<div class="quote">([\s\S]*?)<\/div>/) || [])[1] || "";
+    // 新模板例句在 .orig（旧模板为 .quote）
+    const example = (g.match(/<div class="orig">([\s\S]*?)<\/div>/) || g.match(/<div class="quote">([\s\S]*?)<\/div>/) || [])[1] || "";
     const notes = extractAll(/<p(?:\s+class="[^"]*")?>([\s\S]*?)<\/p>/g, g).map((p) => clean(p[1]));
     out.push({ point: clean(point), example: clean(example), note: notes.join(" ") });
   }
@@ -109,6 +114,25 @@ function parseGrammar(html) {
 // ---------- 词汇/短语表 ----------
 function parseVocab(html) {
   const out = [];
+  // 结构D（11-09 起新模板）：.vocab > .v-item > .v-head(.v-word/.v-pos) + .v-mean/.v-usage/.v-syn/.v-ex
+  const vocabBlock = html.match(/<div class="vocab">([\s\S]*?)<\/section>/);
+  if (vocabBlock) {
+    for (const item of vocabBlock[1].split(/<div class="v-item">/).slice(1)) {
+      const grab = (cls) =>
+        (item.match(new RegExp('<div class="' + cls + '">([\\s\\S]*?)<\\/div>')) || [])[1] || "";
+      const term = (item.match(/<span class="v-word">([\s\S]*?)<\/span>/) || [])[1] || "";
+      const pos = (item.match(/<span class="v-pos">([\s\S]*?)<\/span>/) || [])[1] || "";
+      const meaning = clean(grab("v-mean"));
+      const usage = clean(grab("v-usage"));
+      const syn = clean(grab("v-syn"));
+      // 部分新模板例句带 <b>例：</b> 前缀，去掉后再按首个中文字符拆分
+      const ex = splitEnZh(clean(grab("v-ex")).replace(/^(?:例句|例)\s*[：:]\s*/, ""));
+      const note = [usage, syn].filter(Boolean).join("；");
+      if (clean(term)) {
+        out.push({ term: clean(term), pos: clean(pos), meaning, enExample: ex.en, zhExample: ex.zh, note });
+      }
+    }
+  }
   // 结构B: .vocab
   const vocabRe = /<div class="vocab">([\s\S]*?)<\/div>\s*(?=<div class="vocab">|<\/section>)/g;
   for (const m of extractAll(vocabRe, html)) {

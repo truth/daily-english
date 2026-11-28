@@ -5,27 +5,136 @@
   "essay": {
     "title": "竹子教我的事",
     "author": "佚名",
-    "paragraphs": [],
+    "paragraphs": [
+      "I used to believe that strength meant standing perfectly still — never bending, never flinching, never letting the world see us move.",
+      "Then I spent a morning after a storm in a bamboo grove. Every tall culm had bowed almost to the earth, its leaves dragging through the wet mud. I expected them to be shattered by the wind. Instead, as the gusts quieted, they rose again — slow, unhurried, as if the storm had only been a long and gracious bow.",
+      "That is what quiet resilience truly looks like. It is not a wall that refuses to yield; it is the courage to bend without letting go of the ground beneath us. We are allowed to be bowed by sorrow, by failure, by the plain weight of an ordinary Tuesday. Bending is not the same as breaking. To stoop is not to fall.",
+      "The bamboo never apologizes for leaning. Neither should we. The next time life presses hard against you, do not ask yourself to stand rigid and untouched. Ask only to bend, and to stay rooted — then trust that you will rise again, in your own quiet season, when the wind has passed."
+    ],
+    "translations": [
+      "我曾以为，坚强就是纹丝不动地站立——从不弯腰，从不退缩，绝不让世界看见我们动摇。",
+      "后来，我在雨后清晨走进了一片竹林。每一根高高的竹竿都弯垂得几乎贴到了地面，叶片拖过湿泥。我以为它们会被风击碎。然而，当阵风渐息，它们又缓缓升起——从容、不慌，仿佛那场风暴不过是一记悠长而优雅的躬身。",
+      "那正是安静的韧性真正的模样。它不是一堵拒绝让步的墙；而是弯下腰、却始终不放开脚下泥土的勇气。我们被悲伤压弯、被失败压弯、被一个平凡星期二的沉重分量压弯，都是被允许的。弯腰并不等于折断。俯身并不等于倒下。",
+      "竹子从不为倾斜而道歉。我们也不该。当下一次生活重重地压向你，别要求自己僵硬挺立、毫发无损。只求弯下腰、守住根——然后相信，你会再次站起，在你自己安静的季节里，等风过去。"
+    ],
     "grammar": [
       {
         "point": "1. 独立主格结构（名词 + 现在分词作伴随状语）",
-        "example": "",
+        "example": "Every tall culm had bowed almost to the earth, its leaves dragging through the wet mud.",
         "note": "逗号后 its leaves dragging 是独立主格：名词 its leaves + 现在分词 dragging，逻辑主语是 leaves（叶片拖过泥），与主句主语 culm 不同，故不能写成定语从句或并列谓语，须用此结构。它相当于一个简化的状语从句（while its leaves were dragging…），表伴随状态，画面感强。"
       },
       {
         "point": "2. as if 引导方式状语从句 + 虚拟语气（与过去事实相反）",
-        "example": "",
+        "example": "…as if the storm had only been a long and gracious bow.",
         "note": "as if 意为\"仿佛、好像\"，引导方式状语从句。当所述与事实不符（这里风暴并非真的一记躬身）时，从句用虚拟语气：与过去相反用 had been（过去完成式），而非陈述语气 was。对比：与现在相反用 were（as if he were a child）。"
       },
       {
         "point": "3. 现在分词否定并列（补充说明 standing）",
-        "example": "",
+        "example": "strength meant standing perfectly still — never bending, never flinching, never letting the world see us move.",
         "note": "破折号后三个 never + 现在分词（bending / flinching / letting）并列，对前面的 standing perfectly still 作同位展开，细化\"纹丝不动\"的含义。三个 never 否定前置形成排比，语气递进；letting 后接复合宾语 the world see us move（see + 省 to 不定式）。"
       },
       {
         "point": "4. 名词短语引导时间状语从句 + 祈使句（ask sb to do + 形容词作宾补）",
-        "example": "",
+        "example": "The next time life presses hard against you, do not ask yourself to stand rigid and untouched.",
         "note": "The next time 是名词短语直接引导时间状语从句，相当于 when(next time)；此处省略了关系副词 when。主句为否定祈使句 do not ask yourself to stand…，其中 to stand rigid and untouched 是不定式作 ask 的宾语补足语，rigid and untouched 为形容词短语作 stand 的宾语补足语，描述\"站立\"的状态。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "flinch",
+        "pos": "v.",
+        "meaning": "退缩，畏缩；因害怕/疼痛而躲闪",
+        "enExample": "She never flinched from telling the truth.",
+        "zhExample": "她从不畏缩于说出真相。",
+        "note": "文中 never flinching 与 bending、letting 并列，描写\"不向外界动摇退缩\"。常用于否定句，表示勇敢面对。flinch from (doing) sth 回避某事。；近：recoil, shy away, wince 反：confront, face"
+      },
+      {
+        "term": "culm",
+        "pos": "n.",
+        "meaning": "（草、竹等的）秆，茎；竹竿",
+        "enExample": "Each culm bowed under the weight of snow.",
+        "zhExample": "每一根竹竿都在积雪的重压下弯了下去。",
+        "note": "植物学术语，文中指单根竹子直立的秆。语气比 bamboo stick 更精确、更有文学感，适合描写自然细部。；近：stalk, stem, cane"
+      },
+      {
+        "term": "drag",
+        "pos": "v.",
+        "meaning": "拖，曳，拉；缓慢费力地移动",
+        "enExample": "The child dragged his feet along the floor.",
+        "zhExample": "孩子拖着脚走在地板上。",
+        "note": "文中 its leaves dragging through the wet mud 为独立主格（名词+现在分词），描绘叶片\"拖过湿泥\"的画面感。drag 自带沉重、不情愿的意味。；近：pull, trail, haul 反：lift, glide"
+      },
+      {
+        "term": "shatter",
+        "pos": "v.",
+        "meaning": "粉碎，击碎；使彻底破灭",
+        "enExample": "The news shattered her last hope.",
+        "zhExample": "这个消息粉碎了她最后的希望。",
+        "note": "文中 be shattered by the wind 指\"被风击碎/摧毁\"。比 break 更强调彻底碎裂，常用于玻璃、希望、信心等。；近：smash, shiver, wreck 反：mend, heal"
+      },
+      {
+        "term": "gust",
+        "pos": "n.",
+        "meaning": "一阵疾风，狂风（常短促突发）",
+        "enExample": "A sudden gust blew the door shut.",
+        "zhExample": "一阵突来的疾风把门关上了。",
+        "note": "文中 as the gusts quieted 指\"阵风渐渐平息\"。gust 强调风的阵性与突然，常与 wind、rain 搭配（a gust of wind）。；近：blast, squall, puff"
+      },
+      {
+        "term": "gracious",
+        "pos": "adj.",
+        "meaning": "优雅的，得体的；亲切仁厚的",
+        "enExample": "She gave a gracious smile to every guest.",
+        "zhExample": "她对每位客人都报以优雅的微笑。",
+        "note": "文中 a long and gracious bow 把风暴比作\"优雅的躬身\"，赋予自然以礼仪感与温度。gracious 常形容举止、主人或命运（gracious living）。；近：elegant, courteous, graceful 反：awkward, rude"
+      },
+      {
+        "term": "resilience",
+        "pos": "n.",
+        "meaning": "韧性，复原力；受挫后恢复的能力",
+        "enExample": "Children often show remarkable resilience.",
+        "zhExample": "孩子们常表现出惊人的韧性。",
+        "note": "全文核心词。指受压后弹回原状的能力，既可指物质（弹性），更常指人的心理韧性。形容词 resilient。；近：toughness, bounce-back, adaptability 反：fragility, brittleness"
+      },
+      {
+        "term": "yield",
+        "pos": "v.",
+        "meaning": "让步，屈服；让出；产出",
+        "enExample": "He would not yield to their demands.",
+        "zhExample": "他不会向他们的要求屈服。",
+        "note": "文中 refuses to yield 指\"拒绝让步/不弯不折\"。yield to pressure / yield to sb 常见；作\"产出\"讲时如 yield a profit。；近：give in, submit, surrender 反：resist, stand firm"
+      },
+      {
+        "term": "rooted",
+        "pos": "adj.",
+        "meaning": "扎根的，稳固的；根深的",
+        "enExample": "Stay rooted in what matters to you.",
+        "zhExample": "守住对你真正重要的事。",
+        "note": "文中 stay rooted 喻指\"守住根/不失去立足之本\"。由 root（根）派生，可作表语或定语（deeply rooted fear 根深蒂固的恐惧）。；近：grounded, anchored, fixed 反：uprooted, adrift"
+      },
+      {
+        "term": "sorrow",
+        "pos": "n.",
+        "meaning": "悲伤，悲痛； sorrowful（adj. 悲伤的）",
+        "enExample": "She spoke of her sorrows in a quiet voice.",
+        "zhExample": "她用平静的声音诉说着她的悲苦。",
+        "note": "文中 bowed by sorrow 指\"被悲伤压弯\"。比 sadness 更重、更文学；常作不可数名词，亦可作复数 sorrows（种种悲苦）。；近：grief, sadness, woe 反：joy, delight"
+      },
+      {
+        "term": "rigid",
+        "pos": "adj.",
+        "meaning": "僵硬的，刻板的；严格死板的",
+        "enExample": "A rigid schedule left her no free time.",
+        "zhExample": "死板的日程让她毫无空闲。",
+        "note": "文中 stand rigid and untouched 指\"僵硬挺立、毫发无损\"。既描身体姿态，也喻性格/规则的不变通。名词 rigidity。；近：stiff, inflexible, strict 反：flexible, supple"
+      },
+      {
+        "term": "press",
+        "pos": "v.",
+        "meaning": "压迫，挤压；催促；press hard 重重施压",
+        "enExample": "The crowd pressed against the gate.",
+        "zhExample": "人群挤靠着大门。",
+        "note": "文中 life presses hard against you 把生活拟人化，意为\"生活重重地压向你\"。press against / on / for 为常见搭配。；近：push, squeeze, urge 反：ease, release"
       }
     ]
   }

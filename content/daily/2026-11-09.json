@@ -51,27 +51,144 @@
   "essay": {
     "title": "温柔的力量",
     "author": "佚名",
-    "paragraphs": [],
+    "paragraphs": [
+      "We often mistake tenderness for weakness — the soft voice, the gentle hand, the willingness to pause before reacting. Yet tenderness is not the absence of strength. It is strength that has learned to be careful.",
+      "Tenderness lives in small, almost invisible acts: a question asked without judgment, a mistake met with patience instead of anger, a silence that makes room for someone else's feelings. It does not shout to be noticed. It simply stays, steady and unhurried, until the person beside it feels safe enough to breathe.",
+      "And tenderness is not only for others. We seldom speak to ourselves with the same gentleness we offer a friend. We scold, we compare, we demand perfection. But the self, too, softens under kindness — it does not grow under pressure alone. To be tender with yourself is not to give up; it is to begin again with steadier feet.",
+      "So let tenderness be your quiet rebellion against a world that equates loudness with worth. Begin today, perhaps with one unkind thought you gently set aside. The world does not need more noise. It needs more warmth — and that warmth begins with you."
+    ],
+    "translations": [
+      "我们常常把温柔误认为软弱——那轻柔的声音、温和的手、以及愿意在反应之前先停顿一下的心意。然而，温柔并非力量的缺席。它是已经学会了审慎的力量。",
+      "温柔栖身于那些微小、几乎不可见的举动之中：一个不带评判的疑问，一个以耐心而非愤怒相待的过错，一段为他人的感受留出空间的静默。它不喧哗以求被注意。它只是静静地驻留，沉稳而不慌不忙，直到身边的人感到足够安全，能够自在呼吸。",
+      "而且，温柔不只是给别人的。我们很少用给予朋友的那种温和来对自己说话。我们苛责、我们比较、我们苛求完美。然而，自我在善意之下也会软化——它并非仅在压力之下才能成长。对自己温柔，并非放弃；而是以更稳健的步伐重新开始。",
+      "因此，让温柔成为你对抗这个将喧哗等同于价值的世界的安静反叛。就从今天开始吧，或许从你温柔地搁置一旁的一个不友善的念头做起。这个世界不需要更多喧嚣。它需要更多温暖——而那份温暖，始于你。"
+    ],
     "grammar": [
       {
         "point": "1. 定语从句：that 作主语不可省略",
-        "example": "",
+        "example": "It is strength that has learned to be careful.",
         "note": "先行词 strength 后接由 that 引导的定语从句，that 在从句中作主语（has learned 的主语），不能省略。同理，末段 \"a world that equates loudness with worth\" 中 that 亦作主语。 判断技巧：若关系词在从句里充当主语，则无论指人指物、无论限制与否，均不可省。"
       },
       {
         "point": "2. 过去分词作后置定语（被动 + 已完成）",
-        "example": "",
+        "example": "a question asked without judgment, a mistake met with patience",
         "note": "asked / met 是过去分词，修饰前面的名词，表示\"被问出的\"\"被以耐心相待的\"，含被动且完成意味，相当于省略的定语从句 a question (which is) asked ...。 对比：现在分词（asking）表主动/进行；过去分词（asked）表被动/完成。"
       },
       {
         "point": "3. 不定式作后置定语",
-        "example": "",
+        "example": "the willingness to pause before reacting",
         "note": "抽象名词 willingness（意愿）后常用不定式作后置定语，说明其内容。类似结构：the ability to do, the chance to try, the courage to begin。 这是英语中\"名词 + to do\"修饰的惯用搭配，朗读时不定式轻读、连贯。"
       },
       {
         "point": "4. 不定式作主语与表语 + 平行对照（not ... ; it is to ...）",
-        "example": "",
+        "example": "To be tender with yourself is not to give up; it is to begin again with steadier feet.",
         "note": "句首 To be tender ... 是不定式短语作主语；系动词 is 后接 to give up / to begin 作表语。用 \"not ... ; it is to ...\" 形成否定—肯定对照，强化\"温柔≠放弃，而是重启\"的语义。 写作可借鉴：To A is not to B; it is to C. 用于澄清误解、提出新解。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "tenderness",
+        "pos": "n.",
+        "meaning": "温柔；柔软；体贴",
+        "enExample": "She spoke with great tenderness.",
+        "zhExample": "她说话时满含温柔。",
+        "note": "指待人接物时温和、小心翼翼的质感，常用于形容情感与态度。；近：gentleness, softness 反：harshness, cruelty"
+      },
+      {
+        "term": "mistake A for B",
+        "pos": "phrase",
+        "meaning": "把 A 误认为 B",
+        "enExample": "Don't mistake silence for agreement.",
+        "zhExample": "别把沉默误当作同意。",
+        "note": "常用于表达\"因表面相似而产生误判\"，语气比 confuse 更重。；近：confuse A with B, take A for B"
+      },
+      {
+        "term": "absence",
+        "pos": "n.",
+        "meaning": "缺席；缺乏；不存在",
+        "enExample": "The absence of noise made her calm.",
+        "zhExample": "没有噪音让她平静下来。",
+        "note": "the absence of sth 表示\"某物的缺失\"，常用于议论文中作对比。；近：lack, want 反：presence"
+      },
+      {
+        "term": "invisible",
+        "pos": "adj.",
+        "meaning": "看不见的；隐形的",
+        "enExample": "Kindness is often invisible but powerful.",
+        "zhExample": "善意常隐形却有力。",
+        "note": "文中形容温柔藏在细微处、不易被察觉；引申为\"不被重视却真实存在\"。；近：unseen, hidden 反：visible, obvious"
+      },
+      {
+        "term": "judgment",
+        "pos": "n.",
+        "meaning": "评判；判断（力）",
+        "enExample": "Listen without judgment.",
+        "zhExample": "不带评判地去倾听。",
+        "note": "without judgment 是高频搭配，表示\"不带批判/先入为主地接纳\"。；近：assessment, opinion"
+      },
+      {
+        "term": "make room for",
+        "pos": "phrase",
+        "meaning": "为……腾出空间 / 留出余地",
+        "enExample": "We must make room for new ideas.",
+        "zhExample": "我们得给新想法留余地。",
+        "note": "本义指物理空间，文中引申为\"在心里给某人感受以位置\"。；近：leave space for, accommodate"
+      },
+      {
+        "term": "unhurried",
+        "pos": "adj.",
+        "meaning": "不慌不忙的；从容的",
+        "enExample": "He walked with an unhurried pace.",
+        "zhExample": "他步履从容。",
+        "note": "由 un- + hurried 构成，形容节奏舒缓、不被外界催促。；近：relaxed, leisurely 反：hurried, rushed"
+      },
+      {
+        "term": "gentleness",
+        "pos": "n.",
+        "meaning": "温和；温厚",
+        "enExample": "Treat yourself with gentleness.",
+        "zhExample": "对自己温和些。",
+        "note": "是 tenderness 的近亲词，更偏性格层面的\"不粗暴\"。；近：mildness, tenderness 反：harshness"
+      },
+      {
+        "term": "scold",
+        "pos": "v.",
+        "meaning": "责骂；训斥",
+        "enExample": "Stop scolding yourself.",
+        "zhExample": "别再责备自己了。",
+        "note": "常用于长辈对晚辈或人对自己苛刻时的语境。；近：rebuke, blame 反：praise, comfort"
+      },
+      {
+        "term": "soften",
+        "pos": "v.",
+        "meaning": "软化；（态度/心肠）变柔",
+        "enExample": "Her smile softened his anger.",
+        "zhExample": "她的微笑化解了他的怒气。",
+        "note": "文中 the self softens 表示\"自我在善意下卸下防备\"。；近：mellow, ease 反：harden, toughen"
+      },
+      {
+        "term": "under pressure",
+        "pos": "phrase",
+        "meaning": "在压力下",
+        "enExample": "People make mistakes under pressure.",
+        "zhExample": "人压力下会犯错。",
+        "note": "文中 not ... under pressure alone 强调\"并非只靠压力才能成长\"。；近：under stress, under strain"
+      },
+      {
+        "term": "rebellion",
+        "pos": "n.",
+        "meaning": "反叛；反抗",
+        "enExample": "Her art was a rebellion against silence.",
+        "zhExample": "她的艺术是对沉默的反叛。",
+        "note": "quiet rebellion 是文学化搭配，指\"以安静方式对抗主流价值\"。；近：revolt, resistance"
+      },
+      {
+        "term": "equate A with B",
+        "pos": "phrase",
+        "meaning": "把 A 等同于 B；视 A 与 B 为一回事",
+        "enExample": "Don't equate money with happiness.",
+        "zhExample": "别把金钱等同于幸福。",
+        "note": "常用于批判某种错误等式，如把\"喧哗=价值\"。；近：identify A with B, treat A as B"
       }
     ]
   }

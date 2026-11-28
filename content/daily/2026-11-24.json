@@ -51,27 +51,136 @@
   "essay": {
     "title": "知足的尺度",
     "author": "佚名",
-    "paragraphs": [],
+    "paragraphs": [
+      "We are taught to count. The number in the account, the steps on the phone, the years on a résumé — so much of modern life is a ledger. Yet there is a different kind of wealth, one that does not appear in any column: the sense that what is here, tonight, is enough. Contentment is not the prize at the end of a long climb. It is the ground you stand on while you climb.",
+      "It is easily mistaken for giving up. In fact it asks something harder: to look closely at the life you already have and refuse to call it a waiting room. The warm cup, the window slightly open, the friend who remembers your birthday — these are not small consolations on the way to something better. They are the thing itself, arriving quietly, asking only that you notice.",
+      "Wanting more is not a flaw. A seed would never become a tree without reaching for light. But wanting more can become a noise that drowns out what is already singing. We chase the next milestone and, on reaching it, immediately see another. The horizon keeps its distance not because we are failing, but because it was never meant to be arrived at. It is there to pull us forward, not to judge how far we have come.",
+      "So tonight, try an experiment. Before you plan tomorrow, name three things you would not trade. Say them slowly, as if someone were listening. You may find that enough is not a number after all — it is a posture, a way of standing in your own life with both feet, unhurried, and strangely full."
+    ],
+    "translations": [
+      "我们被教会去数数。账户里的数字、手机上的步数、履历上的年头——现代生活的很大一部分是一本账簿。可还有一种财富，不会出现在任何一栏里：那就是觉得此刻、今晚，已经足够的感觉。知足不是漫长攀登尽头的一份奖品，而是你攀登时脚下的地面。",
+      "它很容易被误认为是放弃。其实它要求的是更难的事：仔细看看你已经拥有的生活，拒绝把它称为一间候车室。温热的杯子、微微敞开的窗、记得你生日的朋友——这些不是通往更好事物路上的小小安慰。它们就是那件事物本身，安静地到来，只求你留意。",
+      "想要更多并不是缺点。种子若不向着光伸展，永远长不成树。但\"想要更多\"也可能变成一种噪音，盖过已经在歌唱的东西。我们追逐下一个里程碑，刚一抵达，立刻又看见另一个。地平线始终保持着距离，不是因为我们失败，而是因为它本就不是用来抵达的。它在那里，是为了拉我们向前，而不是评判我们已走了多远。",
+      "所以今晚，试一个小实验。在计划明天之前，说出三件你不愿拿去交换的东西。慢慢地说，仿佛有人在听。你也许会发现，\"足够\"终究不是一个数字——它是一种姿态，是双脚站在自己生活里的样子，从容，并且奇怪地感到圆满。"
+    ],
     "grammar": [
       {
         "point": "1. that 同位语从句 + 嵌套 what 主语从句",
-        "example": "",
+        "example": "...the sense that what is here, tonight, is enough.",
         "note": "讲解：that 引导同位语从句，解释抽象名词 the sense 的具体内容——注意它不充当从句成分，也没有\"which/that 引导定从\"的指代作用（对比：the sense that/which I had 才是定语从句）。从句内部 what is here, tonight 又是一个 what 主语从句，what 在从句中作主语（\"此处此刻的东西\"），整体作 is enough 的主语。tonight 是插入的时间副词，前后逗号让它带上了停顿感。整句可译为\"那种觉得今晚眼前这一切已经足够的感受\"。"
       },
       {
         "point": "2. 省略关系代词的定语从句 + while 时间状语从句",
-        "example": "",
+        "example": "It is the ground (that) you stand on while you climb.",
         "note": "讲解：(that) you stand on 修饰 the ground，关系代词在从句中作介词 on 的宾语，因此可以省略；介词 on 保留在从句末尾，不可丢掉（stand on the ground）。while you climb 是 while 引导的时间状语从句，此处强调两个动作同时进行：\"攀登时脚下始终踩着的地面\"。主句与从句共用 you，形成前后对称的修辞效果。"
       },
       {
         "point": "3. 含蓄虚拟条件（would + without 动名词）与 as if 虚拟",
-        "example": "",
+        "example": "A seed would never become a tree without reaching for light. ／ Say them slowly, as if someone were listening.",
         "note": "讲解：第一句没有 if，却用 without + 动名词 表达含蓄的虚拟条件，相当于 A seed would never become a tree if it did not reach for light。这是对现在情况的假设：主句用 would + 动词原形，与 without reaching 呼应。第二句 as if someone were listening 是 as if 引导的方式状语从句，表示与事实相反的假设，谓语用过去式 were（各人称均可），而非 was——\"仿佛真有人在听\"，其实并没有。"
       },
       {
         "point": "4. not because... but because... 并列 + be meant to + how 宾语从句 + 不定式对照",
-        "example": "",
+        "example": "The horizon keeps its distance not because we are failing, but because it was never meant to be arrived at. It is there to pull us forward, not to judge how far we have come.",
         "note": "讲解：not because A, but because B 连接两个 because 原因状语从句，构成\"不是因为……而是因为……\"的强对比，前后结构完全对称。be meant to do 意为\"本意是要做……；注定要做……\"，此处用被动不定式 to be arrived at（到达地平线是\"被抵达\"的对象），介词 at 不可省略。how far we have come 是 judge 的宾语从句，用陈述语序（不是 how far have we come），现在完成时 have come 强调\"到目前为止走过的路\"。to pull us forward, not to judge... 是两个并列不定式，后一个被 not 否定，形成目的对照。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "ledger",
+        "pos": "n. 名词",
+        "meaning": "账簿，分类账；文中比喻\"人生像一本不断计算的账\"",
+        "enExample": "He keeps a careful ledger of every expense.",
+        "zhExample": "他把每一笔开销都仔细记在账上。",
+        "note": "地道用法：modern life is a ledger 现代生活是一本账；keep a ledger 记账。；近义：account book, record | 相关：balance sheet 资产负债表"
+      },
+      {
+        "term": "column",
+        "pos": "n. 名词",
+        "meaning": "栏，列；（报纸的）专栏",
+        "enExample": "Her name never appeared in the column of winners.",
+        "zhExample": "她的名字从未出现在获奖者那一栏。",
+        "note": "地道用法：appear in any column 出现在任何一栏里；a newspaper column 报纸专栏。；近义：entry, item（条目） | 相关：row 行"
+      },
+      {
+        "term": "contentment",
+        "pos": "n. 名词",
+        "meaning": "知足，心满意足（形容词 content；动词 content）",
+        "enExample": "Contentment comes from noticing, not from having more.",
+        "zhExample": "知足来自留意，而非拥有更多。",
+        "note": "地道用法：Contentment is not the prize... 知足不是奖品；be content with what you have 对所拥有的感到满足。；近义：satisfaction, fulfillment | 反义：dissatisfaction, restlessness"
+      },
+      {
+        "term": "be mistaken for",
+        "pos": "phr. 短语",
+        "meaning": "被误认为是……（主动式 mistake A for B 把 A 误认为 B）",
+        "enExample": "Quietness is often mistaken for weakness.",
+        "zhExample": "安静常被误认为是软弱。",
+        "note": "地道用法：be easily mistaken for giving up 很容易被误认为放弃；mistake him for his brother 把他误认成他哥哥。；近义：be taken for, be confused with | 反义：be recognized as"
+      },
+      {
+        "term": "waiting room",
+        "pos": "phr. 短语",
+        "meaning": "候车室、候诊室；文中比喻\"临时过渡、尚未真正开始的地方\"",
+        "enExample": "Stop treating today as a waiting room for tomorrow.",
+        "zhExample": "别把今天当成明天的候车室。",
+        "note": "地道用法：refuse to call it a waiting room 拒绝把生活称作候车室；life is not a waiting room 生活不是等待室。；近义：holding area | 相关：limbo 悬而未决的状态"
+      },
+      {
+        "term": "consolation",
+        "pos": "n. 名词",
+        "meaning": "安慰，慰藉（动词 console）",
+        "enExample": "He found consolation in the plain beauty of ordinary days.",
+        "zhExample": "他在平常日子的朴素之美中找到了安慰。",
+        "note": "地道用法：small consolations 小小的安慰；a consolation prize 安慰奖。；近义：comfort, solace | 反义：disappointment, blow"
+      },
+      {
+        "term": "reach for",
+        "pos": "phr.v. 短语动词",
+        "meaning": "伸手去够；努力追求、试图获得",
+        "enExample": "A plant will reach for the window even in a dark room.",
+        "zhExample": "即使在暗室里，植物也会朝着窗户伸展。",
+        "note": "地道用法：reach for light 向着光伸展；reach for a dream / reach for the phone 追逐梦想／伸手拿电话。；近义：strive for, stretch toward | 相关：reach out 伸出（手／联系）"
+      },
+      {
+        "term": "drown out",
+        "pos": "phr.v. 短语动词",
+        "meaning": "（声音）盖过、淹没；压过（更细微的声音或感受）",
+        "enExample": "The traffic drowned out the birdsong.",
+        "zhExample": "车流的噪音盖过了鸟鸣。",
+        "note": "地道用法：a noise that drowns out what is already singing 盖过已在歌唱之声的噪音；drown out the applause 盖过掌声。；近义：overwhelm, mask, drown | 反义：amplify, bring out"
+      },
+      {
+        "term": "milestone",
+        "pos": "n. 名词",
+        "meaning": "里程碑，重要节点（人生或项目中的标志性时刻）",
+        "enExample": "Finishing the course felt like a real milestone.",
+        "zhExample": "完成这门课程像是真正跨过了一个里程碑。",
+        "note": "地道用法：chase the next milestone 追逐下一个里程碑；reach a milestone 到达一个节点。；近义：landmark, turning point, benchmark"
+      },
+      {
+        "term": "horizon",
+        "pos": "n. 名词",
+        "meaning": "地平线；复数 horizons 常指\"眼界、前景\"",
+        "enExample": "Travel widened her horizons more than any book.",
+        "zhExample": "旅行比任何书都更开阔了她的眼界。",
+        "note": "地道用法：The horizon keeps its distance. 地平线始终保持距离；broaden one's horizons 开阔眼界。；近义：skyline, prospect（前景） | 相关：horizon line 水平线"
+      },
+      {
+        "term": "posture",
+        "pos": "n. 名词",
+        "meaning": "姿势，姿态；比喻\"面对生活的态度、站位\"",
+        "enExample": "Gratitude is less a feeling than a posture.",
+        "zhExample": "感恩与其说是一种感觉，不如说是一种姿态。",
+        "note": "地道用法：enough is a posture \"足够\"是一种姿态；an open posture toward life 对生活的开放姿态。；近义：stance, bearing, attitude | 相关：posture 也指\"姿态/立场\"（policy posture）"
+      },
+      {
+        "term": "unhurried",
+        "pos": "adj. 形容词",
+        "meaning": "不慌不忙的，从容的（un- 否定前缀 + hurried）",
+        "enExample": "He spoke in an unhurried voice that calmed the room.",
+        "zhExample": "他用不慌不忙的声音说话，让整个房间都安静下来。",
+        "note": "地道用法：unhurried, and strangely full 从容，并且奇怪地感到圆满；an unhurried pace 从容的节奏。；近义：leisurely, calm, relaxed | 反义：hurried, rushed, frantic"
       }
     ]
   }

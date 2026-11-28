@@ -376,7 +376,22 @@ function copyAudio() {
   if (!fs.existsSync(AUDIO_SRC)) return 0;
   ensureDir(AUDIO_DIST);
   const files = fs.readdirSync(AUDIO_SRC).filter((f) => f.endsWith(".mp3"));
-  files.forEach((f) => safeCopy(path.join(AUDIO_SRC, f), path.join(AUDIO_DIST, f)));
+  let copied = 0;
+  files.forEach((f) => {
+    const src = path.join(AUDIO_SRC, f);
+    const dest = path.join(AUDIO_DIST, f);
+    try {
+      // 目标已存在且大小一致则跳过：避免逐文件 rmSync+copy 在不稳定磁盘上失败，
+      // 也避免 0 字节音频在每次构建时被反复删除重建。
+      const srcSize = fs.statSync(src).size;
+      if (fs.existsSync(dest) && fs.statSync(dest).size === srcSize) return;
+      fs.copyFileSync(src, dest);
+      copied++;
+    } catch (e) {
+      // 单个音频复制失败不应中断整站构建
+      console.warn(`⚠️ 跳过音频复制失败：${f}（${e.code || e.message}）`);
+    }
+  });
   return files.length;
 }
 

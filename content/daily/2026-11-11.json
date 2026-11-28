@@ -51,27 +51,136 @@
   "essay": {
     "title": "回到真实的自己",
     "author": "佚名",
-    "paragraphs": [],
+    "paragraphs": [
+      "We spend so much of our lives performing — polishing the edges, hiding the parts we think are unacceptable, and offering the world a version of ourselves that is easier to approve of. But somewhere beneath the performance is a quieter truth: you were never meant to be a finished, flawless product. You were meant to be a person, which means you are allowed to be a work in progress.",
+      "The trouble with pretending is that it is exhausting. When we constantly monitor what we reveal, we trade intimacy for image. We begin to believe that if people saw the whole of us — the doubts, the fears, the ordinary mess — they would turn away. So we shrink, and in shrinking, we slowly lose the very connection we were trying to protect.",
+      "Self-acceptance is not the same as giving up. It does not mean refusing to grow. It means looking at your real self without flinching, and saying, \"This is where I am.\" Only from that honest ground can real change begin — because you cannot build a better life on a foundation of pretending.",
+      "So today, try this small act of courage: speak one true sentence you usually keep to yourself. Tell a friend what scares you, or admit what you do not know. The world will not fall apart. More likely, someone will recognize themselves in your honesty, and quietly, the freedom of being real will begin."
+    ],
+    "translations": [
+      "我们一生中太多时光都在\"表演\"——打磨自己的棱角，藏起那些自认为不可接纳的部分，向世界呈现一个更容易被认可的自己。但在表演之下，藏着一个更安静的真相：你从来不必是一个完成、无瑕的产品。你本该是一个\"人\"，这就意味着，你可以理直气壮地，仍是一件\"未完成的作品\"。",
+      "伪装的问题在于，它令人精疲力竭。当我们不断审视自己展露了什么，我们便用\"形象\"交换了\"亲密\"。我们开始相信：如果别人看见完整的我们——那些怀疑、恐惧、平凡的狼狈——他们便会转身离去。于是我们退缩，而在退缩中，我们慢慢失去了自己本想守护的那份联结。",
+      "自我接纳，不等于放弃。它不意味着拒绝成长。它意味着，毫不回避地凝视真实的自己，然后说：\"我就在这里，这就是此刻的我。\"唯有站在这片诚实的土地上，真正的改变才能开始——因为你无法在\"伪装\"的地基上，建造更好的生活。",
+      "所以今天，请试着做一件小小的勇敢之事：说出一句你通常藏在心底的真话。告诉朋友你害怕什么，或承认你并不知晓的事。世界不会因此崩塌。更可能的是，会有人在你的诚实里认出自己；而\"真实\"带来的那份自由，便悄然开始。"
+    ],
     "grammar": [
       {
         "point": "1. be meant to do + 过去分词作前置定语",
-        "example": "",
+        "example": "you were never meant to be a finished, flawless product",
         "note": "be meant to do 意为\"本应／注定要做某事\"，此处 were meant to be 译作\"本该是\"，带\"被设计成如此\"的被动意味。否定 never meant to be 即\"从来不必是\"。 finished 与 flawless 是过去分词转化来的形容词，作前置定语修饰 product，分别表\"已完成、无瑕疵的\"。过去分词前置常带\"被动／完成\"色彩。"
       },
       {
         "point": "2. 动名词作介词宾语 ＋ that 表语从句",
-        "example": "",
+        "example": "The trouble with pretending is that it is exhausting.",
         "note": "pretending 是动名词，作介词 with 的宾语；\"the trouble with doing sth\" 是常见结构，意为\"做某事的问题／麻烦在于\"。 系动词 is 之后由 that 引导表语从句（that it is exhausting），说明主语 the trouble 的具体内容。that 在表语从句中不充当成分、不可省。"
       },
       {
         "point": "3. Only ＋ 状语前置引起部分倒装",
-        "example": "",
+        "example": "Only from that honest ground can real change begin",
         "note": "\"Only + 状语\"（此处为介词短语 from that honest ground）置于句首表示强调时，主句须部分倒装：助动词 can 提到主语 real change 之前。 还原为正常语序即 \"Real change can begin only from that honest ground.\" 这是英语强调\"唯一条件\"的常用倒装结构，朗读时 can 需重读。"
       },
       {
         "point": "4. 并列动名词作宾语 ＋ without ＋ 动名词",
-        "example": "",
+        "example": "It means looking at your real self without flinching, and saying ...",
         "note": "looking at ... 与 saying ... 是由 and 连接的并列动名词短语，共同作动词 means 的宾语（mean doing 表示\"意味着做某事\"）。 without flinching 中 flinching 也是动名词，作介词 without 的宾语，构成否定伴随状语，译作\"毫不退缩地\"。注意：介词后无论语义如何，一律接动名词而非原形动词。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "perform",
+        "pos": "v.",
+        "meaning": "表演；行事（文中指\"伪装、扮演一个角色\"）",
+        "enExample": "We perform for others long before we perform on stage.",
+        "zhExample": "我们在登台前，早已在别人面前\"表演\"了很久。",
+        "note": "文中 perform 不是舞台表演，而是指为了迎合外界而\"扮演\"某个形象，含轻微贬义。；近：act, pretend 反：be oneself"
+      },
+      {
+        "term": "polish the edges",
+        "pos": "phrase",
+        "meaning": "打磨棱角（喻：修饰、遮掩不完美之处）",
+        "enExample": "We spend years polishing the edges of who we are.",
+        "zhExample": "我们花数年打磨自己的棱角。",
+        "note": "polish 本义\"擦亮、润饰\"，edges 指性格或言行中\"尖锐、不被接纳\"的部分，整体喻指自我修饰。；近：refine, smooth over"
+      },
+      {
+        "term": "meant to be",
+        "pos": "phrase",
+        "meaning": "本该是；注定是（be meant to do 的被动）",
+        "enExample": "You were never meant to be perfect.",
+        "zhExample": "你从来不必完美。",
+        "note": "were never meant to be 表示\"从来不是被设计/注定成……的\"，常用于表达对某种期待的否定。；近：supposed to be, destined to be"
+      },
+      {
+        "term": "flawless",
+        "pos": "adj.",
+        "meaning": "无瑕的；完美的",
+        "enExample": "No one expects a flawless life, only an honest one.",
+        "zhExample": "没人期待无瑕的人生，只期待诚实的人生。",
+        "note": "由 flaw（瑕疵）+ -less（无）构成，文中修饰 product，讽刺\"把人当作无瑕商品\"的荒谬。；近：perfect, impeccable 反：flawed, imperfect"
+      },
+      {
+        "term": "work in progress",
+        "pos": "phrase",
+        "meaning": "进行中的作品；仍在成长的人",
+        "enExample": "Be patient; you are a work in progress.",
+        "zhExample": "对自己耐心些，你本就是一件进行中的作品。",
+        "note": "原指未完工的工程/画作，文中引申为\"允许自己尚未完成、仍在成长\"，是一句极暖的自我接纳用语。；近：unfinished business"
+      },
+      {
+        "term": "exhausting",
+        "pos": "adj.",
+        "meaning": "令人精疲力竭的",
+        "enExample": "Pretending to be fine is more exhausting than being honest.",
+        "zhExample": "装作一切都好，比诚实更累人。",
+        "note": "-ing 结尾形容词修饰\"事物/经历\"令人如何；-ed 结尾（exhausted）修饰\"人\"感到如何。；近：tiring, draining 反：refreshing, energizing"
+      },
+      {
+        "term": "trade A for B",
+        "pos": "phrase",
+        "meaning": "用 A 交换／换取 B",
+        "enExample": "Don't trade your peace for approval.",
+        "zhExample": "别用内心的安宁去换取他人的认可。",
+        "note": "文中 trade intimacy for image 表示\"用亲密换取形象\"，暗示一种得不偿失的交换。；近：exchange A for B, swap A for B"
+      },
+      {
+        "term": "shrink",
+        "pos": "v.",
+        "meaning": "退缩；缩小；畏缩",
+        "enExample": "Fear made him shrink from the conversation.",
+        "zhExample": "恐惧让他从对话中退缩。",
+        "note": "文中指因害怕被拒绝而在关系里\"缩小自己\"，是不及物用法 shrink from / shrink back。；近：recoil, withdraw, retreat 反：expand, open up"
+      },
+      {
+        "term": "flinch",
+        "pos": "v.",
+        "meaning": "退缩；畏缩（尤指面对痛苦或真相时）",
+        "enExample": "She looked at the truth without flinching.",
+        "zhExample": "她毫不畏缩地直视真相。",
+        "note": "without flinching 是高频搭配，表示\"毫不回避、直面\"，文中形容接纳真实自己时的勇气。；近：wince, recoil, back down"
+      },
+      {
+        "term": "foundation",
+        "pos": "n.",
+        "meaning": "地基；基础；根基",
+        "enExample": "Honesty is the foundation of real trust.",
+        "zhExample": "诚实是真正信任的基础。",
+        "note": "on a foundation of ... 表示\"建立在……的基础之上\"，文中隐喻\"伪装的地基不牢\"。；近：basis, groundwork, root"
+      },
+      {
+        "term": "turn away",
+        "pos": "phrase",
+        "meaning": "转身离去；拒绝接纳；赶走",
+        "enExample": "They will not turn away when you show your real self.",
+        "zhExample": "当你展现真实的自己，他们不会转身离去。",
+        "note": "文中 they would turn away 指\"他人会因看到真实的你而离开\"，是伪装者最深的恐惧。；近：walk away, reject, dismiss"
+      },
+      {
+        "term": "recognize",
+        "pos": "v.",
+        "meaning": "认出；识别出（共鸣）",
+        "enExample": "Someone will recognize themselves in your story.",
+        "zhExample": "会有人在你的故事里认出自己。",
+        "note": "recognize themselves in your honesty 意为\"在你的诚实里照见／认出自己\"，是极美的共情表达。；近：identify, see, relate to"
       }
     ]
   }

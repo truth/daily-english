@@ -51,27 +51,136 @@
   "essay": {
     "title": "我们随身携带的图书馆",
     "author": "佚名",
-    "paragraphs": [],
+    "paragraphs": [
+      "We think of memory as a shelf, a neat row of labeled boxes. In truth it is more like a room we keep rearranging. The dates blur; the facts slip away. What stays is oddly particular — the smell of rain on hot pavement, the way someone said your name, a kitchen light left on at dusk. We do not keep the whole day. We keep one small, warm piece of it.",
+      "That is why a photograph can disappoint us. It shows what happened, not what it felt like. Memory edits for feeling, not for accuracy. It softens the sharp edges, lets the unimportant fall away, and returns to us a scene lit from within. The people we love are, in the end, made of these unguarded moments rather than their finest achievements.",
+      "Of course memory is not always kind. It can hold a careless word for years, replay an old embarrassment at midnight. What we choose to revisit becomes, quietly, the furniture of our inner life. To remember gently is not to lie; it is to decide which chair we will sit in.",
+      "So today, take one ordinary moment — a cup of tea, a hand on a door, a laugh from another room — and give it your full attention for a few seconds. Say to yourself, this is worth keeping. Years from now, it may be the small light that guides you home."
+    ],
+    "translations": [
+      "我们总以为记忆是一只架子，一排贴着标签、整整齐齐的盒子。其实它更像一间我们不断重新布置的房间。日期模糊了，事实悄悄溜走。留下的却是些古怪而具体的细节——热柏油路上雨水的气味，某个人念你名字的方式，黄昏时亮着的一盏厨房灯。我们并未留住一整天，只留住了它小小的一块、温热的一块。",
+      "这就是为什么一张照片会让我们失望。它呈现的是发生了什么，而不是当时的感受。记忆为\"感觉\"剪辑，不为准确剪辑。它磨平锋利的棱角，让不重要的东西落下，还给我们一个从内里被照亮的场景。说到底，我们所爱的人，是由这些毫无防备的瞬间构成的，而非他们最光鲜的成就。",
+      "当然，记忆并不总是温柔。它能把一个漫不经心的字眼攥上多年，在午夜重放一次陈旧的难堪。我们选择重温什么，便悄然成了内心生活的家具。温和地记住，并不是说谎；而是决定我们要坐哪一把椅子。",
+      "所以今天，拿一个平常的瞬间——一杯茶、搭在门上的一只手、从另一个房间传来的一声笑——给它几秒钟完整的注意力。对自己说：这个值得留下。多年以后，它也许就是那盏引你回家的小小灯光。"
+    ],
     "grammar": [
       {
         "point": "1. what 引导主语从句（主—系—表结构）",
-        "example": "",
+        "example": "What stays is oddly particular. ／ What we choose to revisit becomes, quietly, the furniture of our inner life.",
         "note": "讲解：what 引导的是主语从句，本身在从句中充当成分：第一句 What stays 中 what 作主语（\"留下来的东西\"）；第二句 What we choose to revisit 中 what 作 revisit 的宾语（\"我们选择重温的东西\"）。两句都是\"主—系—表\"：What stays + is + particular；What we choose to revisit + becomes + the furniture。注意 what 从句整体作主语时谓语用单数（is / becomes）。第二句中的 quietly 是插入的副词，修饰整句语气，可提到句首或删去而不改变语法。"
       },
       {
         "point": "2. what 引导宾语从句 + not 对比并列",
-        "example": "",
+        "example": "It shows what happened, not what it felt like.",
         "note": "讲解：动词 shows 后接两个并列的 what 宾语从句：what happened（发生了什么，what 作主语）与 what it felt like（感觉如何，what 作 like 的宾语）。not 否定第二个从句，构成\"是 A，不是 B\"的强对比，是英语中极常用的收束式表达。类似结构：It tells you what is true, not what is comfortable. 注意 feel like 中的 like 是介词，不可省略。"
       },
       {
         "point": "3. 省略关系代词的定语从句 + rather than 并列 + 插入语",
-        "example": "",
+        "example": "The people (that) we love are, in the end, made of these unguarded moments rather than their finest achievements.",
         "note": "讲解：(that) we love 是修饰 The people 的定语从句；关系代词 that/whom 在从句中作 love 的宾语，因此可以省略。in the end 是插入语（\"说到底\"），用逗号隔开，删去不影响句子完整。be made of A rather than B 中 rather than 连接两个并列名词短语，意为\"是 A 而非 B\"，rather than 后的成分与前面保持形式对等（these unguarded moments ↔ their finest achievements）。"
       },
       {
         "point": "4. 不定式作主语 + which 宾语从句 + be worth doing",
-        "example": "",
+        "example": "To remember gently is not to lie; it is to decide which chair we will sit in. ／ Say to yourself, this is worth keeping.",
         "note": "讲解：第一句主语是动词不定式 To remember gently，表语也是不定式 to lie / to decide——不定式作主表语时前后形式对称；分号连接两个独立分句，it 回指前面的不定式短语。which chair we will sit in 是 decide 的宾语从句，which chair 作 sit in 的宾语，介词 in 保留在从句末尾（口语与书面语均可）。第二句 worth keeping 是\"形容词 + 动名词\"结构：动名词用主动形式表达被动含义（\"值得被保留\"），不能写成 worth being kept。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "rearrange",
+        "pos": "v. 动词",
+        "meaning": "重新布置，重新安排（文中 rearranging 为动名词）",
+        "enExample": "She rearranges the furniture every spring.",
+        "zhExample": "她每年春天都重新摆放家具。",
+        "note": "地道用法：a room we keep rearranging 一间不断被重新布置的房间；rearrange a meeting 改期会议。；近义：reorganize, reshuffle | 反义：leave as is"
+      },
+      {
+        "term": "blur",
+        "pos": "v. 动词",
+        "meaning": "使模糊，变模糊；（记忆、界限）变得不清",
+        "enExample": "After ten years, the details began to blur.",
+        "zhExample": "十年之后，细节开始模糊了。",
+        "note": "地道用法：The dates blur. 日期模糊了；blur the line between A and B 模糊 A 与 B 的界限。；近义：dim, cloud, obscure | 反义：sharpen, clarify"
+      },
+      {
+        "term": "slip away",
+        "pos": "phr.v. 短语动词",
+        "meaning": "悄悄溜走，悄然消逝（尤指时间、机会、记忆）",
+        "enExample": "The afternoon slipped away without our noticing.",
+        "zhExample": "那个下午不知不觉就溜走了。",
+        "note": "地道用法：the facts slip away 事实悄然溜走；let a chance slip away 让机会溜走。；近义：fade, vanish, steal away | 反义：remain, stay put"
+      },
+      {
+        "term": "particular",
+        "pos": "adj. 形容词",
+        "meaning": "具体的，特定的；讲究的，挑剔的",
+        "enExample": "She is particular about the coffee she drinks.",
+        "zhExample": "她对喝的咖啡很讲究。",
+        "note": "地道用法：oddly particular 古怪而具体；be particular about 对……很讲究。；近义：specific, distinct | 反义：general, vague"
+      },
+      {
+        "term": "pavement",
+        "pos": "n. 名词",
+        "meaning": "人行道（英式英语；美式常用 sidewalk）；路面",
+        "enExample": "Rain steamed off the hot pavement.",
+        "zhExample": "雨水在灼热的路面上蒸腾起雾气。",
+        "note": "地道用法：hot pavement 被晒热的人行道/路面；on the pavement 在人行道上。；近义：sidewalk (美), footpath | 相关：roadway 车行道"
+      },
+      {
+        "term": "at dusk",
+        "pos": "phr. 短语",
+        "meaning": "在黄昏时分（天渐黑、尚未全暗的时刻）",
+        "enExample": "The lights come on at dusk.",
+        "zhExample": "灯在黄昏时亮起。",
+        "note": "地道用法：left on at dusk 黄昏时亮着；at dawn 在黎明（对照记忆）。；近义：at twilight, at sundown | 反义：at dawn"
+      },
+      {
+        "term": "accuracy",
+        "pos": "n. 名词",
+        "meaning": "准确性，精确度（形容词 accurate）",
+        "enExample": "Memory favors meaning over accuracy.",
+        "zhExample": "记忆看重意义胜过准确。",
+        "note": "地道用法：edits for feeling, not for accuracy 为感受而剪辑，非为准确；with accuracy 准确地。；近义：precision, exactness | 反义：inaccuracy, error"
+      },
+      {
+        "term": "soften",
+        "pos": "v. 动词",
+        "meaning": "使变柔和，缓和，减轻（文中 softens 为第三人称单数）",
+        "enExample": "Time softens even the sharpest grief.",
+        "zhExample": "时间连最尖锐的悲伤也会使之柔和。",
+        "note": "地道用法：soften the sharp edges 磨平锋利的棱角；soften the blow 缓和打击。；近义：ease, mellow, cushion | 反义：harden, intensify"
+      },
+      {
+        "term": "unguarded",
+        "pos": "adj. 形容词",
+        "meaning": "毫无防备的，不设防的；不小心的",
+        "enExample": "We are most ourselves in unguarded moments.",
+        "zhExample": "我们在毫无防备的时刻最像自己。",
+        "note": "地道用法：unguarded moments 毫无防备的瞬间；an unguarded remark 失言。；近义：off-guard, open, unwary | 反义：guarded, cautious"
+      },
+      {
+        "term": "revisit",
+        "pos": "v. 动词",
+        "meaning": "重访，重温；再次审视（想法、记忆）",
+        "enExample": "He revisited the house in his dreams.",
+        "zhExample": "他在梦里重访了那座房子。",
+        "note": "地道用法：choose to revisit 选择重温；revisit a decision 重新考虑一个决定。；近义：revisit = go back to, reexamine | 相关：recall 回忆"
+      },
+      {
+        "term": "furniture",
+        "pos": "n. 名词",
+        "meaning": "家具（集合名词，不可数）；文中比喻\"内心长期摆放的东西\"",
+        "enExample": "Old habits are the furniture of the mind.",
+        "zhExample": "旧习惯是心智里的家具。",
+        "note": "地道用法：the furniture of our inner life 内心生活的家具；a piece of furniture 一件家具。；近义：fittings, fixtures | 相关：belongings 所有物"
+      },
+      {
+        "term": "be worth doing",
+        "pos": "phr. 句型",
+        "meaning": "值得做……（worth 后接动名词，主动形式表被动含义）",
+        "enExample": "This book is worth reading twice.",
+        "zhExample": "这本书值得读两遍。",
+        "note": "地道用法：this is worth keeping 这值得留下；be worth doing / be worth it 值得（做）。；近义：deserve to be done, be worthwhile | 反义：not be worth the trouble"
       }
     ]
   }

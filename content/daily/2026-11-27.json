@@ -51,27 +51,136 @@
   "essay": {
     "title": "暮色：什么都不索取的一小时",
     "author": "佚名",
-    "paragraphs": [],
+    "paragraphs": [
+      "Every evening the sky rehearses an ending. The light leans west, turns from gold to rose, then to a thin gray, and for a few minutes nothing in the room seems to require anything of us. Dusk is the one hour that asks for no report. It arrives, lays a hand on the shoulder of the day, and says: you may stop now.",
+      "We are skilled at filling it. We review what we did, what we left undone, what tomorrow will demand. We carry the day's small verdicts into the dark like stones in a pocket. Yet the window does not care how many boxes we ticked. It shows the same patient color, deeper each minute, asking nothing in return.",
+      "There is a kind of honesty in dusk. It does not pretend the day was perfect. It lets unfinished tasks remain unfinished and still makes the street beautiful. Perhaps that is why we step outside without deciding to: the air cools, the edges of things soften, and for a moment we are not the sum of our achievements. We are simply here, watching the light leave, as we have a thousand times before.",
+      "So when the room turns amber tonight, put the list down for a minute. Stand at the window. Let the day be the day it actually was — incomplete, ordinary, and somehow enough. Dusk will not fix anything. It will only remind you that you were allowed to be tired, and that tomorrow can wait until morning."
+    ],
+    "translations": [
+      "每天傍晚，天空都在预演一场结束。光线向西倾斜，从金色转为玫瑰色，再转为薄薄的灰；有那么几分钟，房间里没有什么东西似乎要求我们做些什么。暮色是唯一一小时不索取报告的时光。它到来，把手搭在白昼的肩上，说：你现在可以停下来了。",
+      "我们很擅长把这一小时填满。我们复盘做了什么、没做完什么、明天又会要求什么。我们把一天里那些小小的判决像口袋里的石头一样带进黑暗。可是窗户并不在乎我们勾掉了多少个方框。它只是呈现同一种耐心的颜色，每一分钟都更深一些，不求任何回报。",
+      "暮色里有一种诚实。它不假装这一天完美无缺；它让未完成的事保持未完成，却依然让街道变得美丽。也许这就是为什么我们没打定主意就走到了户外：空气变凉，万物的轮廓变柔，有那么一刻，我们不再是自己所有成就的总和。我们只是在这里，看着光离去，就像过去一千次那样。",
+      "所以今晚，当房间变成琥珀色时，把清单放下一分钟。站到窗前。让这一天就是它实际上的样子——不完整、平凡，却不知怎么地已经足够。暮色不会解决任何问题。它只会提醒你：你被允许疲惫，明天可以等到早晨再说。"
+    ],
     "grammar": [
       {
         "point": "1. 三个并列 what 宾语从句 + leave + 宾语 + 过去分词宾补",
-        "example": "",
+        "example": "We review what we did, what we left undone, what tomorrow will demand.",
         "note": "讲解：review 后接三个由 what 引导的宾语从句并列，what 在各自从句中分别作 did 的宾语、left 的宾语和 demand 的宾语，三者结构对称，形成\"做了的／没做的／将要来的\"三段式排比。第二个从句中 leave + 宾语 + undone 是 leave 复合宾语结构，过去分词 undone 作宾语补足语，表示\"使……处于未完成的状态\"（同类：leave the door open / leave the work unfinished）。"
       },
       {
         "point": "2. that 定语从句 + 并列谓语 + 冒号引出直接引语",
-        "example": "",
+        "example": "Dusk is the one hour that asks for no report. It arrives, lays a hand on the shoulder of the day, and says: you may stop now.",
         "note": "讲解：that asks for no report 是修饰 the one hour 的限制性定语从句，that 在从句中作主语，不可省略（先行词被 the one 强调，关系词多用 that）。第二句主语 It 后面是三个并列谓语动词 arrives, lays, and says，共用同一主语，节奏紧凑，把暮色写成了一个 action 连续的动作主体。冒号后 you may stop now 是直接引语，省去了引号和 that，读起来更像一句耳语。"
       },
       {
         "point": "3. why 表语从句 + without + 动名词 + as 引导的方式状语从句",
-        "example": "",
+        "example": "Perhaps that is why we step outside without deciding to: ... We are simply here, watching the light leave, as we have a thousand times before.",
         "note": "讲解：why we step outside... 是 why 引导的表语从句，置于 is 之后说明原因（对比：That is because... 后接具体原因）。without deciding to 中 to 后面省略了 step outside，避免重复——不定式符号 to 可单独保留指代前文动作。watching the light leave 是现在分词短语作伴随状语，其中 watch + 宾语 + 动词原形（watch the light leave）强调整个过程。as we have a thousand times before 是 as 引导的方式状语从句，have 后省略 watched the light leave，用现在完成时表示\"此前已有上千次\"。"
       },
       {
         "point": "4. 省略关系代词的定语从句 + be allowed to do 被动 + 并列 that 宾语从句",
-        "example": "",
+        "example": "Let the day be the day (that) it actually was. ... It will only remind you that you were allowed to be tired, and that tomorrow can wait until morning.",
         "note": "讲解：the day (that) it actually was 中关系代词在定语从句里作表语，可以省略；主句 Let the day be... 是 let + 宾语 + 省略 to 的不定式（宾补）结构。remind you that... and that... 后接两个由 that 引导的并列宾语从句，第二个 that 不可省略（并列宾从保留连词更清晰）。were allowed to be tired 是 be allowed to do 的被动结构，主语 you 是\"被允许\"的对象；until morning 是时间状语，呼应前文\"明天可以等到早晨再说\"。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "rehearse",
+        "pos": "v. 动词",
+        "meaning": "排练，预演；文中\"天空每天都在预演一场结束\"",
+        "enExample": "She rehearsed the conversation before she called.",
+        "zhExample": "她在打电话之前把那番话预演了一遍。",
+        "note": "地道用法：rehearse an ending 预演结局；rehearse a speech 练习演讲；rehearse in one's mind 在心里排演。；近义：practice, run through | 名词：rehearsal 排练"
+      },
+      {
+        "term": "lean",
+        "pos": "v. 动词",
+        "meaning": "倾斜，倚靠；文中\"光线向西倾斜\"",
+        "enExample": "The sun leaned low over the fields.",
+        "zhExample": "太阳低低地斜挂在田野上方。",
+        "note": "地道用法：lean west 向西斜；lean against the wall 靠墙；lean forward 身体前倾（专注或感兴趣）。；近义：tilt, incline, rest against | 相关：lean on sb 依靠某人"
+      },
+      {
+        "term": "require",
+        "pos": "v. 动词",
+        "meaning": "要求，需要；文中\"没有什么似乎要求我们做些什么\"",
+        "enExample": "The job requires patience more than speed.",
+        "zhExample": "这份工作需要的与其说是速度，不如说是耐心。",
+        "note": "地道用法：require sth of sb 向某人要求某物；require doing / to be done 需要被做（主动表被动）；be required by law 法律要求。；近义：demand, ask for, need | 名词：requirement 要求"
+      },
+      {
+        "term": "lay a hand on",
+        "pos": "phr. 短语",
+        "meaning": "把手搭在……上；文中拟人化地写暮色\"把手搭在白昼肩上\"",
+        "enExample": "He laid a hand on my shoulder and said nothing.",
+        "zhExample": "他把手搭在我肩上，什么也没说。",
+        "note": "地道用法：lay a hand on sb's shoulder 把手搭在某人的肩上；否定式 not lay a hand on sb 也可表示\"不动某人一根指头（不伤害）\"。；近义：put a hand on, rest a hand on | 相关：lay down 放下；lay off 解雇"
+      },
+      {
+        "term": "leave undone",
+        "pos": "phr. 短语",
+        "meaning": "留下未做、未完成（leave + 宾语 + 过去分词宾补）",
+        "enExample": "There will always be something left undone.",
+        "zhExample": "总会有事情留着没做完。",
+        "note": "地道用法：what we left undone 我们没做的事；leave the work unfinished 把工作留着没完成；leave sth to sb 把某事交给某人。；近义：leave unfinished, fail to do | 反义：get done, complete"
+      },
+      {
+        "term": "verdict",
+        "pos": "n. 名词",
+        "meaning": "裁决，判定；文中指一天结束时我们给自己的\"小判决\"",
+        "enExample": "Don't pass verdict on the whole day before dusk.",
+        "zhExample": "别在暮色之前就给整天定论。",
+        "note": "地道用法：the day's small verdicts 一天里的小小判决；reach a verdict 作出裁决；a verdict on sth 对某事的定论。；近义：judgment, decision, ruling | 相关：verify v. 核实"
+      },
+      {
+        "term": "tick",
+        "pos": "v. 动词",
+        "meaning": "打勾，勾选；文中\"勾掉了多少个方框\"（即待办清单）",
+        "enExample": "I ticked three items off my list before lunch.",
+        "zhExample": "午饭前我在清单上划掉了三项。",
+        "note": "地道用法：tick boxes 勾选方框／走流程；tick sth off (the list) 把某项从清单上划掉；英式英语常用，美式多用 check。；近义：check off, mark | 相关：to-do list 待办清单"
+      },
+      {
+        "term": "patient",
+        "pos": "adj. 形容词",
+        "meaning": "有耐心的，忍耐的；文中\"耐心的颜色\"指暮色日复一日、不急不躁地到来",
+        "enExample": "Be patient with yourself; growth is slow.",
+        "zhExample": "对自己有点耐心，成长是缓慢的。",
+        "note": "地道用法：a patient color 耐心的颜色（移就修辞）；be patient with sb 对某人有耐心；patiently 副词形式。；近义：tolerant, enduring, unhurried | 反义：impatient, hasty | 同形异义：patient n. 病人"
+      },
+      {
+        "term": "in return",
+        "pos": "phr. 短语",
+        "meaning": "作为回报；文中\"不求任何回报\"",
+        "enExample": "She helped us freely, asking nothing in return.",
+        "zhExample": "她无私地帮助我们，不求任何回报。",
+        "note": "地道用法：ask nothing in return 不求回报；in return for sth 作为对某事的回报；return a favour 还人情。；近义：as payment, in exchange | 相关：in turn 依次、反过来"
+      },
+      {
+        "term": "the sum of",
+        "pos": "phr. 短语",
+        "meaning": "……的总和；文中\"我们不再只是自己所有成就的总和\"",
+        "enExample": "A life is more than the sum of its successes.",
+        "zhExample": "人生不只是它那些成功之和。",
+        "note": "地道用法：the sum of one's achievements 某人成就的总和；be more than the sum of its parts 整体大于部分之和。；近义：the total of, the entirety of | 相关：sum up 总结"
+      },
+      {
+        "term": "amber",
+        "pos": "adj./n. 形容词/名词",
+        "meaning": "琥珀色（的）；文中\"房间变成琥珀色\"",
+        "enExample": "The room turned amber as the sun went down.",
+        "zhExample": "太阳落山时，房间变成了琥珀色。",
+        "note": "地道用法：turn amber 变成琥珀色（系动词 turn + 颜色形容词）；amber light 黄灯（交通灯中位于红绿之间）。；近义：golden, honey-coloured | 相关：dusk 暮色，twilight 黄昏"
+      },
+      {
+        "term": "incomplete",
+        "pos": "adj. 形容词",
+        "meaning": "不完整的，未完成的（in- 否定前缀 + complete）",
+        "enExample": "The draft was incomplete, but it was a start.",
+        "zhExample": "草稿还不完整，但那是一个开始。",
+        "note": "地道用法：incomplete, ordinary, and somehow enough 不完整、平凡，却已足够；an incomplete sentence 不完整句。；近义：unfinished, partial | 反义：complete, whole, finished"
       }
     ]
   }

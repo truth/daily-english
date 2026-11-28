@@ -5,27 +5,136 @@
   "essay": {
     "title": "好奇，那安静的火花",
     "author": "佚名",
-    "paragraphs": [],
+    "paragraphs": [
+      "Curiosity is often mistaken for a child's habit — something we are supposed to outgrow. Yet the most interesting adults I know have kept it carefully, like a small flame carried through a windy life. Curiosity is not about having all the answers. It is about staying willing to ask one more question when the easy answer has already arrived.",
+      "When we let curiosity lead, the ordinary day opens in surprising ways. A walk we have taken a hundred times becomes new because we notice the crack in the pavement, the way light falls on a wall, the stranger's song hummed two doors down. We stop performing competence and start wondering again. In that wondering, the world grows larger and kinder than the one we had mapped.",
+      "Curiosity also asks for a little courage, because it means admitting we do not yet know. It lets us begin clumsily, without the polished edge we usually hide behind. The person who stays curious is rarely bored, and rarely boring, because they treat each encounter as a door rather than a wall. What we learn matters less than the fact that we kept the door unlocked.",
+      "You do not need a grand quest to stay curious. Tomorrow, choose one small thing you have stopped noticing — the taste of your morning tea, the name of a tree on your street — and ask it a question. That quiet spark, fed a little each day, will keep your life from going dim. The world, after all, is still full of answers waiting for someone brave enough to wonder."
+    ],
+    "translations": [
+      "好奇常常被误认为只是孩子的习惯——一种我们本该随着长大而抛弃的东西。然而我所认识最有趣的那些成年人，都小心翼翼地保留着它，像在风雨人生里捧着的一簇小火。好奇，不等于拥有所有答案。它意味着：当那个轻而易举的答案已经到来时，我们仍愿意多问一个问题。",
+      "当我们任由好奇引领，平凡的日子便以出人意料的方式敞开。一条走过百遍的路也会变新，因为我们留意到了路面的裂缝、光落在墙上的样子、隔两扇门之外陌生人哼唱的歌。我们停止表演\"我很在行\"，重新开始了发问。就在这种发问里，世界变得比我们绘制的那张地图更大、也更温柔。",
+      "好奇也需要一点勇气，因为它意味着承认我们尚且不知。它让我们笨拙地起步，不再躲在那层我们通常用来遮掩的、打磨光滑的外壳后面。保持好奇的人很少感到无聊，也很少无趣，因为他们把每次相遇都当作一扇门，而非一堵墙。我们学到什么，远不如\"我们一直让那扇门不上锁\"这件事实重要。",
+      "要保持好奇，你并不需要一场宏大的追寻。明天，选一件你早已不再留意的小事——晨茶的味道、街边一棵树的名字——然后向它提一个问题。那簇安静的火花，被日复一日地添上一点点柴，自会让你的生命不至黯淡。毕竟，这世界仍满是答案，等着某个足够勇敢去发问的人。"
+    ],
     "grammar": [
       {
         "point": "1. 省略关系词的定语从句 ＋ be supposed to do",
-        "example": "",
+        "example": "something we are supposed to outgrow",
         "note": "we are supposed to outgrow 是修饰 something 的定语从句，关系代词 that / which 作 outgrow 的宾语被省略（宾语可省）。还原即 \"something (that) we are supposed to outgrow\"。 be supposed to do 意为\"应该／本该做某事\"，此处 are supposed to outgrow 译作\"本该随着长大而抛弃\"，带\"社会预期\"的意味。注意：supposed 的 -ed 不发音为 /t/，易误读。"
       },
       {
         "point": "2. 动名词作表语 ＋ when 时间状语从句 ＋ 现在完成时",
-        "example": "",
+        "example": "It is about staying willing to ask one more question when the easy answer has already arrived.",
         "note": "staying willing ... 是动名词短语作介词 about 的宾语（about 后接名词性成分），其中 staying ＋ 形容词 willing 构成\"保持某种状态\"结构（keep/stay + adj.）。 when 引导时间状语从句，从句谓语 has already arrived 用现在完成时，强调\"轻而易举的答案已经到来\"这一对现在（是否还愿发问）有影响的既成事实。"
       },
       {
         "point": "3. treat...as... 结构 ＋ rather than 平行并列",
-        "example": "",
+        "example": "they treat each encounter as a door rather than a wall",
         "note": "treat A as B 为固定搭配，意为\"把 A 当作 B\"，as 在此是介词，后接名词 a door。 rather than 连接两个对等的名词短语 a door 与 a wall，表示\"而非、而不是\"，构成平行并列。rather than 强调取舍，朗读时 wall 前可略停顿以突出对比。"
       },
       {
         "point": "4. what 主语从句 ＋ than 比较级 ＋ that 同位语从句",
-        "example": "",
+        "example": "What we learn matters less than the fact that we kept the door unlocked.",
         "note": "What we learn 是 what 引导的主语从句，what 既引导从句又充当 learn 的宾语，整体等于 \"the thing that we learn\"，在句中作主语。 主句谓语 matters less than ... 是比较结构；the fact 后接 that 引导的同位语从句（that we kept the door unlocked），that 不充当成分、不可省，用来解释 fact 的具体内容。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "curiosity",
+        "pos": "n.",
+        "meaning": "好奇心；求知欲",
+        "enExample": "Her curiosity about other cultures led her to travel alone.",
+        "zhExample": "她对异文化的好奇心促使她独自旅行。",
+        "note": "文中作全文主题词，指一种持续向世界发问、不愿止步于既定答案的内在状态，而非单纯的\"八卦\"。；近：inquisitiveness, interest 反：indifference, apathy"
+      },
+      {
+        "term": "outgrow",
+        "pos": "v.",
+        "meaning": "因长大而抛弃；长得超出（衣物尺寸）",
+        "enExample": "He eventually outgrew his fear of the dark.",
+        "zhExample": "他终于长大，不再怕黑了。",
+        "note": "out- 表\"超越\"，grow 为\"成长\"，合起来指\"长大后不再需要／不再适合\"。文中 something we are supposed to outgrow 即\"我们本该长大就甩掉的东西\"。；近：discard (with age), leave behind"
+      },
+      {
+        "term": "flame",
+        "pos": "n.",
+        "meaning": "火焰；热情；火花",
+        "enExample": "Keep the flame of your dream alive.",
+        "zhExample": "让你梦想的火焰长明。",
+        "note": "文中 a small flame 喻指被小心保留的\"好奇心\"，承接全文\"安静的火花（spark）\"意象，强调其微小却须持续护持。；近：fire, spark, glow 反：extinguish (v. 熄灭)"
+      },
+      {
+        "term": "competence",
+        "pos": "n.",
+        "meaning": "能力；称职；干练",
+        "enExample": "She handled the crisis with great competence.",
+        "zhExample": "她极为干练地处理了危机。",
+        "note": "文中 performing competence 指\"表演出一副很在行的样子\"，暗含\"把能力当面具\"的讽刺，与后文\"重新发问\"形成对照。；近：capability, proficiency 反：incompetence"
+      },
+      {
+        "term": "polish",
+        "pos": "v.",
+        "meaning": "打磨；润饰；使光洁",
+        "enExample": "He polished his speech until it sounded natural.",
+        "zhExample": "他把演讲稿打磨到自然流畅。",
+        "note": "文中 the polished edge 指\"被打磨光滑的外壳／棱角\"，喻指人用来遮掩笨拙、显得完美的外在包装。；近：refine, smooth 反：roughen"
+      },
+      {
+        "term": "clumsily",
+        "pos": "adv.",
+        "meaning": "笨拙地；不熟练地",
+        "enExample": "She clumsily tried to explain her feelings.",
+        "zhExample": "她笨嘴拙舌地试图解释自己的感受。",
+        "note": "由 clumsy (adj.) + -ly 构成。文中 begin clumsily 意为\"笨拙地起步\"，作者借此肯定\"不完美地开始\"本身就是好奇的勇气。；近：awkwardly, ineptly 反：gracefully, skillfully"
+      },
+      {
+        "term": "encounter",
+        "pos": "n./v.",
+        "meaning": "相遇；遭遇；邂逅",
+        "enExample": "A chance encounter changed the direction of his life.",
+        "zhExample": "一次偶遇改变了他的人生方向。",
+        "note": "文中 each encounter 指\"每一次（与人事物的）相遇\"。作名词时常带\"不期而遇\"色彩；作动词可接 difficulty / a problem。；近：meeting, brush 反：avoidance"
+      },
+      {
+        "term": "bored / boring",
+        "pos": "adj.",
+        "meaning": "bored 感到无聊的（修饰人）；boring 令人无聊的（修饰事物/人）",
+        "enExample": "Reading is his best cure for boredom.",
+        "zhExample": "阅读是他排遣无聊最好的办法。",
+        "note": "文中 rarely bored, and rarely boring 用一对反义形容词平行：前者说\"自己不无聊\"，后者说\"也不让别人觉得无趣\"，精准点出好奇的好处。；近：weary / tedious 反：engaged / interesting"
+      },
+      {
+        "term": "unlocked",
+        "pos": "adj./v.",
+        "meaning": "未上锁的；开锁",
+        "enExample": "She left the gate unlocked by mistake.",
+        "zhExample": "她不小心没锁大门。",
+        "note": "文中 kept the door unlocked 是隐喻，把\"保持开放、愿意接纳新知\"比作\"不让门上锁\"，与 encounter as a door 呼应。；近：open 反：locked, shut"
+      },
+      {
+        "term": "quest",
+        "pos": "n.",
+        "meaning": "追寻；探索；求索",
+        "enExample": "The book is a quest for meaning in modern life.",
+        "zhExample": "这本书是对现代生活意义的追寻。",
+        "note": "a grand quest 指\"宏大的追寻\"，文中否定它：\"保持好奇不需要一场远征\"，把门槛降到日常小事。；近：pursuit, search 反：indifference"
+      },
+      {
+        "term": "dim",
+        "pos": "adj.",
+        "meaning": "黯淡的；模糊的；微弱的",
+        "enExample": "His memory of the event has grown dim.",
+        "zhExample": "他对那件事的记忆已变得模糊。",
+        "note": "文中 keep your life from going dim 意为\"让你的生命不至黯淡\"，与开头 small flame 形成首尾意象闭环。；近：faint, dull 反：bright, vivid"
+      },
+      {
+        "term": "wonder",
+        "pos": "v./n.",
+        "meaning": "v. 发问；想知道 n. 惊奇；奇事",
+        "enExample": "Children wonder about everything.",
+        "zhExample": "孩子们对一切都充满好奇。",
+        "note": "文中 brave enough to wonder 的 wonder 为动词\"发问、好奇\"；前文 start wondering again 同根。名词义常为 a sense of wonder（惊奇感）。；近：marvel, question 反：ignore"
       }
     ]
   }

@@ -51,27 +51,136 @@
   "essay": {
     "title": "我们安静归属的地方",
     "author": "佚名",
-    "paragraphs": [],
+    "paragraphs": [
+      "Belonging is often mistaken for a place on a map — a town we were born in, a house we return to. Yet the truest belonging I have known is never about geography. It is the feeling of being met, not merely seen; of being allowed to arrive as we are, without performing a tidier version of ourselves.",
+      "We find it in small, unremarkable moments. A friend who remembers the name of our anxiety. A kitchen where someone cooks without being asked. A silence shared with another that asks for nothing. Belonging grows in these ordinary rooms, not in loud declarations.",
+      "And here is the quiet part: belonging is not only found, it is made. We offer it to others before we are sure we have it ourselves. The stranger we welcome, the colleague we include, the child we listen to — each small act builds a place where someone else can finally exhale.",
+      "You do not need to earn your seat at the table. You were never meant to. Today, belong somewhere by letting one person belong to you — and notice how the room warms. Home, it turns out, is less a location than a practice we keep choosing."
+    ],
+    "translations": [
+      "归属感常常被误认为地图上的一个点——我们出生的城镇、我们归去的房屋。然而我所体验过最真切的归属，从来与地理无关。它是一种\"被接住\"而非仅仅\"被看见\"的感觉；是允许我们带着原本的样子抵达，而不必扮演一个更体面的自己。",
+      "我们在一桩桩不起眼的微小时刻里找到它。一个记得我们焦虑之名姓的朋友。一间有人无需吩咐便为你下厨的厨房。一段与另一个人共享、无所索求的安静。归属感生长在这些平凡的房间里，而非响亮的宣言之中。",
+      "而最安静的秘密在于：归属感不只被发现，它也被亲手缔造。我们在尚未确信自己拥有它之前，就先把它给予别人。我们迎接的陌生人、我们纳入的同事、我们倾听的孩子——每一个小小的举动，都在搭建一个让另一个人终于得以松一口气的地方。",
+      "你不必挣得自己在那张桌子旁的座位。你从来都不必。今天，去某个地方归属吧——方式是让一个人归属于你——然后看看房间如何暖了起来。原来，家与其说是一个地点，不如说是一种我们不断选择去做的练习。"
+    ],
     "grammar": [
       {
         "point": "1. without + 动名词（performing 作介词宾语）",
-        "example": "",
+        "example": "without performing a tidier version of ourselves",
         "note": "without 是介词，其后必须接名词性成分；此处接动名词 performing（perform 的 -ing 形式），构成介词短语作状语，表示\"不……地\"。 动名词兼具动词与名词特征：performing 后仍可带宾语 a tidier version of ourselves。注意区分：介词后一律用 -ing（动名词），不可用原形动词。"
       },
       {
         "point": "2. who 引导的限制性定语从句",
-        "example": "",
+        "example": "A friend who remembers the name of our anxiety",
         "note": "who 引导限制性定语从句，修饰先行词 a friend，在从句中作主语，指人用 who（也可用 that）。还原即 \"a friend [who] remembers ...\"。 该从句用一个具体画面（\"记得你焦虑之名\"的朋友）来定义抽象的 belonging，是英语中常见的\"名词 + 定语从句\"细节展开写法，比直说更生动。"
       },
       {
         "point": "3. 被动语态的平行对照（is found / is made）",
-        "example": "",
+        "example": "belonging is not only found, it is made",
         "note": "两个分句均为一般现在时被动语态（is + 过去分词）。not only ... (but) also ... 本应连接对称成分，此处 but 省略，靠逗号与 it is made 形成\"不是被发现，而是被缔造\"的对照。 被动强调\"归属感\"承受的动作，突出作者立意：归属既能\"被找到\"，更能由人主动\"被做出来\"，把主语从被动接受转为主动创造。"
       },
       {
         "point": "4. 插入语 it turns out + less A than B 比较 + 定语从句",
-        "example": "",
+        "example": "Home, it turns out, is less a location than a practice we keep choosing.",
         "note": "it turns out 是插入语（= 结果表明／原来），前后用逗号隔开，可位于句中，不影响主干 \"Home is less a location than a practice\"。 less A than B 是比较结构，意为\"与其说 A，不如说 B\"，less 后接名词 a location，than 后接平行名词 a practice。 句末 we keep choosing 是省略关系词 that / which 的定语从句，修饰 a practice（that 作 choose 的宾语可省）。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "belonging",
+        "pos": "n. / v.",
+        "meaning": "归属感（n.）；属于、应归入（v. belong）",
+        "enExample": "A sense of belonging is vital to our well-being.",
+        "zhExample": "归属感对我们的幸福感至关重要。",
+        "note": "全文主题词。belonging 指\"在某个群体或空间中感到被接纳、安顿\"的心理状态，而非单纯\"属于某处\"。动词 belong 后接 to / somewhere，如 belong to you（属于你）。；近：connection, acceptance 反：alienation, isolation"
+      },
+      {
+        "term": "geography",
+        "pos": "n.",
+        "meaning": "地理；地形；地理分布",
+        "enExample": "The geography of the region shapes how people live.",
+        "zhExample": "该地区的地理条件塑造了人们的生活方式。",
+        "note": "文中 never about geography 字面为\"与地理无关\"，喻指归属感不取决于出生地或坐标，而取决于人与人的连接。；近：terrain, landscape"
+      },
+      {
+        "term": "performing",
+        "pos": "v.（perform 的现在分词）",
+        "meaning": "表演；履行；做出（某种样子）",
+        "enExample": "He was merely performing confidence he did not feel.",
+        "zhExample": "他只是在表演自己并不具备的自信。",
+        "note": "文中 without performing a tidier version of ourselves 指\"不必表演出一个更体面／更妥帖的自己\"。perform 在此带贬义，暗指\"为了被接纳而装\"。；近：act, play a role 反：be oneself"
+      },
+      {
+        "term": "unremarkable",
+        "pos": "adj.",
+        "meaning": "平凡的；不引人注目的；普通的",
+        "enExample": "She led a quiet, unremarkable life.",
+        "zhExample": "她度过了一段安静而平凡的人生。",
+        "note": "un-（不）+ remarkable（显著的）。文中 small, unremarkable moments 指\"不起眼的小瞬间\"，与后文 ordinary rooms 呼应，强调归属藏在日常而非盛大之处。；近：ordinary, commonplace 反：remarkable, striking"
+      },
+      {
+        "term": "anxiety",
+        "pos": "n.",
+        "meaning": "焦虑；忧虑；不安",
+        "enExample": "Talking helped ease her anxiety.",
+        "zhExample": "倾诉缓解了她的焦虑。",
+        "note": "文中 the name of our anxiety 把抽象的焦虑拟人化为\"有名字的东西\"，喻指被朋友准确理解、叫出名字的安心感。；近：worry, unease 反：calm, ease"
+      },
+      {
+        "term": "declarations",
+        "pos": "n.（declaration 复数）",
+        "meaning": "宣言；声明；宣告",
+        "enExample": "The company issued a public declaration of its values.",
+        "zhExample": "公司公开发表了价值宣言。",
+        "note": "文中 loud declarations 与 ordinary rooms 对照，指\"高声的宣告／口号\"，作者借此点出归属是做出来的、不是喊出来的。；近：statement, proclamation 反：silence, reticence"
+      },
+      {
+        "term": "exhale",
+        "pos": "v.",
+        "meaning": "呼气；舒出（一口气）；松一口气",
+        "enExample": "She closed her eyes and exhaled slowly.",
+        "zhExample": "她闭上眼，缓缓吐出一口气。",
+        "note": "文中 finally exhale 用\"终于呼出一口气\"比喻人在被接纳后卸下紧绷、身心放松的状态，是全文最温柔的意象之一。；近：breathe out, relax 反：inhale, tense up"
+      },
+      {
+        "term": "earn",
+        "pos": "v.",
+        "meaning": "挣得；赢得；博得",
+        "enExample": "He earned their trust through honesty.",
+        "zhExample": "他以诚实赢得了他们的信任。",
+        "note": "文中 earn your seat 意为\"挣得你的座位／资格\"，作者否定它：归属感不是靠表现换来的奖赏。；近：deserve, gain 反：forfeit, lose"
+      },
+      {
+        "term": "seat",
+        "pos": "n.",
+        "meaning": "座位；席位；（喻）一席之地",
+        "enExample": "Everyone deserves a seat at the decision-making table.",
+        "zhExample": "每个人都该在决策桌上有一席之地。",
+        "note": "文中 your seat at the table 是习语，喻指\"在某个群体／关系中的一席之地、被接纳的资格\"。；近：place, chair, spot"
+      },
+      {
+        "term": "warms",
+        "pos": "v.（warm 三单）",
+        "meaning": "变暖；使温暖；变得亲切",
+        "enExample": "Her smile warmed the whole room.",
+        "zhExample": "她的微笑让整个房间都暖了起来。",
+        "note": "文中 how the room warms 双关：既指物理上\"房间暖了起来\"，更指关系／氛围因彼此接纳而\"升温、变得温情\"。；近：heat, soften, brighten 反：cool, chill"
+      },
+      {
+        "term": "location",
+        "pos": "n.",
+        "meaning": "位置；地点；场所",
+        "enExample": "The location of the new school is convenient.",
+        "zhExample": "新学校的选址很便利。",
+        "note": "文中 less a location than a practice 与 geography 呼应收束：家不是\"地点\"，而是\"练习\"。location 强调可标定的物理坐标。；近：place, site, spot 反：—"
+      },
+      {
+        "term": "practice",
+        "pos": "n.",
+        "meaning": "练习；实践；惯常做法",
+        "enExample": "Kindness is a daily practice, not a one-time act.",
+        "zhExample": "善意是日复一日的练习，不是一次性的举动。",
+        "note": "文中 a practice we keep choosing 把\"家／归属\"重新定义为\"不断主动选择的实践\"，是全文的立意句，动词 keep choosing 强调其持续性。；近：habit, routine, discipline 反：neglect"
       }
     ]
   }
