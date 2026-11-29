@@ -1,0 +1,187 @@
+{
+  "date": "2026-11-29",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "preheat",
+      "pos": "v.",
+      "phonetic": "/ˌpriːˈhiːt/",
+      "meaning": "预热（烤箱、锅等）",
+      "enExample": "Preheat the oven to 180 degrees before you put the cake in.",
+      "zhExample": "把蛋糕放进去之前，先把烤箱预热到 180 度。",
+      "note": "pre-（提前）+ heat（加热）→ 提前加热。烘焙菜谱的第一句话几乎都是 Preheat the oven to...。高频搭配：preheated oven（已预热的烤箱）。注意重音在后：pre-HEAT。"
+    },
+    {
+      "word": "defrost",
+      "pos": "v.",
+      "phonetic": "/ˌdiːˈfrɒst/",
+      "meaning": "解冻；除霜",
+      "enExample": "Remember to defrost the chicken in the fridge overnight, not on the counter.",
+      "zhExample": "记得把鸡肉提前一晚放冰箱解冻，不要放在台面上化。",
+      "note": "de-（去除）+ frost（霜冻）→ 除霜、解冻。微波炉上的 defrost 按键就是解冻档。安全小知识：肉类应在冰箱冷藏室缓慢解冻，而不是室温下化冻。名词形式是 defrosting。"
+    },
+    {
+      "word": "grate",
+      "pos": "v.",
+      "phonetic": "/ɡreɪt/",
+      "meaning": "磨碎、擦丝（奶酪、蔬菜等）",
+      "enExample": "Grate some Parmesan cheese over the pasta before serving.",
+      "zhExample": "上桌前往意面上擦些帕玛森芝士碎。",
+      "note": "用擦丝器（grater）把食材磨成碎末。高频搭配：grated cheese（芝士碎）、grate carrot（擦胡萝卜丝）。注意别和 great（棒的）混淆，发音完全一样——语境会告诉你是谁。"
+    },
+    {
+      "word": "season",
+      "pos": "v. / n.",
+      "phonetic": "/ˈsiːzn/",
+      "meaning": "调味；季节；旺季",
+      "enExample": "Season the soup with a pinch of salt and freshly ground black pepper.",
+      "zhExample": "往汤里加一小撮盐和现磨黑胡椒调味。",
+      "note": "season 最常见的意思是季节，但在厨房里是动词调味。同源逻辑：一年四季的味道变化 → 给食物加味。高频搭配：season to taste（按口味调味）、peak season（旺季）、off season（淡季）。"
+    },
+    {
+      "word": "utensil",
+      "pos": "n.",
+      "phonetic": "/juːˈtensl/",
+      "meaning": "器具、炊具（锅铲、汤勺等）",
+      "enExample": "Wash all the cooking utensils thoroughly after handling raw meat.",
+      "zhExample": "处理完生肉后，要把所有烹饪器具彻底洗干净。",
+      "note": "泛指厨房小工具：cooking utensils（炊具）、kitchen utensils（厨具）、silicone utensils（硅胶铲勺）。相关词：cutlery（刀叉餐具）、appliance（大家电）。读的时候重音在第二音节：u-TEN-sil。"
+    }
+  ],
+  "essay": {
+    "title": "低处所容纳的",
+    "author": "佚名",
+    "paragraphs": [
+      "We are trained to look up. We measure a life by the height of its milestones: the title, the praise, the seat at the head of the table. Humility asks something quieter — that we look down as well, at the ground that has been holding us all along. It is not a small opinion of oneself. It is an accurate one, held lightly.",
+      "The river knows this. It never argues with the stone; it simply goes around. The oak drops its leaves without a speech, and the soil beneath them does not ask for credit. Nothing in nature is diminished by making space. The lowest places are often the fullest — the valley holds the water, the root holds the tree.",
+      "To be humble is not to shrink. It is to stop taking up the whole room with the sound of our own certainty. It leaves a chair open for another view, a pause where a question might enter. Because we can be wrong, we can still learn. Because we do not have the last word, someone else may finish the sentence better.",
+      "Today, try one small thing. Let a plan of yours be changed by a person you would normally overlook. Ask for help before you are expert at hiding need. When you are right, say it more softly. You will not be less for it. You will simply be more roomy — and in that room, more can grow."
+    ],
+    "translations": [
+      "我们被训练着抬头看。我们用里程碑的高度来衡量一生：头衔、赞美、桌子首位的那把椅子。谦逊提出的却是更安静的要求——我们也该低头看看，看看那个一直托着我们的地面。它不是把自己看小，而是把自己看得准确，并且握得轻。",
+      "河流懂得这个道理。它从不与石头争辩，只是绕过去。橡树不发一言地落下叶子，底下的土壤也不讨要功劳。自然界里，没有什么会因为让出空间而变小。最低的地方往往最满——山谷承住水，树根承住树。",
+      "谦逊不是把自己缩小。它只是不再用自己的笃定之声占满整个房间。它为另一种见解留一把空椅，为一个可能冒出来的问题留一段停顿。因为我们会错，所以我们还能学。因为话语权不在我们手里结束，别人或许能把那句话说得更好。",
+      "今天，试一件小事。让你的一项计划被一个你通常会忽略的人改变。别等到把\"藏起需求\"练得炉火纯青，才开口求助。当你是对的，也把话说得轻一点。你不会因此变少，你只是变得更宽敞——而在那片空间里，能长出的东西更多。"
+    ],
+    "grammar": [
+      {
+        "point": "1. 被动语态 + 不定式作主语补足语：We are trained to look up",
+        "example": "We are trained to look up. We measure a life by the height of its milestones...",
+        "note": "结构：主语 + be + 过去分词 + to do。被动语态把动作执行者（社会、教育、环境）隐去，强调\"我们被这样塑造\"，使开头具有普遍性与冷峻感。 要点：主动式是 They train us to look up；变被动后，宾语 us 升为主语 we，而宾补 to look up 保留，成为主语补足语。同类：We are taught to count our wins.（11-28 篇）。 仿写：We are taught to hurry; we must learn to linger. 我们被教着匆忙，却必须学会流连。"
+      },
+      {
+        "point": "2. by + 动名词的被动表达：Nothing is diminished by making space",
+        "example": "Nothing in nature is diminished by making space. The lowest places are often the fullest...",
+        "note": "结构：be + 过去分词（被动）+ by + 动名词短语。by making space 说明\"通过何种方式\"导致被动动作；动名词短语本身保留主动形式。 要点：不定代词 nothing 作主语时谓语用单数（is），且 nothing in nature 是全面否定，句子因此像一条自然定律。后句 the lowest places are often the fullest 用最高级对举，形成格言式节奏。 仿写：Nothing is gained by holding on too tightly. 抓得太紧，什么也得不到。"
+      },
+      {
+        "point": "3. because 原因状语从句 + 情态动词 + 比较级：Because we can be wrong...",
+        "example": "Because we can be wrong, we can still learn. Because we do not have the last word, someone else may finish the sentence better.",
+        "note": "结构：两个 because 从句置于主句之前，形成工整排比；主句分别用 can（可能性）与 may（或许）表达开放态度；句末 better 为副词比较级，修饰 finish。 要点：原因状语前置时用逗号与主句隔开；can be wrong 不是\"可能犯错\"的推测，而是\"具有犯错的能力/可能\"，正是谦逊的认知基础。have the last word 是习语，意为\"说最后一句话、说了算\"。 仿写：Because we can change, we can begin again. Because the story is unfinished, another voice may carry it further. 因为我们会变，所以能重新开始；因为故事未完，另一个声音能把它带得更远。"
+      },
+      {
+        "point": "4. let + 宾语 + be done + 省略关系词的定语从句",
+        "example": "Let a plan of yours be changed by a person (that/whom) you would normally overlook. Ask for help before you are expert at hiding need. When you are right, say it more softly.",
+        "note": "结构：① let + 宾语 + 动词原形，此处宾补为被动式 be changed，意为\"让某事被改变\"；② a person (that/whom) you would normally overlook 中关系代词作 overlook 的宾语，可省略；③ 后两句为祈使句 + before 时间状语 / when 时间状语。 要点：let sth be done 语气温和，不指定谁来做，适合本文\"允许被改变\"的主题。若写成 let a person change your plan 则主动明确，语气更硬。more softly 是比较级副词修饰动词 say。 仿写：Let your mind be widened by a book (that) you would normally skip. 让你的思维被一本你通常会跳过的书拓宽。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "milestone",
+        "pos": "n. 名词",
+        "meaning": "里程碑；人生或项目中的重要节点",
+        "enExample": "Finishing the course was a milestone, but the real learning came afterward.",
+        "zhExample": "完成课程是一个里程碑，但真正的学习在之后。",
+        "note": "地道用法：reach a milestone（到达一个节点）、a major milestone in one's career（职业生涯的重要里程碑）。原文 the height of its milestones 把人生节点写成可量\"高度\"之物，暗含批判。；近义：landmark, turning point / 反义：routine, footnote"
+      },
+      {
+        "term": "humility",
+        "pos": "n. 名词",
+        "meaning": "谦逊，谦卑；不夸大自身重要性的品质",
+        "enExample": "True humility is not thinking less of yourself, but thinking of yourself less.",
+        "zhExample": "真正的谦逊不是看轻自己，而是少想着自己。",
+        "note": "地道用法：with humility（谦逊地）、intellectual humility（智识上的谦逊，承认自己可能错）。注意与 humiliation（羞辱）拼写相近但意思完全不同。；近义：modesty, meekness / 反义：arrogance, conceit"
+      },
+      {
+        "term": "hold lightly",
+        "pos": "phr. 短语",
+        "meaning": "轻轻地握住；不执着、不把某事看得过重",
+        "enExample": "He holds his achievements lightly and keeps learning.",
+        "zhExample": "他把自己的成就看得很淡，始终保持学习。",
+        "note": "地道用法：hold one's opinions lightly（对自己的观点不固执）、hold success lightly（对成功不患得患失）。原文 an accurate one, held lightly 是过去分词短语后置修饰，语气克制。；近义：take sth lightly, be detached from / 反义：cling to, take sth too seriously"
+      },
+      {
+        "term": "argue with",
+        "pos": "phr. 短语",
+        "meaning": "与……争辩；与……较劲（也可指\"与某物对抗\"）",
+        "enExample": "You can't argue with the fact that practice makes better work.",
+        "zhExample": "熟能生巧这个事实无可辩驳。",
+        "note": "地道用法：argue with sb about/over sth（就某事与人争论）；拟人化用法 the river never argues with the stone 表示不硬碰硬。口语中 you can't argue with that 意为\"这点无可辩驳\"。；近义：dispute with, contend against / 反义：yield to, go along with"
+      },
+      {
+        "term": "credit",
+        "pos": "n. 名词",
+        "meaning": "功劳，赞誉；信誉（此处为\"功劳\"）",
+        "enExample": "She gave credit to her team for the idea.",
+        "zhExample": "她把这个点子的功劳归给了团队。",
+        "note": "地道用法：take credit for sth（把功劳揽到自己身上）、give credit where it's due（该归功于谁就归功于谁）、ask for credit（讨要功劳）。原文 the soil does not ask for credit 是精彩拟人。；近义：praise, recognition / 反义：blame, discredit"
+      },
+      {
+        "term": "make space",
+        "pos": "phr. 短语",
+        "meaning": "腾出空间；留出余地（物理空间与心理空间皆可）",
+        "enExample": "We need to make space for new ideas before the old ones fill everything.",
+        "zhExample": "我们需要先为新想法留出余地，免得旧想法占满一切。",
+        "note": "地道用法：make space for sb/sth（为……腾地方/留余地）、make room for 同义。原文 by making space 用动名词作介词宾语，表达\"以让出空间的方式\"。；近义：make room, clear a space / 反义：crowd out, take over"
+      },
+      {
+        "term": "shrink",
+        "pos": "v. 动词",
+        "meaning": "缩小，收缩；退缩，畏缩（shrank / shrunk）",
+        "enExample": "Don't shrink from asking questions just because they seem simple.",
+        "zhExample": "别因为问题看似简单就不敢开口问。",
+        "note": "地道用法：shrink from sth（回避、不敢做）、shrink in size（体积缩小）。原文 not to shrink 明示：谦逊 ≠ 自我萎缩。；近义：contract, cower / 反义：expand, swell, assert"
+      },
+      {
+        "term": "take up",
+        "pos": "phr. 短语",
+        "meaning": "占据（空间/时间）；开始从事；接受（挑战）",
+        "enExample": "His luggage took up half the aisle.",
+        "zhExample": "他的行李占了过道的一半。",
+        "note": "地道用法：take up space（占地方）、take up a hobby（开始一项爱好）、take up an offer（接受提议）。原文 taking up the whole room 是\"占满整个房间\"的生动表达。；近义：occupy, fill / 反义：vacate, give way"
+      },
+      {
+        "term": "certainty",
+        "pos": "n. 名词",
+        "meaning": "确定，确信；确信无疑的事",
+        "enExample": "She answered with complete certainty, though she had not checked the facts.",
+        "zhExample": "她回答得极其确定，尽管并未核实事实。",
+        "note": "地道用法：with certainty（确定地）、know sth for certain（确定知道）、false certainty（虚假的确定感）。原文 the sound of our own certainty 把抽象 certainty 写成可发出声音之物，是隐喻。；近义：conviction, assurance / 反义：doubt, uncertainty"
+      },
+      {
+        "term": "overlook",
+        "pos": "v. 动词",
+        "meaning": "忽略，忽视；俯瞰（一词两义，需按语境判断）",
+        "enExample": "We overlooked the quietest person in the room, who had the best idea.",
+        "zhExample": "我们忽略了房间里最安静的那个人，而他有好主意。",
+        "note": "地道用法：overlook a detail/mistake（忽略细节/错误）、a room overlooking the sea（俯瞰大海的房间）。原文 a person you would normally overlook 指\"通常会被你忽略的人\"。；近义：ignore, miss / 反义：notice, heed"
+      },
+      {
+        "term": "be expert at",
+        "pos": "phr. 短语",
+        "meaning": "擅长……，对……熟练（后接名词或动名词）",
+        "enExample": "He is expert at spotting small errors in a draft.",
+        "zhExample": "他擅长发现草稿中的小错误。",
+        "note": "地道用法：be expert at doing sth；也可用 be an expert in/at sth。原文 before you are expert at hiding need 是反讽：别把\"隐藏需求\"练成专长。；近义：be skilled at, be adept at / 反义：be clumsy at, be new to"
+      },
+      {
+        "term": "roomy",
+        "pos": "adj. 形容词",
+        "meaning": "宽敞的；容量大的（本文引申为\"心胸宽、有容纳力\"）",
+        "enExample": "The bag looks small but it's surprisingly roomy.",
+        "zhExample": "这包看着小，出奇地能装。",
+        "note": "地道用法：a roomy coat/car（宽松的外套/宽敞的车）。原文 be more roomy — and in that room, more can grow 把 roomy 里的 room 拆出，形成一词双关的收尾。；近义：spacious, ample / 反义：cramped, narrow"
+      }
+    ]
+  }
+}
