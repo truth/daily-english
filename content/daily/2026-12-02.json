@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-02",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "hydrate",
+      "pos": "v.",
+      "phonetic": "/ˈhaɪdreɪt/",
+      "meaning": "补水；使水合；给水",
+      "enExample": "Remember to hydrate throughout the day, especially when the weather is hot.",
+      "zhExample": "记得一整天都要补水，尤其天气炎热的时候。",
+      "note": "hydro-（水）词根，和 hydrogen（氢）、hydroelectric（水电）同源。作动词是补水/水合，名词形式 hydration（水合作用）。运动后常说 rehydrate（重新补水）。健康博主最爱提醒：stay hydrated（记得喝水）。"
+    },
+    {
+      "word": "nutrition",
+      "pos": "n.",
+      "phonetic": "/njuˈtrɪʃn/",
+      "meaning": "营养；营养学；营养摄入",
+      "enExample": "A balanced diet provides all the nutrition your body needs to stay healthy.",
+      "zhExample": "均衡的饮食提供身体保持健康所需的全部营养。",
+      "note": "形容词是 nutritious（有营养的），反义 malnutrition（营养不良）。高频搭配：nutrition facts（营养成分表）、food nutrition（食物营养）。和 nutrient（营养素）区分：nutrition 是抽象概念，nutrient 是具体营养成分。包装上那张表就叫 nutrition label。"
+    },
+    {
+      "word": "portion",
+      "pos": "n. / v.",
+      "phonetic": "/ˈpɔːʃn/",
+      "meaning": "一份；部分；分配",
+      "enExample": "The restaurant serves generous portions, so you may want to share a dish.",
+      "zhExample": "这家餐厅份量很足，你或许可以点一道菜分着吃。",
+      "note": "和 part 近义，但 portion 更强调分好的一份，常指食物份量：a small portion（一小份）、portion control（控制份量）。作动词是 portion out（分配）。减肥圈常说 watch your portions（注意份量）。发音 /ˈpɔːʃn/，别漏掉结尾的 shn 音。"
+    },
+    {
+      "word": "workout",
+      "pos": "n.",
+      "phonetic": "/ˈwɜːkaʊt/",
+      "meaning": "锻炼；健身训练",
+      "enExample": "A quick twenty-minute workout in the morning can boost your energy all day.",
+      "zhExample": "早上二十分钟的快捷锻炼能让你一整天精力充沛。",
+      "note": "work（工作）+ out → 把身体练出来。作名词连写 workout，作动词短语要分开写 work out（锻炼；计算出）。高频搭配：morning workout（晨练）、intense workout（高强度训练）、workout routine（健身流程）。健身房里人人都在这个词。"
+    },
+    {
+      "word": "hygiene",
+      "pos": "n.",
+      "phonetic": "/ˈhaɪdʒiːn/",
+      "meaning": "卫生；卫生学；保健",
+      "enExample": "Good personal hygiene, such as washing your hands, helps prevent the spread of illness.",
+      "zhExample": "良好的个人卫生习惯，比如洗手，有助于防止疾病传播。",
+      "note": "词源来自希腊神话里的健康女神 Hygieia。形容词 hygienic（卫生的），反义 unhygienic（不卫生的）。高频搭配：personal hygiene（个人卫生）、dental hygiene（口腔卫生）、hygiene standards（卫生标准）。注意发音 /ˈhaɪdʒiːn/，重音在第一音节。"
+    }
+  ],
+  "essay": null
+}

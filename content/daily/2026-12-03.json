@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-03",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "cope",
+      "pos": "v.",
+      "phonetic": "/koʊp/",
+      "meaning": "应对；处理；应付",
+      "enExample": "Learning to cope with stress is essential for both your health and your career.",
+      "zhExample": "学会应对压力对你的健康和事业都至关重要。",
+      "note": "高频搭配 cope with（应对/处理），几乎固定搭介词 with。名词形式 coping（应对方式），如 coping strategy（应对策略）。和 deal with 近义，但 cope 更强调在困难中撑住、适应。别和 copy（复制）拼混了。"
+    },
+    {
+      "word": "anxious",
+      "pos": "adj.",
+      "phonetic": "/ˈæŋkʃəs/",
+      "meaning": "焦虑的；担忧的；渴望的",
+      "enExample": "It is normal to feel anxious before a big presentation or an important interview.",
+      "zhExample": "在重要演讲或面试前感到焦虑是正常的。",
+      "note": "名词是 anxiety（焦虑），副词 anxiously。高频搭配：feel anxious about（为…担忧）、an anxious wait（焦急的等待）。区分 anxious 和 eager：两者都可译为渴望，但 anxious 常带担忧色彩，eager 是纯期待。发音 /ˈæŋkʃəs/，中间是 ksh 音。"
+    },
+    {
+      "word": "relieve",
+      "pos": "v.",
+      "phonetic": "/rɪˈliːv/",
+      "meaning": "缓解；减轻；解除",
+      "enExample": "A short walk after lunch can relieve stress and refresh your mind.",
+      "zhExample": "午饭后散个步能缓解压力、让头脑清爽。",
+      "note": "名词是 relief（缓解；宽慰），如 a sigh of relief（松一口气）。高频搭配：relieve stress/pain（缓解压力/疼痛）、relieve sb of sth（解除某人的负担）。和 alleviate 近义，但 relieve 更常用。注意别和 release（释放）混淆。"
+    },
+    {
+      "word": "motivate",
+      "pos": "v.",
+      "phonetic": "/ˈmoʊtɪveɪt/",
+      "meaning": "激励；促使；成为…的动机",
+      "enExample": "A clear goal and a small reward can motivate you to keep going when work gets tough.",
+      "zhExample": "明确的目标和一点小奖励能在工作变难时激励你坚持下去。",
+      "note": "名词是 motivation（动力；积极性），形容词 motivated（有动力的），如 self-motivated（自我驱动）。高频搭配：motivate sb to do sth（激励某人做某事）。和 encourage 近义，但 motivate 更强调内在驱动力。词根 mot（移动），和 motion、motor 同源。"
+    },
+    {
+      "word": "frustrated",
+      "pos": "adj.",
+      "phonetic": "/ˈfrʌstreɪtɪd/",
+      "meaning": "沮丧的；受挫的；懊恼的",
+      "enExample": "When a task goes wrong, take a break instead of getting frustrated.",
+      "zhExample": "当任务出了岔子，休息一下，别让自己陷入沮丧。",
+      "note": "动词是 frustrate（使沮丧；挫败），名词 frustration（挫败感）。高频搭配：feel frustrated with/at（对…感到沮丧）、get frustrated（变得烦躁）。区分 frustrated（人感到沮丧）和 frustrating（事情令人沮丧），类似 bored/boring。发音 /ˈfrʌstreɪtɪd/，重音在第一音节。"
+    }
+  ],
+  "essay": {
+    "title": "不掺假的人生",
+    "author": "佚名",
+    "paragraphs": [
+      "We are taught early that honesty is a rule, something to obey when a teacher asks who broke the window. Later we learn a quieter lesson: honesty is not one grand confession but a way of standing in the world. It is the small decision to let our words match what we actually feel, even when the truth is awkward, unfashionable, or hard to explain.",
+      "Most of us do not lie dramatically. We edit. We say \"fine\" when we are tired, \"busy\" when we are afraid, \"maybe\" when the answer is no. Each edit is so slight that it seems harmless, like rounding a number. But edits accumulate. One day we notice that people know a version of us we have spent years maintaining, and we are exhausted by the performance.",
+      "Telling the truth does not mean saying everything. It means refusing to trade our real shape for a flattering outline. It can be gentle: \"I can't this week\" instead of an invented excuse. It can be slow: admitting we were wrong a day after the argument instead of never. Honesty asks for courage, not perfection, and courage often arrives in a very small voice.",
+      "Tonight, try one unedited sentence. Say what you mean to one person who can bear it. Notice how the air changes when nothing needs defending. A life without small lies is not easier, but it is lighter: you have fewer stories to carry, and more of yourself left to spend."
+    ],
+    "translations": [
+      "我们很早就被告知，诚实是一条规矩——老师问\"谁打破了窗户\"时该遵守的规矩。后来我们才学到更安静的一课：诚实不是一次盛大的坦白，而是一种站在世界上的方式。它是那个小小的决定：让说出口的话与真实感受相符，哪怕真相尴尬、不合时宜、难以解释。",
+      "我们大多数人并不撒惊天动地的大谎。我们只是\"润色\"。累了说\"挺好\"，怕了说\"忙\"，想拒绝时说\"再说\"。每一次润色都轻微得像是无害的，像给数字四舍五入。可润色会累积。某天我们发现，别人认识的是一个我们经营了多年的版本，而自己已被这场表演耗得筋疲力尽。",
+      "说真话不等于把一切都讲出来。它意味着拒绝拿真实的自己，去换一个讨人喜欢的轮廓。它可以是温和的：\"这周不行\"，而不是编一个借口。它也可以是迟缓的：争吵过后一天才承认自己错了，而不是永远不认。诚实要的是勇气，不是完美；而勇气常常以一个很小的声音到来。",
+      "今晚，试着说一句不加修饰的话。把真实想法说给一个承受得住的人听。留意当一切都无需辩解时，空气有什么变化。不掺小谎的人生并不会更容易，却会更轻：你要背的故事少了，能拿来过日子的自己多了。"
+    ],
+    "grammar": [
+      {
+        "point": "1. not...but... 并列结构 + 省略关系代词的定语从句",
+        "example": "honesty is not one grand confession but a way of standing in the world. / people know a version of us (that) we have spent years maintaining",
+        "note": "结构：not A but B 连接两个平行成分，否定前者、肯定后者，语气比单说 B 更有力量；此处 A、B 都是名词短语。后一句中 (that) we have spent years maintaining 是定语从句，修饰 a version of us，关系代词 that 作 maintaining 的宾语故可省略；spend years doing sth 是固定搭配。 翻译提示：\"不是一次盛大的坦白，而是一种站在世界上的方式\"——中文同样用\"不是……而是……\"对译，保留对比张力。"
+      },
+      {
+        "point": "2. 不定式作后置定语 + let 复合宾语 + what 引导的宾语从句",
+        "example": "It is the small decision to let our words match what we actually feel...",
+        "note": "结构：to let... 是不定式作后置定语，修饰抽象名词 decision（同样的还有 the first person to arrive）。let our words match... 为 \"let + 宾语 + 动词原形\" 的复合宾语结构，不用 to。what we actually feel 是 what 引导的宾语从句，作 match 的宾语，what 在从句中兼作 feel 的宾语，不能换成 that。 仿写：It is the choice to let our actions match what we believe. 那是让行动与信念相符的选择。"
+      },
+      {
+        "point": "3. 动名词作主语与宾语 + instead of 介词短语表替代",
+        "example": "Telling the truth does not mean saying everything. / \"I can't this week\" instead of an invented excuse.",
+        "note": "结构：动名词短语 Telling the truth 作主语，看作单数，故谓语用 does；mean doing sth 意为\"意味着做某事\"（对比 mean to do sth \"打算做某事\"，意义完全不同）。instead of 是介词短语，后接名词、代词或动名词，表示\"而不是/取代\"，原文分别接名词短语 an invented excuse 和副词 never，形成\"温和但真实 vs 编造或永不承认\"的对照。 注意：admitting we were wrong 中 admitting 后省略了宾语从句连词 that。"
+      },
+      {
+        "point": "4. 比较级 + 不定式/过去分词作后置定语",
+        "example": "you have fewer stories to carry, and more of yourself left to spend.",
+        "note": "结构：fewer 修饰可数名词复数 stories，more of yourself 中 more 作代词，指\"更多的自我\"。to carry 是不定式作后置定语，表示\"要背的\"；left 是过去分词作后置定语，意为\"剩下的\"，to spend 又是不定式修饰 left，形成\"剩余可花的自己\"这一新鲜表达。两个比较级并列，收束全文主题：真话少了修饰，负担反而更轻。 仿写：Fewer excuses to make, more time to live. 少些借口要编，多些日子可过。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "confession",
+        "pos": "n. 名词",
+        "meaning": "坦白，供认；忏悔",
+        "enExample": "Her confession was quiet, but it changed everything.",
+        "zhExample": "她的坦白很轻，却改变了一切。",
+        "note": "地道用法：make a confession（坦白）、a deathbed confession（临终忏悔）、confess to doing sth（承认做过某事）。原文 not one grand confession but a way of standing in the world 把诚实从\"戏剧性的一刻\"拉回\"日常姿态\"。；近义：admission, disclosure / 反义：concealment, denial"
+      },
+      {
+        "term": "awkward",
+        "pos": "adj. 形容词",
+        "meaning": "尴尬的；难处理的；笨拙的",
+        "enExample": "There was an awkward pause before she told the truth.",
+        "zhExample": "她说出真相前有一阵尴尬的停顿。",
+        "note": "地道用法：an awkward silence（尴尬的沉默）、put sb in an awkward position（让某人难堪）、awkward to admit（难以启齿）。原文与 unfashionable, hard to explain 并列，写尽说真话的三种不适。；近义：embarrassing, uneasy, clumsy / 反义：comfortable, smooth, graceful"
+      },
+      {
+        "term": "edit",
+        "pos": "v. 动词",
+        "meaning": "编辑，修改；此处指对真实感受\"动手脚、微调\"",
+        "enExample": "He edited the story until it sounded better than it felt.",
+        "zhExample": "他把故事改到听起来比真实感受体面。",
+        "note": "地道用法：edit sth out（删掉）、edit down（删减）、edited version（剪辑版）。原文一句 We edit. 独立成句，把\"说小谎\"重新命名为\"润色\"，讽刺感极强。；近义：revise, trim, polish / 反义：leave untouched, keep as is"
+      },
+      {
+        "term": "harmless",
+        "pos": "adj. 形容词",
+        "meaning": "无害的，无伤大雅的",
+        "enExample": "The white lie seemed harmless at the time.",
+        "zhExample": "当时看，那句善意的谎似乎无伤大雅。",
+        "note": "地道用法：harmless lie（无伤大雅的谎）、nothing harmful（没什么危害）、look harmless（看着无害）。原文 so slight that it seems harmless 用 so...that... 结构写\"小到让人放下戒心\"。；近义：innocuous, benign / 反义：harmful, damaging, injurious"
+      },
+      {
+        "term": "round a number",
+        "pos": "phr. 短语",
+        "meaning": "四舍五入；引申为\"把事情简化、模糊处理\"",
+        "enExample": "We rounded the numbers off and lost the detail.",
+        "zhExample": "我们把数字取了整，细节也就丢了。",
+        "note": "地道用法：round up（向上取整）、round down（向下取整）、round off（收尾/取整）。原文 like rounding a number 用数学比喻说明：每次只差一点点，但偏差真实存在。；近义：approximate, simplify / 反义：be precise, spell out"
+      },
+      {
+        "term": "accumulate",
+        "pos": "v. 动词",
+        "meaning": "积累，积聚",
+        "enExample": "Small compromises accumulate into a life you barely recognize.",
+        "zhExample": "小小的妥协会累积成一段你几乎认不出的生活。",
+        "note": "地道用法：accumulate debt/experience（累积债务/经验）、accumulate over time（日积月累）。原文 But edits accumulate. 一词独立转折：小的失真会叠成看不见的代价。；近义：build up, pile up, gather / 反义：dwindle, dissipate"
+      },
+      {
+        "term": "maintain",
+        "pos": "v. 动词",
+        "meaning": "维持，保持；坚持认为；保养",
+        "enExample": "It is tiring to maintain an image that is not yours.",
+        "zhExample": "维持一个不属于自己的形象，很累。",
+        "note": "地道用法：maintain a balance（保持平衡）、maintain that...（坚持认为）、well-maintained（维护良好的）。原文 a version of us we have spent years maintaining 把\"人设\"写成需要长期供维护的工程。；近义：sustain, preserve, keep up / 反义：abandon, neglect"
+      },
+      {
+        "term": "be exhausted by",
+        "pos": "phr. 短语",
+        "meaning": "被……耗尽精力（exhausted 为形容词，by 引出来源）",
+        "enExample": "She was exhausted by years of pretending to agree.",
+        "zhExample": "多年假装赞同把她耗干了。",
+        "note": "地道用法：be exhausted from doing sth（因做某事而累坏）、exhausting work（累人的工作）、exhaust all options（用尽所有选项）。原文 we are exhausted by the performance 指出真正累人的不是生活，是表演。；近义：be worn out by, be drained by / 反义：be refreshed by, be energized by"
+      },
+      {
+        "term": "performance",
+        "pos": "n. 名词",
+        "meaning": "表演，演出；表现；（此处）装出来的样子",
+        "enExample": "He dropped the performance and finally spoke plainly.",
+        "zhExample": "他卸下表演，终于把话说明白。",
+        "note": "地道用法：put on a performance（演一出戏）、a poor performance（糟糕的表现）、performance review（绩效评估）。原文 the performance 带定冠词，特指上文\"经营多年的那个版本\"，批判意味更强。；近义：act, show, façade / 反义：genuineness, sincerity"
+      },
+      {
+        "term": "trade A for B",
+        "pos": "phr. 短语动词",
+        "meaning": "用 A 换取 B（注意介词是 for，不是 with）",
+        "enExample": "Do not trade your real voice for a safe one.",
+        "zhExample": "别拿真实的声音换一个人人满意的声音。",
+        "note": "地道用法：trade in sth for sth（以旧换新）、trade places with sb（与某人换位）、trade up/down（换更贵/便宜的）。原文 trade our real shape for a flattering outline 用交易隐喻：真换来的只是好看的轮廓，亏的是自己。；近义：exchange A for B, swap A for B / 反义：keep, hold on to"
+      },
+      {
+        "term": "unedited",
+        "pos": "adj. 形容词",
+        "meaning": "未经修改的，原样的（un- 否定前缀 + edit + -ed）",
+        "enExample": "She sent the message unedited, straight from the heart.",
+        "zhExample": "那条消息她一个字没改，直接发了出去。",
+        "note": "地道用法：an unedited version（未删节版）、unedited footage（原始素材）、speak unedited（不加修饰地说）。原文呼应第二段反复出现的 edit，形成\"润色—取消润色\"的结构闭环。；近义：raw, unrevised, uncut / 反义：edited, polished, censored"
+      },
+      {
+        "term": "bear",
+        "pos": "v. 动词",
+        "meaning": "承受，忍受；承担（过去式 bore，过去分词 borne/born）",
+        "enExample": "He could not bear the silence after his confession.",
+        "zhExample": "坦白之后的沉默，他受不了。",
+        "note": "地道用法：can't bear doing/to do sth（受不了做某事）、bear responsibility（承担责任）、bear in mind（记住）。原文 one person who can bear it 暗含体贴：真话要给接得住的人，而不是逢人就说。；近义：endure, tolerate, stand / 反义：avoid, shirk"
+      }
+    ]
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-01",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "balance",
+      "pos": "n. / v.",
+      "phonetic": "/ˈbæləns/",
+      "meaning": "余额；平衡；使平衡",
+      "enExample": "Check your bank balance before you spend money on anything expensive.",
+      "zhExample": "在买任何贵重东西之前，先查一下你的银行余额。",
+      "note": "理财场景里指账户余额：bank balance（银行余额）、balance inquiry（查余额）。作动词是使平衡：balance the books（结账/平衡账目）。同源词 well-balanced（均衡的）。开车时别 balance on one wheel 哦。"
+    },
+    {
+      "word": "discount",
+      "pos": "n. / v.",
+      "phonetic": "/ˈdɪskaʊnt/",
+      "meaning": "折扣；打折；折扣出售",
+      "enExample": "Members get a 20 percent discount on all items in the store.",
+      "zhExample": "会员在店内所有商品上都享受八折优惠。",
+      "note": "dis-（去掉）+ count（计算）→ 把价格减掉一块。高频搭配：at a discount（打折）、discount code（优惠码）、trade discount（批发折扣）。注意名词重音在前 DIS-count，动词重音可后移。购物达人必备词。"
+    },
+    {
+      "word": "coupon",
+      "pos": "n.",
+      "phonetic": "/ˈkuːpɒn/",
+      "meaning": "优惠券；代金券",
+      "enExample": "I clipped a coupon from the app and saved five dollars on my coffee.",
+      "zhExample": "我在应用里领了一张优惠券，买咖啡省了五美元。",
+      "note": "超市和电商的省钱神器：clip a coupon（剪/领优惠券）、redeem a coupon（核销优惠券）、coupon code（优惠码）。发音注意：/ˈkuːpɒn/，第一个音节像 cool 的 coo，别读成 kupon。和 discount 是搭配好兄弟。"
+    },
+    {
+      "word": "fee",
+      "pos": "n.",
+      "phonetic": "/fiː/",
+      "meaning": "费用；手续费；服务费",
+      "enExample": "The bank charges a small monthly fee for maintaining the account.",
+      "zhExample": "银行每月收取一小笔账户维护费。",
+      "note": "指为某项服务支付的钱：service fee（服务费）、late fee（滞纳金）、hidden fee（隐藏费用）、tuition fee（学费）。和 fare（车费）、charge（收费）区分：fee 更偏手续费/服务费。理财时要特别留意 hidden fees。"
+    },
+    {
+      "word": "expense",
+      "pos": "n.",
+      "phonetic": "/ɪkˈspens/",
+      "meaning": "开销；费用；支出",
+      "enExample": "Tracking your daily expenses is the first step to saving more money.",
+      "zhExample": "记录每日开销是攒下更多钱的第一步。",
+      "note": "ex-（向外）+ pens（花费）→ 花出去的钱。高频搭配：daily expenses（日常开销）、cut expenses（削减开支）、at someone else's expense（由别人买单）。形容词 expensive（昂贵的）就来自它。记账 App 里全是这个词。"
+    }
+  ],
+  "essay": {
+    "title": "第一页",
+    "author": "佚名",
+    "paragraphs": [
+      "A new page is a curious thing. We look at its emptiness and call it nothing, when it is really room. Every beginning has that same quiet generosity: it asks no proof that you have earned it, no record of what came before. The calendar turns whether we feel ready or not. Morning does not wait for a rehearsed speech.",
+      "Yet we often greet beginnings like debts. We fill the first days with grand plans, then feel small when the plans outrun us. A seed is not lazy for taking its time. It simply works where no one is watching. Most things that last begin in a way too ordinary to announce.",
+      "To begin well is not to begin big. It is to begin truly — with one honest hour, one small thing done carefully, one question you have been avoiding. You are allowed to start again on a Tuesday, without ceremony, without an audience. Nobody claps for the first step. That is what makes it free.",
+      "So take the page in front of you and do not hurry to impress it. Write one line. Leave the rest unwritten. A life is not a finished book; it is a hand learning to hold a pen. Today, let the first mark be small enough to be true."
+    ],
+    "translations": [
+      "新的一页是件奇妙的东西。我们望着它的空白，称之为\"什么都没有\"，可那其实是空间。每一个开端都有同样安静的慷慨：它不要求你证明自己配得上，也不索要过往的记录。日历照翻，不管我们是否准备好。清晨不会等着一篇排练好的发言。",
+      "然而我们常把开端当作债务来迎接。头几天塞满宏大计划，等计划跑在我们前面，又觉得自己渺小。种子花时间，并不懒惰，它只是在无人注视处做工。大多数长久之物，开端都普通到不值得宣告。",
+      "好的开始不在于声势大，而在于真实——一个诚实的小时，一件被认真做完的小事，一个你一直回避的问题。你完全可以在一个星期二重新开始，没有仪式，也没有观众。没人为第一步鼓掌，而这正是它自由的原因。",
+      "所以，接过面前这一页，别急着让它记住你。写下一行，其余的先留白。人生不是一本写完的书，而是一只正在学会握笔的手。今天，让第一笔小到足够真实。"
+    ],
+    "grammar": [
+      {
+        "point": "1. when 作并列连词，表\"然而、却\"（非时间状语）",
+        "example": "We look at its emptiness and call it nothing, when it is really room.",
+        "note": "结构：此处 when 不引导时间状语从句，而是并列连词，相当于 but / whereas，引出与前文形成反差的真相对照，常译作\"而实际上……\"。 要点：判断方法：若 when 从句与主句存在\"后一事实推翻前一判断\"的转折关系，且可换成 when in fact，就是并列用法。对比：I was reading when he came in.（真时间状语，表\"正在那时\"）。 仿写：We call it a delay, when it is really detour. 我们称之为耽搁，其实那是绕行。"
+      },
+      {
+        "point": "2. whether...or not 引导让步状语从句",
+        "example": "The calendar turns whether we feel ready or not.",
+        "note": "结构：whether...or not 此处相当于 no matter whether...，是让步状语从句，表示\"无论是否……\"；主句 turns 用一般现在时陈述不可阻挡的规律。 要点：名词性从句与让步从句同形，靠句意区分：I don't know whether he will come.（宾语从句，\"是否\"）；本句则是\"不管我们准没准备好，日历照翻\"，属让步。口语中常省略为 whether or not 后接完整句。 仿写：The light comes whether we open the curtain or not. 无论我们是否拉开窗帘，光都会来。"
+      },
+      {
+        "point": "3. that 定语从句 + too...to... 不定式结构",
+        "example": "Most things that last begin in a way too ordinary to announce.",
+        "note": "结构：① things that last 中 that 作主语，不可省略，定语从句修饰 things；② too + adj. + to do 表示\"太……以至于不能……\"，不定式与主语存在逻辑上的主谓关系（the way is too ordinary to announce itself）。 要点：last 此处是动词\"持续、长久\"，不是形容词\"最后的\"。too...to... 自带否定意味，因此全句未用 not，却表达\"开端平凡到不值得宣告\"。若强调主语，可加 for sb：too ordinary for us to announce。 仿写：Most habits that change us start in a way too small to notice. 大多数改变我们的习惯，开端都小到察觉不到。"
+      },
+      {
+        "point": "4. what 表语从句 + 非谓语作定语的隐喻对举",
+        "example": "That is what makes it free. A life is not a finished book; it is a hand learning to hold a pen.",
+        "note": "结构：① what makes it free 是 what 引导的表语从句，what 在从句中作主语（＝the thing that）；② finished 是过去分词作前置定语（被动：书被写完），learning 是现在分词作后置定语（主动：手在学习）；③ 分号连接两个并列分句，用 not...; it is... 形成鲜明对照。 要点：what 从句不能再加 that；what 本身已包含先行词。两个分词方向相反，正好对上\"已完成的人生\"与\"正在学习的人生\"，是全文最凝练的隐喻。 仿写：That is what keeps us going. A career is not a finished map; it is a foot learning a new path. 这正是让我们继续的原因。事业不是绘完的地图，而是一只脚在学习新路。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "curious",
+        "pos": "adj. 形容词",
+        "meaning": "奇妙的，有趣的；好奇的（一词两义，需看语境）",
+        "enExample": "It is a curious fact that we fear empty space more than full.",
+        "zhExample": "一个有趣的事实是：我们怕空白胜过怕满当。",
+        "note": "地道用法：a curious thing（一件奇妙的事）、be curious about sth（对某事好奇）、curiously enough（说来奇怪）。原文 a new page is a curious thing 取\"奇妙\"义，为下文的悖论铺垫。；近义：strange, intriguing, inquisitive / 反义：ordinary, familiar"
+      },
+      {
+        "term": "room",
+        "pos": "n. 名词",
+        "meaning": "空间，余地（此处为不可数名词，不是\"房间\"）",
+        "enExample": "An empty calendar is not wasted time; it is room to think.",
+        "zhExample": "空白的日程不是浪费，而是思考的余地。",
+        "note": "地道用法：make room for（为……腾地方）、breathing room（喘息余地）、there is room for sth（有……的余地）。原文 call it nothing, when it is really room 用 room 反驳\"空白＝虚无\"的惯性认知。；近义：space, scope, leeway / 反义：emptiness（本文被重新定义）, confinement"
+      },
+      {
+        "term": "generosity",
+        "pos": "n. 名词",
+        "meaning": "慷慨，宽厚；不索取地给予（本文指开端的\"不加条件\"）",
+        "enExample": "She listened with a generosity that made honesty easy.",
+        "zhExample": "她倾听时的宽厚，让坦白变得容易。",
+        "note": "地道用法：with generosity（慷慨地）、the generosity of sb's spirit（某人胸怀的宽厚）。原文 quiet generosity 用通感把抽象品质写得克制而温厚。；近义：openness, kindness, liberality / 反义：stinginess, reserve"
+      },
+      {
+        "term": "earn",
+        "pos": "v. 动词",
+        "meaning": "挣得，赢得；应得（强调\"凭付出获得\"）",
+        "enExample": "Rest is something you earn by working, not by exhausting yourself.",
+        "zhExample": "休息是靠好好工作赢得的，不是靠把自己耗尽换来的。",
+        "note": "地道用法：earn a living（谋生）、earn sb's trust（赢得信任）、earn the right to do sth（获得做某事的资格）。原文 asks no proof that you have earned it 说明开端是馈赠，不是奖赏。；近义：merit, deserve, gain / 反义：forfeit, lose"
+      },
+      {
+        "term": "rehearsed",
+        "pos": "adj. 形容词 / 过去分词",
+        "meaning": "排练过的，预先准备好的（常带\"不够自然\"的贬义）",
+        "enExample": "His apology sounded rehearsed, and nobody believed it.",
+        "zhExample": "他的道歉听着像背过的，没人信。",
+        "note": "地道用法：a rehearsed answer（背好的答案）、rehearse a speech（排练演讲）。原文 Morning does not wait for a rehearsed speech 用拟人提醒：别等准备完美才开始。；近义：rehearsal-prepared, scripted, practiced / 反义：spontaneous, improvised"
+      },
+      {
+        "term": "outrun",
+        "pos": "v. 动词",
+        "meaning": "跑得比……快；超出，跑在……前面（outran / outrun）",
+        "enExample": "Our ambitions outran our budget, so we had to cut the list.",
+        "zhExample": "我们的野心跑赢了预算，只好删清单。",
+        "note": "地道用法：outrun the police（跑赢警察）、demand outruns supply（需求超过供给）。原文 the plans outrun us 把计划写成会跑的东西，形象表达\"计划超过执行能力\"。；近义：outpace, outstrip, surpass / 反义：lag behind, trail"
+      },
+      {
+        "term": "take its time",
+        "pos": "phr. 短语",
+        "meaning": "慢慢来，花该花的时间（不是拖延，而是按自己的节奏）",
+        "enExample": "Good work takes its time; a deadline cannot hurry understanding.",
+        "zhExample": "好活儿需要时间，截止日期催不出理解。",
+        "note": "地道用法：take your time（别急，慢慢来）、sth takes time（某事需要时间）。原文 A seed is not lazy for taking its time 为种子辩护：慢是生长方式，不是缺陷。；近义：go at one's own pace, proceed slowly / 反义：rush, hurry through"
+      },
+      {
+        "term": "ordinary",
+        "pos": "adj. 形容词",
+        "meaning": "普通的，平凡的（强调\"不特别、不显眼\"）",
+        "enExample": "The ordinary morning turned out to be the one she remembered.",
+        "zhExample": "那个平常的早晨，后来成了她记得最牢的一天。",
+        "note": "地道用法：an ordinary day（平常的一天）、ordinarily（通常）、out of the ordinary（不寻常）。原文 too ordinary to announce 用 too...to... 结构说：开端平凡到不值得宣告。；近义：common, everyday, unremarkable / 反义：extraordinary, remarkable"
+      },
+      {
+        "term": "honest",
+        "pos": "adj. 形容词",
+        "meaning": "诚实的，真诚的；不掺假的（本文指\"不表演、不注水\"）",
+        "enExample": "One honest hour of practice beats three hours of pretending.",
+        "zhExample": "一小时真练胜过三小时装样子。",
+        "note": "地道用法：to be honest（说实话）、an honest hour's work（实打实的一小时工作）、honest about sth（对某事坦诚）。原文 one honest hour 把时间人格化，强调真实投入。；近义：sincere, genuine, truthful / 反义：dishonest, pretended"
+      },
+      {
+        "term": "without ceremony",
+        "pos": "phr. 短语",
+        "meaning": "不举行仪式；不铺张、不讲究形式地",
+        "enExample": "He left without ceremony, just a note on the desk.",
+        "zhExample": "他走得无声无息，桌上只留了张便条。",
+        "note": "地道用法：with great ceremony（隆重地）、stand on ceremony（拘礼、讲究客套）。原文 without ceremony, without an audience 两个介词短语并列，写出\"安静重启\"的自在。；近义：informally, simply / 反义：with ceremony, formally"
+      },
+      {
+        "term": "impress",
+        "pos": "v. 动词",
+        "meaning": "使印象深刻；给……留下印象（及物动词，宾语是被影响的人/物）",
+        "enExample": "Do not try to impress the page; just write the true sentence.",
+        "zhExample": "别想着惊艳这张纸，写下真实的句子就好。",
+        "note": "地道用法：impress sb with sth（以某事打动某人）、be impressed by（被……打动）、impress sth on sb（使某人牢记）。原文 do not hurry to impress it 把\"这一页\"当作被取悦的对象，幽默地劝人别表演。；近义：amaze, move, strike / 反义：bore, disappoint"
+      },
+      {
+        "term": "leave sth unwritten",
+        "pos": "phr. 短语",
+        "meaning": "把某物留着不写；留白（leave + 宾语 + 过去分词，表\"使某物处于被……的状态\"）",
+        "enExample": "She left the ending unwritten, trusting the reader.",
+        "zhExample": "她把结尾留白，信任读者。",
+        "note": "地道用法：leave the rest unsaid（其余的留着不说）、leave sth undone（把某事留着没做）。原文 Leave the rest unwritten 既是写作建议，也是人生态度：不必一开始就写满。；近义：leave blank, leave open / 反义：fill in, spell out"
+      }
+    ]
+  }
+}
