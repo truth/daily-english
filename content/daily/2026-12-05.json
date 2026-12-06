@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-05",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "charge",
+      "pos": "v./n.",
+      "phonetic": "/tʃɑːrdʒ/",
+      "meaning": "充电；收费；电量",
+      "enExample": "I need to charge my phone before the meeting because the battery is almost dead.",
+      "zhExample": "开会前我得给手机充个电，因为电池快没电了。",
+      "note": "charge 一词多义：充电、收费、电量，还有冲锋的意思。手机剩余电量就说 battery charge，免费是 free of charge。别和 change（改变）拼混了，只差一个字母。"
+    },
+    {
+      "word": "backup",
+      "pos": "n.",
+      "phonetic": "/ˈbækʌp/",
+      "meaning": "备份；后援；后备",
+      "enExample": "Always keep a backup of your important files in case your computer crashes.",
+      "zhExample": "务必要给重要文件做备份，以防电脑崩溃。",
+      "note": "back（向后）+ up（起来）合成，字面是把数据备一份放在后面。动词形式写成分开的两个词 back up。职场里 backup 还可指替补人选，如 I'm your backup（我是你的后援）。"
+    },
+    {
+      "word": "offline",
+      "pos": "adj./adv.",
+      "phonetic": "/ˌɔːfˈlaɪn/",
+      "meaning": "离线的（地）；脱机的（地）",
+      "enExample": "The train has no Wi-Fi, so I downloaded the documents to read them offline.",
+      "zhExample": "火车上没有无线网络，所以我下载了文档以便离线阅读。",
+      "note": "off（离开）+ line（线路）就是离线，反义词 online（在线）。出行、坐飞机时高频词：work offline（离线工作）、offline map（离线地图）。go offline 指下线、断网。"
+    },
+    {
+      "word": "install",
+      "pos": "v.",
+      "phonetic": "/ɪnˈstɔːl/",
+      "meaning": "安装；设置；任命",
+      "enExample": "It only takes a minute to install the app and set up an account.",
+      "zhExample": "安装这个应用并注册账号只需要一分钟。",
+      "note": "in（进入）+ stall（安放）理解为把软件放进系统里。名词是 installation（安装）。除了装软件，install 在职场还可以表示正式任命某人职位，如 be installed as manager。"
+    },
+    {
+      "word": "update",
+      "pos": "v./n.",
+      "phonetic": "/ˌʌpˈdeɪt/",
+      "meaning": "更新；升级；最新消息",
+      "enExample": "Remember to update your software regularly to fix security problems.",
+      "zhExample": "记得定期更新软件，以修复安全漏洞。",
+      "note": "up（向上）+ date（日期）就是把内容更新到最新。动词重音在后 /ˌʌpˈdeɪt/，名词重音在前 /ˈʌpdeɪt/。高频搭配 keep sb updated（让某人随时掌握进展），邮件里常见。"
+    }
+  ],
+  "essay": {
+    "title": "留着的那扇门",
+    "author": "佚名",
+    "paragraphs": [
+      "We often say we are going home, as if home were a fixed address waiting patiently for our return. Yet there are evenings when we step into our own room and still feel far from it. A roof can shelter us without holding us. Home is less a place on a map than a quality of attention — something we build and rebuild in the small ways we greet one another.",
+      "Think of the details that make a house feel inhabited: a light left on for someone late, a chair kept in its usual place, a meal that waits without complaint. None of these is grand. Together they say something powerful: you are expected here, and nothing needs to be earned before you sit down. That quiet permission is what we miss when we travel, and what we sometimes forget to offer under our own roof.",
+      "The good news is that home can travel. A familiar scent, a well-worn phrase, a song played at the right hour can set us down gently in the middle of an unfamiliar city. We carry these small anchors without noticing, and they carry us in return. Perhaps belonging is not a location we reach but a practice we repeat, like setting an extra place at the table even when no one is coming.",
+      "Tonight, try being home for someone. Leave a light on. Ask a question that does not need an answer right away. Let a silence be comfortable instead of awkward. In making room for another person, we discover that home was never really about walls; it was always about the door we choose to leave open."
+    ],
+    "translations": [
+      "我们常说\"回家了\"，仿佛家是一个固定的地址，在那里耐心等我们回去。可有些傍晚，我们明明走进自己的房间，却仍觉得自己离它很远。屋顶可以遮蔽我们，却未必能容纳我们。家与其说是地图上的一个点，不如说是一种专注的品质——是我们在彼此问候的细小方式里，一次次搭建、又重新搭建起来的东西。",
+      "想想那些让房子显得有人住的细节：为晚归的人留着的一盏灯，始终摆在老位置的椅子，一顿不等人催促的饭。这些都不宏大。可它们合在一起，说出一句很有分量的话：这里有人盼着你回来，你坐下之前什么都不必挣得。那份安静的许可，正是我们出门在外时怀念的，也是我们有时在自己屋檐下忘了给出的。",
+      "好消息是，家是可以随身带走的。一种熟悉的味道、一句听惯了的老话、一首在恰当时刻响起的歌，都能在陌生城市的中央轻轻把我们放下。我们带着这些小小的锚却不自知，而它们也反过来托住我们。也许归属感不是一个抵达的地点，而是一种反复做的事——哪怕没人要来，也照样多摆一副碗筷。",
+      "今晚，试着成为某个人的家。留一盏灯。问一个不必立刻作答的问题。让沉默变得自在，而不是尴尬。在为别人腾出空间的时候，我们发现：家从来不在墙里，而在我们选择为谁留着的那扇门里。"
+    ],
+    "grammar": [
+      {
+        "point": "1. as if 引导的虚拟语气 + less A than B 比较结构",
+        "example": "We often say we are going home, as if home were a fixed address... / Home is less a place on a map than a quality of attention.",
+        "note": "结构：as if 表示\"仿佛、好像\"，当内容与事实不符时用虚拟语气，be 动词一律用 were（as if home were... 事实上家并非固定地址）。less A than B 是\"与其说 A，不如说 B\"的固定比较句式，A、B 须为平行成分；此处都是名词短语，用来把\"家\"从空间概念重新定义为心理品质。 仿写：He spoke as if he knew everything. / Success is less a destination than a direction. 他说起话来仿佛无所不知。/ 成功与其说是终点，不如说是方向。"
+      },
+      {
+        "point": "2. 过去分词作后置定语 + what 引导的表语从句",
+        "example": "a light left on for someone late, a chair kept in its usual place, a song played at the right hour / That quiet permission is what we miss when we travel, and what we sometimes forget to offer...",
+        "note": "结构：三个名词后的 left on / kept / played 都是过去分词作后置定语，相当于省略了 which is/was，且与被修饰词构成被动关系（灯\"被留着\"、椅子\"被摆放\"、歌\"被播放\"）。what we miss... 与 what we forget... 是两个 what 引导的表语从句，并列作 is 的表语；what 在从句中分别作 miss 和 offer 的宾语，不能换成 that。 注意：None of these is grand. 中 none of + 复数名词作主语时，谓语单复数皆可，此处用 is 强调\"这些细节每一件都不起眼\"。"
+      },
+      {
+        "point": "3. not A but B 并列 + 省略关系词的定语从句 + even when 让步状语",
+        "example": "belonging is not a location (that) we reach but a practice (that) we repeat... even when no one is coming.",
+        "note": "结构：not A but B 否定前者、肯定后者，A、B 均为\"名词 + 定语从句\"。两个关系代词 that 都在从句中作宾语（reach 的宾语、repeat 的宾语），故可省略。even when no one is coming 是 even + when 引导的让步状语从句，意为\"即使没人来\"，把\"多摆一副碗筷\"写成不依赖结果的纯粹练习。 翻译提示：\"不是一个抵达的地点，而是一种反复做的事\"——中文用\"不是……而是……\"对译，保留 A/B 的对称。"
+      },
+      {
+        "point": "4. 分号并列 + 省略关系词定语从句 + 不定式作后置定语",
+        "example": "home was never really about walls; it was always about the door (that) we choose to leave open.",
+        "note": "结构：分号连接两个独立又对照的完整分句（walls / door），比句号更紧、比逗号更有分量，适合收束全文主旨。(that) we choose to leave open 是省略关系代词的定语从句，修饰 the door；to leave open 又是不定式作 choose 的宾语，\"leave + 宾语 + 形容词\"表示\"使……保持某种状态\"。整句可直译为\"它始终关乎那扇我们选择留着的门\"。 仿写：Freedom is not about having no limits; it is about the limits we choose to keep. 自由不在于没有边界，而在于我们选择保留哪些边界。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "shelter",
+        "pos": "v. 动词",
+        "meaning": "遮蔽，庇护；为……提供住处",
+        "enExample": "The old porch sheltered us from the rain.",
+        "zhExample": "老门廊替我们挡住了雨。",
+        "note": "地道用法：shelter sb from sth（使某人免受）、take shelter（躲避）、shelter in place（就地避险）。原文 A roof can shelter us without holding us. 用 shelter 与 hold 对比：屋顶能挡雨，却未必\"接住\"一个人。；近义：shield, cover, house / 反义：expose, abandon"
+      },
+      {
+        "term": "inhabited",
+        "pos": "adj. 形容词",
+        "meaning": "有人居住的，有人气的（动词 inhabit 的过去分词）",
+        "enExample": "The room felt inhabited even though no one spoke.",
+        "zhExample": "房间没人说话，却让人觉得有人情味。",
+        "note": "地道用法：be inhabited by（居住着……）、uninhabited island（无人岛）、inhabitant（居民）。原文 make a house feel inhabited 讲的重点不是\"有人住\"，而是\"住得有温度\"。；近义：occupied, lived-in, populated / 反义：empty, vacant, uninhabited"
+      },
+      {
+        "term": "leave on",
+        "pos": "phr. 短语动词",
+        "meaning": "让（灯、电视、设备等）保持开着",
+        "enExample": "She always leaves the hallway light on for me.",
+        "zhExample": "她总给我把走廊的灯留着。",
+        "note": "地道用法：leave the light on（灯开着）、leave the engine running（发动机不熄火）、leave sth undone（让某事未做）。原文 a light left on for someone late 用过去分词短语作后置定语，把\"留灯\"写成无声的等待。；近义：keep on, switch on / 反义：turn off, switch off"
+      },
+      {
+        "term": "without complaint",
+        "pos": "phr. 介词短语",
+        "meaning": "毫无怨言地，不抱怨地",
+        "enExample": "He waited for hours without complaint.",
+        "zhExample": "他等了几个小时，一句怨言也没有。",
+        "note": "地道用法：complain about/of sth（抱怨某事）、complain that...（抱怨说）、without complaint（不吭声地接受）。原文 a meal that waits without complaint 把饭菜拟人化：等凉了也没有一句怨言，写的其实是家人的耐心。；近义：uncomplainingly, willingly / 反义：grudgingly, with complaints"
+      },
+      {
+        "term": "permission",
+        "pos": "n. 名词",
+        "meaning": "许可，允许；准许",
+        "enExample": "She gave me permission to rest without feeling guilty.",
+        "zhExample": "她允许我休息，而不必心怀愧疚。",
+        "note": "地道用法：ask permission（请求许可）、with/without permission（经/未经允许）、give sb permission to do sth。原文 that quiet permission 特指\"你不必挣得什么就可以坐下\"的默许，抽象名词具体化，是全文最温柔的一笔。；近义：consent, approval, allowance / 反义：refusal, prohibition"
+      },
+      {
+        "term": "well-worn",
+        "pos": "adj. 形容词",
+        "meaning": "用旧了的；（话语）被反复说过的、老掉牙却亲切的",
+        "enExample": "He greeted me with a well-worn joke.",
+        "zhExample": "他用一句老掉牙的玩笑跟我打招呼。",
+        "note": "地道用法：构词 well + 过去分词，如 well-known（著名的）、well-loved（深受喜爱的）、well-worn path（走熟了的路）。原文 a well-worn phrase 不是贬义，而是\"听了无数遍、因此安心\"的老话。；近义：worn, familiar, time-honored / 反义：brand-new, unfamiliar"
+      },
+      {
+        "term": "set sb down",
+        "pos": "phr. 短语动词",
+        "meaning": "把某人放下；让某人安顿下来",
+        "enExample": "The smell of bread set her down in her childhood kitchen.",
+        "zhExample": "面包的香气把她轻轻放回童年的厨房。",
+        "note": "地道用法：set down（放下/写下）、set sb down somewhere（把某人送到某处）、set foot in（踏入）。原文 set us down gently in the middle of an unfamiliar city 把熟悉的味道比作一只温柔的手，把漂泊的人轻轻放在异乡中央。；近义：put down, settle, land / 反义：lift up, uproot"
+      },
+      {
+        "term": "anchor",
+        "pos": "n. 名词",
+        "meaning": "锚；（比喻）依靠、让人安定的力量",
+        "enExample": "Her grandmother's voice was her anchor in a strange city.",
+        "zhExample": "奶奶的声音是她在陌生城市的锚。",
+        "note": "地道用法：drop anchor（抛锚）、anchor tenant（主力店）、emotional anchor（情感支柱）。原文 these small anchors 指气味、老话、旋律这些\"把你稳住\"的小东西，与下句 they carry us in return 形成主客互换的巧思。；近义：mainstay, support, mooring / 反义：drift, instability"
+      },
+      {
+        "term": "in return",
+        "pos": "phr. 介词短语",
+        "meaning": "作为回报；反过来",
+        "enExample": "I held the door for her, and she smiled in return.",
+        "zhExample": "我替她扶住门，她回我一个微笑。",
+        "note": "地道用法：in return for sth（作为对某事的回报）、in exchange for（交换）、return the favor（还人情）。原文 We carry these anchors... and they carry us in return 用一个短语完成\"我们带着它们 / 它们托住我们\"的镜像结构。；近义：in exchange, reciprocally / 反义：one-way, without reciprocation"
+      },
+      {
+        "term": "belonging",
+        "pos": "n. 名词",
+        "meaning": "归属感；归属（动词 belong 的动名词形式）",
+        "enExample": "A shared meal gave him a rare sense of belonging.",
+        "zhExample": "一顿共同的饭给了他久违的归属感。",
+        "note": "地道用法：a sense of belonging（归属感）、belong to（属于）、feel you belong（觉得自己属于这里）。原文 belonging is not a location... but a practice 把名词重新定义为\"反复做的事\"，与\"家是一种专注的品质\"呼应。；近义：attachment, acceptance, rootedness / 反义：alienation, exclusion"
+      },
+      {
+        "term": "make room for",
+        "pos": "phr. 短语动词",
+        "meaning": "为……腾出空间；接纳",
+        "enExample": "We made room for her at the table.",
+        "zhExample": "我们在桌边给她腾了个位置。",
+        "note": "地道用法：make room for sb/sth（腾地方/留位置）、make way for（给……让路）、room for improvement（改进空间）。原文 In making room for another person... 用动名词作介词宾语，点明\"成为别人的家\"始于腾出自己的位置。；近义：give way to, accommodate / 反义：crowd out, shut out"
+      },
+      {
+        "term": "awkward",
+        "pos": "adj. 形容词",
+        "meaning": "尴尬的；不自在的；笨拙的",
+        "enExample": "The awkward silence turned into a comfortable one.",
+        "zhExample": "那阵尴尬的沉默慢慢变得自在起来。",
+        "note": "地道用法：an awkward silence（尴尬的沉默）、feel awkward（感到不自在）、put sb in an awkward position（使某人难堪）。原文 comfortable instead of awkward 用一对反义形容词并置：沉默也可以是舒服的。；近义：embarrassing, uneasy, clumsy / 反义：comfortable, natural, at ease"
+      }
+    ]
+  }
+}

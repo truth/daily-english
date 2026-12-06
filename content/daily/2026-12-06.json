@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-06",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "forecast",
+      "pos": "n./v.",
+      "phonetic": "/ˈfɔːrkæst/",
+      "meaning": "预报；预测",
+      "enExample": "The weather forecast says it will rain tomorrow, so take an umbrella.",
+      "zhExample": "天气预报说明天会下雨，所以带把伞吧。",
+      "note": "fore（前）+ cast（投）→ 提前抛出信息，就是预报。除了 weather forecast（天气预报），还常说 sales forecast（销售预测）、forecast growth（预测增长）。名词动词同形。"
+    },
+    {
+      "word": "humidity",
+      "pos": "n.",
+      "phonetic": "/hjuːˈmɪdəti/",
+      "meaning": "湿度；潮湿",
+      "enExample": "The humidity is so high today that my shirt is sticking to my back.",
+      "zhExample": "今天湿度太高了，我的衬衫都黏在背上了。",
+      "note": "humid（潮湿的）+ ity 变名词。夏天南方高湿度天气就说 high humidity。想说干燥用 low humidity 或 dry。注意 humid 是形容词，humidity 是名词，别混用。"
+    },
+    {
+      "word": "breeze",
+      "pos": "n.",
+      "phonetic": "/briːz/",
+      "meaning": "微风；轻风",
+      "enExample": "A cool breeze made the hot afternoon much more bearable.",
+      "zhExample": "一阵凉爽的微风让炎热的下午好受多了。",
+      "note": "指轻柔的风，比 wind 温和。口语里 a breeze 还引申为「轻而易举的事」：The exam was a breeze（考试小菜一碟）。"
+    },
+    {
+      "word": "chilly",
+      "pos": "adj.",
+      "phonetic": "/ˈtʃɪli/",
+      "meaning": "寒冷的；微冷的",
+      "enExample": "It gets chilly in the evening, so bring a jacket.",
+      "zhExample": "傍晚天气会变凉，所以带件外套。",
+      "note": "chill（寒意）+ y 变形容词，指微冷、凉飕飕的，比 cold 程度轻。天气转凉说 It is getting chilly。人觉得冷也可以说 I feel chilly。"
+    },
+    {
+      "word": "downpour",
+      "pos": "n.",
+      "phonetic": "/ˈdaʊnpɔːr/",
+      "meaning": "倾盆大雨",
+      "enExample": "We got caught in a sudden downpour and were soaked to the skin.",
+      "zhExample": "我们遇上突如其来的倾盆大雨，浑身都湿透了。",
+      "note": "down（向下）+ pour（倾倒）→ 水往下倒，就是倾盆大雨，比 rain 猛烈得多。短时强降雨还说 a heavy downpour，毛毛细雨则是 drizzle。"
+    }
+  ],
+  "essay": {
+    "title": "那条守住自己的线",
+    "author": "佚名",
+    "paragraphs": [
+      "We are taught to count our promises, but rarely our refusals. Yet the two are made of the same material. A life with no edge at all is not generous; it is simply hard to hold. We say yes until our yes loses its meaning, and then we wonder why even the people we love seem to hear us as background noise.",
+      "A boundary is not a wall. A wall says, \"Stay away.\" A boundary says, \"Come close — but this is where I stand.\" It is the garden fence that lets the roses grow, the pause before an answer that keeps the answer honest, the evening we keep for ourselves without apology. An edge gives a shape to our attention, and what has a shape can be held.",
+      "Of course, drawing a line can feel unkind, especially to those of us who mistake availability for love. We worry that a small no will be read as a large rejection. Often it is not. What we refuse with patience, we can offer with clarity, and clarity is a kind of gift. People who know where we stand can finally stop guessing, and spend their energy being with us instead of negotiating with our silence.",
+      "So this week, try one honest edge. Answer a request after a breath instead of before it. Leave one hour unclaimed. Tell someone, gently, what you can and cannot carry. You may find that the line you feared would push people away is the very thing that lets them come close enough to be known."
+    ],
+    "translations": [
+      "我们被教会数算自己许下的诺言，却很少数算自己拒绝过的事。其实两者用的是同一种材料。一条棱角全无的人生并不叫慷慨，它只是难以被握住。我们一直说\"好\"，直到这个\"好\"失去了意义；然后还纳闷，为什么连我们爱的人，听起来都把我们当成了背景噪音。",
+      "边界不是墙。墙说：\"别靠近。\"边界说的是：\"靠近些吧——但这是我的立场。\"它是让玫瑰得以生长的花园篱笆，是回答前那一次让答案保持诚实的停顿，是理直气壮留给自己的是一个傍晚。棱角给我们的注意力一个形状，而有形状的东西，才握得住。",
+      "当然，划一条线可能显得不近人情，尤其对我们这些把\"随叫随到\"错当成爱的人来说。我们担心一个小小的\"不\"会被读成大大的拒绝。通常并不会。我们带着耐心拒绝的东西，可以带着清晰给出；而清晰本身就是一种礼物。知道我们站在哪里的人，终于不必再猜，可以把力气用来和我们相处，而不是和我们的沉默周旋。",
+      "所以这一周，试着给自己一条诚实的线。回应请求前，先呼吸一次再开口。留出一个不被任何人认领的小时。温和地告诉某个人：什么你扛得起，什么你扛不起。你或许会发现，那条你生怕把人推远的线，恰恰是让他们在足够近处被你认识的东西。"
+    ],
+    "grammar": [
+      {
+        "point": "1. 分号并列 + \"形容词 + 不定式\"中的主动表被动",
+        "example": "A life with no edge at all is not generous; it is simply hard to hold.",
+        "note": "分号 ; 连接两个并列分句，后半句用 it 复指前面的 a life，比 and 更有\"更正、收束\"的语气。hard to hold 属于\"形容词 + 不定式\"结构：不定式与句子主语构成逻辑上的被动关系（a life is hard to be held），但英语习惯用主动形式 to hold，同类还有 The book is easy to read、The question is difficult to answer。"
+      },
+      {
+        "point": "2. 省略关系代词的定语从句 + where 引导的表语从句",
+        "example": "A boundary says, \"Come close — but this is where I stand.\" / It is the garden fence that lets the roses grow, the pause before an answer that keeps the answer honest, the evening we keep for ourselves without apology.",
+        "note": "where I stand 是 where 引导的表语从句，表\"我站立的那个位置\"，此处 where 兼具\"地点\"和\"立场\"双关。the evening we keep for ourselves 中省略了关系代词 that/which（作 keep 的宾语可省）：名词被定语从句修饰，后面 without apology 作方式状语。注意前面两个 that 定语从句是并列的三项名词短语（fence / pause / evening），构成排比。"
+      },
+      {
+        "point": "3. \"those of us who...\" 定语从句 + what 引导的主语从句",
+        "example": "... especially to those of us who mistake availability for love. / What we refuse with patience, we can offer with clarity, and clarity is a kind of gift.",
+        "note": "those of us who... 是\"代词 + of + 代词 + 定从\"的常见结构，who 作从句主语不可省，谓语用复数 mistake。What we refuse with patience 是 what 引导的主语从句（what = the things that），被提前到句首作话题焦点，后面 we can offer... 才是主干；这种\"宾语前置\"的写法让 refuse / offer 形成鲜明对照。"
+      },
+      {
+        "point": "4. 省略关系词的定语从句 + the very thing that... + enough to do",
+        "example": "You may find that the line you feared would push people away is the very thing that lets them come close enough to be known.",
+        "note": "主干是 find + that 宾语从句。从句主语 the line 后接省略关系词的定从 (that) you feared would push people away，其中 you feared 是插入式主谓，从句真正谓语是 would push。表语 the very thing 后用 that 定从（这里 that 作主语不可省），the very 起强调作用，意为\"恰恰就是\"。结尾 close enough to be known 是\"形容词 + enough + 不定式\"结构，不定式用被动 to be known，因为 them 与 know 是被动关系。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "count",
+        "pos": "v. 动词",
+        "meaning": "数，计算；把……看作，看重",
+        "enExample": "I count on our morning walks to keep me sane.",
+        "zhExample": "我靠每天早上的散步保持清醒。",
+        "note": "地道用法：count one's blessings（数算祝福）、count on sb（依靠某人）、count A as B（把 A 当作 B）。原文 count our promises, but rarely our refusals 用\"记账\"的比喻，暗示我们只统计付出、不统计自我保护。；近义：tally, value, matter / 反义：ignore, overlook"
+      },
+      {
+        "term": "refusal",
+        "pos": "n. 名词",
+        "meaning": "拒绝，回绝（动词 refuse）",
+        "enExample": "Her refusal to answer surprised everyone.",
+        "zhExample": "她拒绝回答，让所有人都意外。",
+        "note": "地道用法：a flat refusal（断然拒绝）、refusal to do sth（拒绝做某事）。原文把它与 promises 并列，赋予\"拒绝\"同等的道德分量，是全文立论的关键。；近义：rejection, denial, decline / 反义：acceptance, consent, agreement"
+      },
+      {
+        "term": "edge",
+        "pos": "n. 名词",
+        "meaning": "边，棱角；优势；尖锐感",
+        "enExample": "His voice had an edge to it this morning.",
+        "zhExample": "他今天早上说话带着点刺。",
+        "note": "地道用法：on edge（紧张不安）、have an edge over sb（比某人占优）、take the edge off（缓和）。原文 no edge at all ... hard to hold 一语双关：没有边界的人像没有棱角的圆球，握不住。；近义：boundary, rim, sharpness / 反义：center, smoothness"
+      },
+      {
+        "term": "background noise",
+        "pos": "n. 名词短语",
+        "meaning": "背景噪音；（比喻）被忽视、不被认真对待的声音",
+        "enExample": "I don't want to be background noise in my own home.",
+        "zhExample": "我不想在自己家里都成了背景音。",
+        "note": "地道用法：be treated as background noise（被当成耳旁风）、drown out the background noise（盖过杂音）。原文 hear us as background noise 生动刻出\"人在、话不被听见\"的委屈。；近义：static, hum, white noise / 反义：focused attention"
+      },
+      {
+        "term": "boundary",
+        "pos": "n. 名词",
+        "meaning": "边界，界限（复数 boundaries 也指\"分寸感\"）",
+        "enExample": "Good relationships need clear boundaries.",
+        "zhExample": "好的关系需要清晰的界限。",
+        "note": "地道用法：set / draw a boundary（设边界）、cross a boundary（越界）、healthy boundaries（健康界限）。原文 A boundary is not a wall 先破后立：边界的功能是连接，不是隔绝。；近义：limit, line, frontier / 反义：openness, boundlessness"
+      },
+      {
+        "term": "pause",
+        "pos": "n. 名词 / v. 动词",
+        "meaning": "停顿，暂停；踌躇",
+        "enExample": "She paused before answering, and the room grew quiet.",
+        "zhExample": "她回答前停了一下，房间里静了下来。",
+        "note": "地道用法：a brief pause（短暂停顿）、pause before doing sth（做某事前停顿）、take a pause（歇一下）。原文 the pause before an answer that keeps the answer honest 说明停顿不是迟钝，而是诚实的前置条件。；近义：break, hesitation, interval / 反义：rush, continuance"
+      },
+      {
+        "term": "without apology",
+        "pos": "phr. 短语",
+        "meaning": "理直气壮地，毫不歉疚地",
+        "enExample": "He said what he believed without apology.",
+        "zhExample": "他毫不歉疚地说出了自己的信念。",
+        "note": "地道用法：常作状语修饰整句，如 I took the evening off without apology.；近义表达 without a trace of guilt、unapologetically。原文强调留时间给自己不是亏欠任何人。；近义：unapologetically, unreservedly / 反义：apologetically, with regret"
+      },
+      {
+        "term": "mistake A for B",
+        "pos": "phr. 动词短语",
+        "meaning": "把 A 错当成 B",
+        "enExample": "Don't mistake my silence for agreement.",
+        "zhExample": "别把我的沉默当成同意。",
+        "note": "地道用法：mistake sb for sb else（认错人）、mistake kindness for weakness（把善意当软弱）。原文 mistake availability for love 精准点出\"总是有空 ≠ 爱\"这一常见误区。；近义：take A for B, confuse A with B / 反义：distinguish A from B"
+      },
+      {
+        "term": "availability",
+        "pos": "n. 名词",
+        "meaning": "可获得性；有空、随叫随到（形容词 available）",
+        "enExample": "Constant availability is not the same as care.",
+        "zhExample": "随时在线并不等于在乎。",
+        "note": "地道用法：be available for sb（为某人腾出时间）、check availability（查询是否有空/有货）。原文把它和 love 对照，批判\"以随时在线证明爱\"的误解。；近义：accessibility, readiness / 反义：unavailability, absence"
+      },
+      {
+        "term": "rejection",
+        "pos": "n. 名词",
+        "meaning": "拒绝；排斥，不接纳（动词 reject）",
+        "enExample": "A brief no is not a rejection of you.",
+        "zhExample": "一句简短的\"不\"并不是否定你这个人。",
+        "note": "地道用法：fear of rejection（害怕被拒）、feel rejected（感到被抛弃）。原文 a small no ... a large rejection 用大小对比，写出我们对拒绝的放大式想象。；近义：refusal, denial, snub / 反义：acceptance, welcome"
+      },
+      {
+        "term": "clarity",
+        "pos": "n. 名词",
+        "meaning": "清晰，明确；通透（形容词 clear）",
+        "enExample": "She answered with unusual clarity.",
+        "zhExample": "她回答得格外清晰。",
+        "note": "地道用法：speak with clarity（说得清楚）、bring clarity to sth（使某事明朗）、mental clarity（头脑清晰）。原文 clarity is a kind of gift 把\"说清楚\"重新定义为给予。；近义：precision, explicitness / 反义：ambiguity, vagueness"
+      },
+      {
+        "term": "negotiate",
+        "pos": "v. 动词",
+        "meaning": "谈判，协商；（艰难地）周旋、应对",
+        "enExample": "We spent years negotiating with unspoken expectations.",
+        "zhExample": "我们花了多年与未曾说出口的期待周旋。",
+        "note": "地道用法：negotiate with sb（与某人磋商）、negotiate a deal（谈成交易）、negotiate a turn（艰难转过弯）。原文 negotiating with our silence 形象写出对方只能从沉默里揣摩我们心思的疲惫。；近义：bargain, bargain for, work out / 反义：avoid, sidestep"
+      },
+      {
+        "term": "unclaimed",
+        "pos": "adj. 形容词",
+        "meaning": "无人认领的，未被占用的（前缀 un- + claimed）",
+        "enExample": "The unclaimed seat by the window was hers.",
+        "zhExample": "靠窗那个空着的座位是她的。",
+        "note": "地道用法：unclaimed luggage（无人认领的行李）、leave sth unclaimed（让某物空着）。原文 Leave one hour unclaimed 是形象说法：故意留一段不被任何人\"预约\"的时间。；近义：unoccupied, unused, free / 反义：claimed, reserved, taken"
+      }
+    ]
+  }
+}
