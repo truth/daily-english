@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-07",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "efficient",
+      "pos": "adj.",
+      "phonetic": "/ɪˈfɪʃnənt/",
+      "meaning": "高效的；效率高的",
+      "enExample": "A good manager finds efficient ways to solve problems without wasting time.",
+      "zhExample": "一位优秀的管理者能找到高效的方法解决问题，而不浪费时间。",
+      "note": "与 effective（有效的）区分：efficient 强调「少花力气多办事」，effective 强调「能达到效果」。副词是 efficiently。职场里常说 efficient workflow（高效的工作流程）。"
+    },
+    {
+      "word": "attend",
+      "pos": "v.",
+      "phonetic": "/əˈtend/",
+      "meaning": "出席；参加；照料",
+      "enExample": "Please attend the meeting at 3 p.m. in the main conference room.",
+      "zhExample": "请参加下午 3 点在主会议室举行的会议。",
+      "note": "at（朝）+ tend（伸展）→ 把注意力伸向某事。两个高频用法：attend a meeting（参加会议）、attend to（照料／处理）。名词 attendance 表示出勤。"
+    },
+    {
+      "word": "notify",
+      "pos": "v.",
+      "phonetic": "/ˈnoʊtɪfaɪ/",
+      "meaning": "通知；告知",
+      "enExample": "Please notify the HR department if you need to change your schedule.",
+      "zhExample": "如果你需要更改日程，请通知人力资源部。",
+      "note": "not（注意）+ ify（使）→ 使某人注意到，也就是通知。notify sb. of sth. 表示通知某人某事，名词是 notification（通知）。比 tell 更正式，常用于职场书面语。"
+    },
+    {
+      "word": "reminder",
+      "pos": "n.",
+      "phonetic": "/rɪˈmaɪndər/",
+      "meaning": "提醒；提醒物",
+      "enExample": "I set a reminder on my phone so I would not forget the deadline.",
+      "zhExample": "我在手机上设了个提醒，以免忘记截止日期。",
+      "note": "re（再）+ mind（记）+ er → 让你再次想起的东西。动词是 remind（提醒），remind sb. to do sth. 提醒某人做某事。手机日历里那个提醒功能就叫 reminder。"
+    },
+    {
+      "word": "resign",
+      "pos": "v.",
+      "phonetic": "/rɪˈzaɪn/",
+      "meaning": "辞职；辞去；放弃",
+      "enExample": "She decided to resign from her position to pursue a new career.",
+      "zhExample": "她决定辞去目前的职位，去追求新的职业方向。",
+      "note": "re（回）+ sign（签）→ 把签名收回来，也就是辞职。resign from 表示从某职位辞职，名词是 resignation（辞职／辞呈）。注意 g 不发音，读作 /rɪˈzaɪn/。"
+    }
+  ],
+  "essay": {
+    "title": "书打开的那个房间",
+    "author": "佚名",
+    "paragraphs": [
+      "We are told to read for useful things — to pass an exam, to win an argument, to get ahead. So when we open a book with no question in mind, we feel vaguely guilty, as though we were spending time instead of investing it. Yet some of the most valuable hours of our lives look exactly like that: unproductive, unmeasured, quietly alive.",
+      "A book is a room we can enter without knocking. In it we sit beside people we will never meet, in kitchens we will never own, under skies we may never see. The pages ask nothing of us except attention, and in return they lend us a larger life for an hour. We close the cover and the room remains, furnished with sentences we did not have to earn.",
+      "Reading also gives us a gentler way to meet ourselves. A line we stumble over will sometimes name a feeling we thought was ours alone. Someone else, in another century, has already found words for it. That recognition is small and astonishing: the private ache becomes an ordinary human thing, and what was heavy grows lighter simply by being shared.",
+      "So tonight, try reading one page slowly — not to finish the chapter, not to remember a quote, but to let the room open. Let your eyes move at the speed of breathing. You may find that the book was never really about the author. It was about making space inside you for a life you had not yet imagined."
+    ],
+    "translations": [
+      "我们总被告知，读书要为了有用的事——通过考试、赢下争论、抢占先机。所以当我们不带任何问题翻开一本书时，会隐隐觉得心虚，仿佛是在消耗时间，而不是在时间上投资。然而，我们生命中最宝贵的一些时光，恰恰就是这副模样：不产出，不计量，却安静地活着。",
+      "一本书是一间不必敲门就能进入的房间。在里面，我们与永不会遇见的人并肩而坐，坐在永不会属于我们的厨房里，头顶永可能见不到的天空。书页对我们别无所求，只要一份专注；作为回报，它借给我们一小时更辽阔的人生。合上书，房间还在，摆满了我们不曾费力挣来的句子。",
+      "阅读还给了我们一种更温和的方式与自己相遇。某一行让我们磕绊的文字，有时会说出一个我们以为只属于自己的感受。另一个世纪里的某个人，早已为它找到了词语。那种认出是微小而惊人的：私密的隐痛变成了人类共有的寻常事，沉重之物仅仅因为被分享，就变轻了。",
+      "所以今晚，试着慢慢读一页——不为读完这一章，不为记住一句名言，只为让房间打开。让你的眼睛以呼吸的速度移动。你或许会发现，这本书从来都不真正关于作者；它关乎的，是在你心里为一种尚未想象过的生活腾出空间。"
+    ],
+    "grammar": [
+      {
+        "point": "1. as though 引导的虚拟语气 + instead of + 动名词",
+        "example": "So when we open a book with no question in mind, we feel vaguely guilty, as though we were spending time instead of investing it.",
+        "note": "解析：as though（= as if）\"仿佛、好像\"，表面的\"心虚\"并非真实情境，故用虚拟语气：be 动词一律用过去式 were（不受主语 we 影响），动词用过去进行时 were spending，表示\"与当下事实相反且正在进行\"。instead of 是介词短语，后接名词/动名词，此处 spending 与 investing 两个动名词形成工整对照：一个\"消耗\"，一个\"投资\"，一句话把读书无功利的心理状态写透。 仿写：He looked at me as though I were a stranger. 他看我的样子，仿佛我是个陌生人。"
+      },
+      {
+        "point": "2. 过去分词短语作伴随状语 + 省略关系代词的定语从句",
+        "example": "We close the cover and the room remains, furnished with sentences we did not have to earn.",
+        "note": "解析：逗号后的 furnished with... 是过去分词短语作伴随状语，逻辑主语是 the room；因为 room 是\"被布置\"，所以用过去分词而非现在分词，相当于 and it is furnished with...。其中 sentences (that/which) we did not have to earn 是定语从句，关系代词作 earn 的宾语时可省略；have to do 的否定 did not have to 意为\"不必\"，区别于 must not（禁止）。 仿写：The desk remains, covered with notes (that) no one else can read. 桌子还在，上面堆着别人看不懂的笔记。"
+      },
+      {
+        "point": "3. what 引导的主语从句 + by + 动名词被动式",
+        "example": "...the private ache becomes an ordinary human thing, and what was heavy grows lighter simply by being shared.",
+        "note": "解析：what was heavy 是 what 引导的主语从句，what 在从句中作主语（= the thing that was heavy），主句谓语用单数 grows。句尾 by being shared 是 \"by + 动名词的被动式\"（being + 过去分词），表达方式兼被动：沉重之物\"因为被分享\"才变轻；若写成 by sharing 则变成\"它去分享别人\"，意思正好反了。 仿写：What seemed impossible became possible by being broken into small steps. 看似不可能的事，因被拆成小步骤而变得可能。"
+      },
+      {
+        "point": "4. try doing + not...but 不定式并列 + 省略关系代词的定语从句",
+        "example": "So tonight, try reading one page slowly — not to finish the chapter, not to remember a quote, but to let the room open. It was about making space inside you for a life you had not yet imagined.",
+        "note": "解析：try doing sth 意为\"试着做某事（试试看）\"，区别于 try to do sth（努力去做）。破折号后三个不定式构成 not... not... but... 的并列对照，前两项否定、最后一项肯定，语气层层收束到\"让房间打开\"。末句 a life (that) you had not yet imagined 省略了作宾语的关系代词，过去完成时 had imagined 以过去视角叙述\"当时还未曾想象过的\"生活，与前面的 was 形成时间呼应。 仿写：Try writing one line — not to impress, but to see what you really think. 试着写一行字——不是为了给人看，而是为了看清自己在想什么。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "vaguely",
+        "pos": "adv. 副词",
+        "meaning": "含糊地，隐约地；不准确地",
+        "enExample": "I vaguely remember a summer like that.",
+        "zhExample": "我依稀记得这样一个夏天。",
+        "note": "地道用法：vaguely familiar（似曾相识）、vaguely uncomfortable（隐约不适）、vaguely remember（依稀记得）。原文 feel vaguely guilty 精确写出那种说不清来由、却又真实存在的愧疚感，比 very guilty 更有分寸。；近义：faintly, dimly, slightly / 反义：clearly, distinctly, keenly"
+      },
+      {
+        "term": "unproductive",
+        "pos": "adj. 形容词",
+        "meaning": "不产出的，无成效的；非生产性的",
+        "enExample": "Not every quiet afternoon is unproductive.",
+        "zhExample": "并非每个安静的下午都是虚度。",
+        "note": "地道用法：an unproductive meeting（没有结果的会）、unproductive time（不算产出的时间）。前缀 un- 表否定 + productive（生产的）。原文与 unmeasured、quietly alive 构成三项并列，故意把\"无用\"翻成一种生命状态。；近义：fruitless, idle, ineffectual / 反义：productive, fruitful, profitable"
+      },
+      {
+        "term": "without knocking",
+        "pos": "phr. 介词短语",
+        "meaning": "不敲门地；未经允许地（此处为善意）",
+        "enExample": "He walked in without knocking, as he always did.",
+        "zhExample": "他像往常一样，没敲门就走了进去。",
+        "note": "地道用法：enter without knocking（不敲门就进）、without asking / without permission（未经询问/许可）。原文把书比作一个可以推门就进的房间，强调阅读的亲密与毫无门槛。；近义：uninvited, unannounced / 反义：after announcing oneself, with permission"
+      },
+      {
+        "term": "in return",
+        "pos": "phr. 短语状语",
+        "meaning": "作为回报，作为交换",
+        "enExample": "She helped me move, and in return I cooked dinner.",
+        "zhExample": "她帮我搬家，作为回报我做了晚饭。",
+        "note": "地道用法：in return for sth（为某物作为回报）、in exchange for（交换）。原文 ask nothing of us except attention, and in return they lend us... 用\"只要专注、回报辽阔\"构成轻盈的价值对等。；近义：in exchange, in compensation, reciprocally / 反义：without reward, one-sidedly"
+      },
+      {
+        "term": "lend sb sth",
+        "pos": "v. 双宾动词",
+        "meaning": "把某物借给某人；（比喻）给予、增添",
+        "enExample": "The trip lent her a confidence she had never felt.",
+        "zhExample": "那趟旅行给了她一种前所未有的自信。",
+        "note": "地道用法：lend sb a hand（搭把手）、lend sth to sb（借出）、lend color to（为……增色）。原文 lend us a larger life 用\"借\"而非\"给\"，暗示这段人生终须归还，但体验已经留下。；近义：grant, offer, impart / 反义：borrow, take back, withhold"
+      },
+      {
+        "term": "furnished",
+        "pos": "adj. 形容词 / 过去分词",
+        "meaning": "布置了家具的；（比喻）充满……的",
+        "enExample": "Her mind was furnished with old songs.",
+        "zhExample": "她心里装着许多老歌。",
+        "note": "地道用法：a furnished apartment（带家具的公寓）、furnished with（陈设有……）。原文 the room remains, furnished with sentences 把书页句子比作房间里的家具，呼应前文的\"房间\"隐喻。；近义：equipped, appointed, provided / 反义：bare, empty, unfurnished"
+      },
+      {
+        "term": "stumble over",
+        "pos": "phr.v. 短语动词",
+        "meaning": "被……绊倒；（读或说时）结巴、磕绊",
+        "enExample": "I stumbled over the last line and had to read it twice.",
+        "zhExample": "我在最后一行卡住了，只好读了两遍。",
+        "note": "地道用法：stumble over a word（读错/卡在一个词上）、stumble across sth（偶然发现）。原文 a line we stumble over 不是说读不懂，而是说那行字让我们慢下来、心里一震。；近义：trip over, falter at, hesitate over / 反义：glide through, sail through"
+      },
+      {
+        "term": "name",
+        "pos": "v. 动词（熟词生义）",
+        "meaning": "说出……的名称；准确描述、点明",
+        "enExample": "He could never name the sadness he felt that evening.",
+        "zhExample": "他说不出那晚自己感受到的那种悲伤叫什么。",
+        "note": "地道用法：name a feeling（说清一种感受）、name the problem（点破问题）、name after（以……命名）。原文 name a feeling we thought was ours alone 是全文最妙的一处：文字替我们把说不清的情绪\"叫出了名字\"。；近义：identify, articulate, label / 反义：obscure, leave unnamed"
+      },
+      {
+        "term": "recognition",
+        "pos": "n. 名词",
+        "meaning": "认出，识别；认可；（此处）被说中的恍然感",
+        "enExample": "There was a flicker of recognition in her eyes.",
+        "zhExample": "她眼里闪过一丝认出的光芒。",
+        "note": "地道用法：win recognition（赢得认可）、beyond recognition（认不出来）、a moment of recognition（恍然大悟的一瞬）。原文指的是\"原来有人懂\"的那种小型震惊。；近义：identification, acknowledgment, realization / 反义：ignorance, denial"
+      },
+      {
+        "term": "private ache",
+        "pos": "n. 名词短语",
+        "meaning": "私密的疼痛；埋在心底的隐痛",
+        "enExample": "She carried a private ache no one could see.",
+        "zhExample": "她揣着一份谁也看不见的隐痛。",
+        "note": "地道用法：an ache in one's chest（胸口发疼）、a private sorrow（不为人知的悲伤）、ache for sb（思念某人）。private 与 ache 搭配，把\"隐痛不可示人\"的性质一次写明。；近义：hidden grief, secret sorrow / 反义：shared joy, open relief"
+      },
+      {
+        "term": "at the speed of",
+        "pos": "phr. 介词短语",
+        "meaning": "以……的速度",
+        "enExample": "He speaks at the speed of his own thinking.",
+        "zhExample": "他说话的速度跟得上他思考的速度。",
+        "note": "地道用法：at the speed of light（光速）、at a snail's pace（龟速）、at one's own pace（按自己的节奏）。原文 at the speed of breathing 把读书速度锚定在呼吸上，是\"慢下来\"最具体的写法。；近义：at the pace of, as fast as / 反义：at full speed, in a rush"
+      },
+      {
+        "term": "make space",
+        "pos": "phr. 短语（make space for）",
+        "meaning": "腾出空间；（比喻）为……留出余地",
+        "enExample": "We need to make space for things that do not pay.",
+        "zhExample": "我们需要为不赚钱的事留点余地。",
+        "note": "地道用法：make room / space for sb（为某人腾地方）、make space in one's life（在生活中腾出位置）。原文 making space inside you for a life you had not yet imagined 把阅读的意义落在\"内在腾挪\"上，而非知识积累。；近义：make room, clear a place, allow for / 反义：crowd out, fill up, occupy"
+      }
+    ]
+  }
+}

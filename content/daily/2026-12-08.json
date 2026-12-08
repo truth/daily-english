@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-08",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "luggage",
+      "pos": "n.",
+      "phonetic": "/ˈlʌɡɪdʒ/",
+      "meaning": "行李（总称）",
+      "enExample": "I packed my luggage the night before the flight so I would not rush in the morning.",
+      "zhExample": "我在航班前一晚就收拾好了行李，这样早上就不会手忙脚乱。",
+      "note": "luggage 是不可数名词，不能说 a luggage 或 luggages，要说 a piece of luggage（一件行李）。机场托运叫 checked luggage，随身带的是 carry-on luggage。"
+    },
+    {
+      "word": "boarding",
+      "pos": "n.",
+      "phonetic": "/ˈbɔːrdɪŋ/",
+      "meaning": "登机；上车；寄宿",
+      "enExample": "Boarding for Flight 302 will begin at Gate 12 in about twenty minutes.",
+      "zhExample": "302 航班大约二十分钟后将在 12 号登机口开始登机。",
+      "note": "动词是 board（登上飞机／船／车），boarding pass 就是登机牌。注意别和 broad（宽的）拼写混淆。机场广播里常听到 Now boarding（现在开始登机）。"
+    },
+    {
+      "word": "passport",
+      "pos": "n.",
+      "phonetic": "/ˈpæspɔːrt/",
+      "meaning": "护照",
+      "enExample": "Please keep your passport handy, since you will need it at the check-in counter.",
+      "zhExample": "请把护照放在顺手的地方，因为在值机柜台会用到。",
+      "note": "pass（通过）+ port（港口）→ 让你通过港口的证件，就是护照。出国旅行必备，注意和 visa（签证）区分：护照是你国家的证件，签证是目的地国家的许可。"
+    },
+    {
+      "word": "reservation",
+      "pos": "n.",
+      "phonetic": "/ˌrezərˈveɪʃn/",
+      "meaning": "预订；预约；保留",
+      "enExample": "I made a reservation at a hotel near the airport for our early morning flight.",
+      "zhExample": "为了赶上清晨的航班，我在机场附近的一家酒店做了预订。",
+      "note": "动词是 reserve（预订），make a reservation 是固定搭配。餐厅订位、酒店订房、租车都用它。美式常直接说 reservation，英式有时说 booking。"
+    },
+    {
+      "word": "destination",
+      "pos": "n.",
+      "phonetic": "/ˌdestɪˈneɪʃn/",
+      "meaning": "目的地；终点",
+      "enExample": "Our final destination is a small coastal town known for its fresh seafood.",
+      "zhExample": "我们的最终目的地是一个以新鲜海鲜闻名的小海滨小镇。",
+      "note": "destine（注定）+ ation → 注定的去处，也就是目的地。重音在第三个音节 /ˌdestɪˈneɪʃn/。旅行和物流场景都常用，比如 arrival at destination（到达目的地）。"
+    }
+  ],
+  "essay": {
+    "title": "一首歌记得的事",
+    "author": "佚名",
+    "paragraphs": [
+      "We often treat music as a kind of furniture — something to fill a room, soften a commute, cover the awkward silence. We press play and half-listen, glad for the noise. Yet every now and then a few notes pass straight through us, and we stop. Not because the song is beautiful in the way a painting is beautiful, but because it seems to know something we had not said aloud.",
+      "A melody keeps what words let go. It holds the smell of a kitchen in another city, the shape of a friend's laugh, a winter evening when the windows were full of light. Years later, one chord can return us there more faithfully than a photograph. Photographs show us how a room looked; music restores how it felt to stand in it.",
+      "That is why an old song can be almost too much to bear. It does not ask whether we are ready. It arrives whole, with the person we were then still inside it, and for a moment we are both people at once. We may turn it off quickly. Even that is a kind of answer: something in us recognized what was no longer there.",
+      "So give a song your full attention tonight — not as background, not as company, but as a visitor. Let it finish. Notice where it leaves you. Music cannot restore the hours it remembers, but it can teach us how to be present in this one: listening, as if the moment were worth keeping."
+    ],
+    "translations": [
+      "我们常把音乐当成一种摆设——用来填满房间、软化通勤、盖住尴尬的沉默。我们按下播放键，有一搭没一搭地听着，有这点声响就很满足了。可偶尔，几个音符会径直穿过我们，于是我们停了下来。不是因为这首歌像一幅画那样\"美\"，而是因为它似乎知道某件我们从未说出口的事。",
+      "旋律替我们保存了语言放下的东西。它留着另一座城市里厨房的气味、一个朋友笑声的形状、某个窗外满是灯光的冬夜。多年以后，一个和弦就能比照片更忠实地把我们带回那里。照片告诉我们一个房间看起来怎样；音乐则还原站在其中的感受。",
+      "这就是为何一首老歌有时几乎让人承受不住。它不会问我们准备好了没有。它完整地到来，那时的我们仍住在里面；有那么一刻，我们同时是两个人。我们也许会飞快把它关掉。即便如此，那也是一种回答：我们心里有什么东西认出了已不在那里的事物。",
+      "所以今晚，请给一首歌你全部的注意力——不当背景，不当陪伴，而当一位来客。让它放完。留意它把你留在了哪里。音乐无法还原它所记得的那些时光，但它能教我们如何在此刻真正地在场：倾听着，仿佛这一瞬间值得被留住。"
+    ],
+    "grammar": [
+      {
+        "point": "1. Not because... but because... 并列原因状从 + 省略关系词的定语从句",
+        "example": "Not because the song is beautiful in the way a painting is beautiful, but because it seems to know something (that) we had not said aloud.",
+        "note": "解析：前一句说 we stop，这里用 Not because A, but because B 否定一个通俗解释、肯定真正原因，是英语说理最干净的句式之一；两个 because 从句平行，读起来有节奏的顿挫。something (that) we had not said aloud 是定语从句，关系代词作 said 的宾语可省略；过去完成时 had not said 表示\"在我们听见这首歌之前一直未曾说出口\"，与主句现在时 seems 形成时间先后。 仿写：Not because she was loud, but because she noticed things (that) no one else had noticed. 不是因为她外向，而是因为她注意到了别人都没注意到的事。"
+      },
+      {
+        "point": "2. what 引导的宾语从句 + when 引导的定语从句",
+        "example": "A melody keeps what words let go. It holds ... a winter evening when the windows were full of light.",
+        "note": "解析：what words let go 是 what 引导的宾语从句，作 keeps 的宾语；what = the thing that，兼具先行词与关系词功能，因此前面不能再加名词（不能说 the thing what...）。a winter evening when... 中 when 是关系副词，引导定语从句修饰表时间的名词 evening，相当于 on which the windows were full of light；若先行词不是时间名词，就不能用 when。 仿写：Memory keeps what time takes away. 记忆留住了时间带走的东西。"
+      },
+      {
+        "point": "3. whether 引导的宾语从句 + with 复合结构",
+        "example": "It does not ask whether we are ready. It arrives whole, with the person we were then still inside it.",
+        "note": "解析：whether we are ready 作 ask 的宾语，表示\"是否\"，可与 if 换用，但介词后、句首或紧跟 or not 时只能用 whether。逗号后的 with + 宾语 + 介词短语 是 with 复合结构作伴随状语：with the person (that) we were then + still inside it，其中 (that) we were then 又是省略关系代词的定语从句修饰 the person；整句相当于\"它到来时，过去的我们仍在歌里\"。注意 arrives whole 中 whole 是形容词作主语补足语，说明\"完整地\"到来。 仿写：The letter arrived, with every doubt (that) I had buried still inside it. 信到了，我埋下的所有疑问仍藏在里面。"
+      },
+      {
+        "point": "4. as if 引导的虚拟语气 + be worth doing + 现在分词作伴随状语",
+        "example": "Music cannot restore the hours it remembers, but it can teach us how to be present in this one: listening, as if the moment were worth keeping.",
+        "note": "解析：as if 引导方式状语从句，所写\"这一刻值得被留住\"是愿望式假设而非事实，故用虚拟语气：be 动词一律用 were，不受主语 the moment 为单数影响。be worth doing 是固定结构，主动形式表达被动含义（worth keeping = 值得被保留），后接动名词时不接不定式。listening 是现在分词作伴随状语，逻辑主语是 us，补充说明\"在场\"的具体样子——不是抽象地说教，而是给出可模仿的动作。 仿写：She held the letter listening, as if silence were worth keeping. 她握着信听着，仿佛沉默也值得被留住。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "furniture",
+        "pos": "n. 名词（熟词生义）",
+        "meaning": "家具；陈设物；（本节喻指）可有可无的背景摆设",
+        "enExample": "She treats compliments like furniture — nice to have, rarely noticed.",
+        "zhExample": "她把赞美当成摆设——有就好，很少留意。",
+        "note": "地道用法：a piece of furniture（一件家具，不可说 a furniture）、office furniture（办公家具）。原文 treat music as a kind of furniture 故意降格：音乐本是有灵魂的东西，却被我们当成\"填充空间的物件\"，为下文的转折蓄势。；近义：fixtures, furnishings, props / 反义：centerpiece, focal point"
+      },
+      {
+        "term": "half-listen",
+        "pos": "v. 动词（构词法）",
+        "meaning": "有一搭没一搭地听，半听不听",
+        "enExample": "I half-listened while scrolling through my phone.",
+        "zhExample": "我一边刷手机一边有一搭没一搭地听着。",
+        "note": "地道用法：half- + 动词构成\"半心半意地做\"：half-smile（似笑非笑）、half-heartedly（敷衍地）、half-remember（依稀记得）。原文 press play and half-listen 精准写出\"放着音乐却没真在听\"的现代常态。；近义：listen absently, tune out / 反义：listen intently, pay full attention"
+      },
+      {
+        "term": "every now and then",
+        "pos": "phr. 频率状语",
+        "meaning": "偶尔，不时地",
+        "enExample": "Every now and then a smell takes me back to my grandmother's kitchen.",
+        "zhExample": "偶尔，一种气味会把我带回外婆的厨房。",
+        "note": "地道用法：every so often、from time to time、once in a while 都是同义口语说法。它比 sometimes 更强调\"稀疏但有规律地冒出来\"，正合原文\"音符偶尔击中我们\"的语感。；近义：occasionally, from time to time / 反义：all the time, constantly, never"
+      },
+      {
+        "term": "pass through",
+        "pos": "phr.v. 短语动词",
+        "meaning": "穿过，掠过；（感受）直抵内心",
+        "enExample": "A sudden chord passed straight through the crowded room.",
+        "zhExample": "一个突然响起的和弦穿透了拥挤的房间。",
+        "note": "地道用法：pass through a town（途经某地）、a shiver passed through me（一阵战栗穿过全身）、pass through a phase（经历一个阶段）。原文 notes pass straight through us 写听觉变成身体感受的一瞬：不是\"听到\"，是\"穿透\"。；近义：pierce, cut through, sweep over / 反义：brush past, miss, bounce off"
+      },
+      {
+        "term": "melody",
+        "pos": "n. 名词",
+        "meaning": "旋律，曲调；悦耳的声音",
+        "enExample": "The melody stayed with me long after the concert ended.",
+        "zhExample": "音乐会结束后很久，那段旋律仍留在我心里。",
+        "note": "地道用法：a haunting melody（挥之不去的旋律）、carry the melody（唱主旋律）。注意与 tune（曲子，更口语）、harmony（和声）区分。原文把 melody 写成记忆的容器（keeps what words let go），是全文的核心隐喻。；近义：tune, air, theme / 反义：noise, dissonance"
+      },
+      {
+        "term": "let go",
+        "pos": "phr.v. 短语动词",
+        "meaning": "放开，放手；放下（执念、言语等）",
+        "enExample": "Some feelings are easier to hum than to say — words let go of them.",
+        "zhExample": "有些感受哼出来比说出来容易——语言放下了它们。",
+        "note": "地道用法：let go of sb/sth（放手）、let oneself go（放纵；不再克制）。原文 what words let go 是绝妙倒写：通常人说\"语言无法捕捉\"，这里说\"语言松手放下的东西，旋律替我们接住了\"。；近义：release, give up, part with / 反义：hold on to, cling to, grasp"
+      },
+      {
+        "term": "chord",
+        "pos": "n. 名词",
+        "meaning": "和弦；（引申）拨动心弦的一击",
+        "enExample": "That old song struck a chord with everyone in the room.",
+        "zhExample": "那首老歌引起了房间里所有人的共鸣。",
+        "note": "地道用法：strike a chord (with sb)（引起共鸣）、a major/minor chord（大/小三和弦）。原文 one chord can return us there 用音乐术语把\"记忆开关\"具体化；strike a chord 是最值得顺手记下的搭配。；近义：harmony, note, tone / 相关：resonance, association"
+      },
+      {
+        "term": "faithfully",
+        "pos": "adv. 副词",
+        "meaning": "忠实地，如实地； faithfully = with faithfulness",
+        "enExample": "The film faithfully reproduces the novel's last scene.",
+        "zhExample": "电影忠实地再现了小说的最后一幕。",
+        "note": "地道用法：copy sth faithfully（忠实临摹）、faithfully reproduce（精确再现）、Yours faithfully（英式信件结尾）。原文 more faithfully than a photograph 制造反差：照片忠实于外形，音乐忠实于感受。；近义：loyally, accurately, exactly / 反义：faithlessly, inaccurately, loosely"
+      },
+      {
+        "term": "too much to bear",
+        "pos": "phr. 形容词短语",
+        "meaning": "太难以承受，受不了",
+        "enExample": "The kindness of strangers was almost too much to bear that day.",
+        "zhExample": "那天陌生人的善意几乎让我承受不住。",
+        "note": "地道用法：almost too much to bear（几乎承受不住）、bear the weight / bear the cost（承受重量/代价）、can't bear doing sth（受不了做某事）。原文用 almost 留出分寸：不是崩溃，而是情绪满到边缘。；近义：unbearable, overwhelming, hard to take / 反义：manageable, easy to take"
+      },
+      {
+        "term": "turn it off",
+        "pos": "phr.v. 短语动词",
+        "meaning": "把它关掉；（引申）切断、回避",
+        "enExample": "He turned it off before the second verse began.",
+        "zhExample": "第二段主歌还没开始，他就把它关掉了。",
+        "note": "地道用法：turn off the music / the tap / the light（关掉音乐/水龙头/灯）、turn off the path（拐离小路）、be turned off by sth（被某事倒胃口）。原文 turn it off quickly 的\"飞快\"是心理防御：不是不喜欢，是太喜欢。；近义：switch off, shut off / 反义：turn on, switch on, keep playing"
+      },
+      {
+        "term": "background",
+        "pos": "n. 名词（此处作比喻）",
+        "meaning": "背景；背景音乐；（此处）不被认真对待的陪衬",
+        "enExample": "I don't want the radio as background tonight.",
+        "zhExample": "今晚我不想让收音机只当个背景音。",
+        "note": "地道用法：background music / noise（背景音乐/噪音）、against the background of（以……为背景）、background check（背景调查）。原文 not as background, not as company, but as a visitor 三个身份层层递进：摆设→陪伴→来客，把\"认真听\"落实为待客之道。；近义：backdrop, setting, ambience / 反义：focus, center stage, foreground"
+      },
+      {
+        "term": "present",
+        "pos": "adj. 形容词（重音在前）",
+        "meaning": "在场的；专注当下的（名词present / 动词present重音在后）",
+        "enExample": "Put the phone down and be present for once.",
+        "zhExample": "放下手机，这一次好好地在场。",
+        "note": "地道用法：be present in the moment（活在当下）、present tense（一般现在时）、the present（现在）。原文 be present in this one 中的 one 指 this hour / this moment，与前文\"音乐 restoring 过去\"形成对照：记住过去，是为了回到此刻。；近义：attentive, mindful, here / 反义：absent, distracted, elsewhere"
+      }
+    ]
+  }
+}
