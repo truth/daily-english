@@ -1,7 +1,53 @@
 {
   "date": "2026-12-09",
   "title": "每日一词一文",
-  "words": [],
+  "words": [
+    {
+      "word": "pharmacy",
+      "pos": "n.",
+      "phonetic": "/ˈfɑːrməsi/",
+      "meaning": "药房；药店；药剂学",
+      "enExample": "I stopped by the pharmacy on my way home to pick up the medicine the doctor ordered.",
+      "zhExample": "我在回家的路上顺路去了趟药店，去取医生开的药。",
+      "note": "词根 pharm（药）+ acy → 卖药的地方就是药房。药剂师叫 pharmacist。英式英语里药店也常叫 chemist，美式则常说 drugstore。"
+    },
+    {
+      "word": "prescription",
+      "pos": "n.",
+      "phonetic": "/prɪˈskrɪpʃn/",
+      "meaning": "处方；药方；开药方",
+      "enExample": "You need a prescription from a doctor before you can buy this medicine.",
+      "zhExample": "你需要先拿到医生的处方才能买到这种药。",
+      "note": "pre（预先）+ script（写）→ 医生预先写好的用药指示，就是处方。动词是 prescribe（开处方），get a prescription 表示拿到处方。别和 describe（描述）混淆。"
+    },
+    {
+      "word": "allergy",
+      "pos": "n.",
+      "phonetic": "/ˈælərdʒi/",
+      "meaning": "过敏；过敏症",
+      "enExample": "I have a peanut allergy, so I always check the ingredients before eating out.",
+      "zhExample": "我对花生过敏，所以外出吃饭前总会查看食材成分。",
+      "note": "形容词是 allergic（过敏的），固定搭配 be allergic to（对……过敏），比如 I am allergic to pollen（我对花粉过敏）。过敏原叫 allergen。"
+    },
+    {
+      "word": "fever",
+      "pos": "n.",
+      "phonetic": "/ˈfiːvər/",
+      "meaning": "发烧；发热；狂热",
+      "enExample": "The child had a high fever last night, so his mother kept him home from school.",
+      "zhExample": "孩子昨晚发高烧，所以妈妈没让他去上学。",
+      "note": "have a fever（发烧）是固定说法，也可以说 run a fever；体温高用 high fever。fever 还能引申为狂热，比如 a fever for success（对成功的狂热）。"
+    },
+    {
+      "word": "clinic",
+      "pos": "n.",
+      "phonetic": "/ˈklɪnɪk/",
+      "meaning": "诊所；门诊；临床",
+      "enExample": "The walk-in clinic does not require an appointment, so it is convenient for minor illnesses.",
+      "zhExample": "这家免预约诊所不需要预约，所以看小病很方便。",
+      "note": "源自希腊语 klinike（床榻），医生在床边看病 → 诊所。形容词 clinical 意为临床的、冷静客观的。walk-in clinic 指无需预约的诊所。"
+    }
+  ],
   "essay": {
     "title": "不带目的地的散步",
     "author": "佚名",
