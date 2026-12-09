@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-09",
+  "title": "每日一词一文",
+  "words": [],
+  "essay": {
+    "title": "不带目的地的散步",
+    "author": "佚名",
+    "paragraphs": [
+      "We spend much of our lives walking toward something: the bus, the office, a deadline, a door we hope will open. Our steps are counted by destinations, and a walk without one can feel almost irresponsible — a small waste of an afternoon. Yet the walks I remember most clearly are the ones that led nowhere in particular.",
+      "On those walks, the world stops being a route and becomes a place. I notice the stubborn green of a weed pushing through concrete, a window with its curtain half-drawn, the way a stranger holds a door a second longer than necessary. Nothing asks to be photographed or reported. Attention, for once, is not a tool but a guest.",
+      "Perhaps that is why walking loosens what sitting still cannot. Problems I have carried all morning rearrange themselves somewhere between the third and fourth block. I do not solve them so much as stop gripping them. The rhythm of footsteps seems to say: this, too, can be moved through, one step at a time.",
+      "So take a walk with no errand attached. Leave the phone in your pocket and let the street decide how long it lasts. You may return with nothing to show for it — no photos, no steps worth counting. But you will have spent an hour in a world that was not waiting for you to arrive, and that is its own quiet gift."
+    ],
+    "translations": [
+      "我们一生中大部分时间都在朝着某个东西走：公交车、办公室、截止日期、一扇我们希望会打开的门。我们的脚步被目的地计数，于是一趟没有目的地的散步几乎显得不负责任——像浪费了一个下午。然而，我记得最清楚的散步，恰恰是那些并未通向什么特别之处的散步。",
+      "在那些散步中，世界不再是路线，而重新成为一个地方。我注意到一株野草顶破水泥地执拗的绿、一扇窗帘半拉的窗、一个陌生人把门多扶了一秒——比必要的久一点。没有什么要求被拍照或记录。注意力，这一次不是工具，而是一位客人。",
+      "也许这就是为什么走路能松开坐着不动松不开的东西。那些我揣了一上午的问题，会在第三个街区和第四个街区之间自己重新排好顺序。与其说我把它们解决了，不如说我不再死死攥着它们。脚步的节奏仿佛在说：这件事也一样，可以一步步穿过去。",
+      "所以，去散一次不附带任何差事的步吧。把手机留在口袋里，让街道决定它持续多久。你回来时也许没什么可展示的——没有照片，没有值得计算的步数。但你已在一个并不等你到来的世界里度过了一小时，而这本身就是一份安静的礼物。"
+    ],
+    "grammar": [
+      {
+        "point": "1. 省略关系代词的定语从句 + 不定代词 one 的回指",
+        "example": "Yet the walks (that) I remember most clearly are the ones that led nowhere in particular.",
+        "note": "结构拆解：主句主语是 the walks，后面 (that) I remember most clearly 是定语从句，关系代词作 remember 的宾语，故可省略；the ones 中的 one 回指前文的 walk，避免重复；修饰 the ones 的 that led... 中关系词作主语，不可省略。 翻译：而我最记得的散步，恰恰是那些没通向什么特别之处的散步。"
+      },
+      {
+        "point": "2. the way 引导定语从句 + 比较级的省略结构",
+        "example": "... the way (that / in which) a stranger holds a door a second longer than necessary.",
+        "note": "结构拆解：the way 后接定语从句时，that 或 in which 常可省略；a second longer 用时间量词修饰比较级，同类表达如 two inches taller、a moment later；than necessary 是 than it is necessary 的省略形式，简洁地道。 翻译：一个陌生人把门多扶了一秒——比必要的久一点。"
+      },
+      {
+        "point": "3. why 表语从句 + what 名词性从句 + 动名词作主语",
+        "example": "Perhaps that is why walking loosens what sitting still cannot.",
+        "note": "结构拆解：why 引导表语从句，说明\"原因\"；从句里 walking 与 sitting still 都是动名词短语作主语，谓语用单数 loosens；what 引导宾语从句作 loosens 的宾语（what = the thing that）；句末 cannot 后省略了 loosen，避免重复。 翻译：也许这就是为什么走路能松开坐着不动松不开的东西。"
+      },
+      {
+        "point": "4. 将来完成时 + 定语从句 + 不定式后置定语",
+        "example": "You may return with nothing to show for it ... But you will have spent an hour in a world that was not waiting for you to arrive.",
+        "note": "结构拆解：will have spent 是将来完成时，表示\"到那时为止已经度过\"；that was not waiting... 是修饰 a world 的定语从句，that 作主语不可省；nothing to show for it 中不定式作后置定语；wait for sb to do sth 为\"等某人做某事\"的复合宾语结构。 翻译：你回来时也许没什么可展示的……但你已在一个并不等你到来的世界里度过了一小时。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "destination",
+        "pos": "n. 名词",
+        "meaning": "目的地，终点",
+        "enExample": "The journey matters as much as the destination.",
+        "zhExample": "旅程和目的地同样重要。",
+        "note": "地道用法：reach one's destination（到达目的地）、a holiday destination（度假胜地）。原文 steps are counted by destinations 把脚步量化成\"朝目的地的进度\"，与下文无目的的散步形成对照。；近义：goal, endpoint, target / 反义：departure, starting point"
+      },
+      {
+        "term": "irresponsible",
+        "pos": "adj. 形容词",
+        "meaning": "不负责任的；（此处）似乎在浪费时间的、说不过去的",
+        "enExample": "It was irresponsible of him to leave without telling anyone.",
+        "zhExample": "他没告诉任何人就走了，太不负责任了。",
+        "note": "地道用法：irresponsible behavior（不负责任的行为）、It is irresponsible of sb to do sth。原文 a walk without one can feel almost irresponsible 精确写出\"没目的的走路竟让人有点愧疚\"的现代心态。；近义：careless, reckless, thoughtless / 反义：responsible, conscientious"
+      },
+      {
+        "term": "in particular",
+        "pos": "phr. 介词短语",
+        "meaning": "尤其，特别；具体来说",
+        "enExample": "I didn't have anything in particular in mind when I set out.",
+        "zhExample": "出门时我并没有特别想去哪里。",
+        "note": "地道用法：nothing in particular（没什么特别的）、Anything in particular?（有特别想要的吗？）。原文 led nowhere in particular 强调并非刻意为之，只是随便走走。；近义：especially, particularly / 反义：in general, generally"
+      },
+      {
+        "term": "stubborn",
+        "pos": "adj. 形容词",
+        "meaning": "顽强的，执拗的；顽固的",
+        "enExample": "She made a stubborn attempt to finish the race.",
+        "zhExample": "她顽强地坚持跑完了比赛。",
+        "note": "地道用法：a stubborn streak（骨子里的倔强）、stubborn resistance（顽强抵抗）。原文 the stubborn green of a weed 把野草写得执拗又可爱，是典型的拟人化用法。；近义：tenacious, persistent, dogged / 反义：yielding, flexible"
+      },
+      {
+        "term": "push through",
+        "pos": "phr.v. 短语动词",
+        "meaning": "挤过，穿过；（在困难中）推进",
+        "enExample": "We pushed through the crowd to reach the platform.",
+        "zhExample": "我们挤过人群赶到站台。",
+        "note": "地道用法：push through a crowd（挤过人群）、push through the pain（忍痛坚持）。原文 a weed pushing through concrete 既是物理上的\"顶破\"，也暗含生命力的隐喻。；近义：force one's way through, break through / 反义：retreat, shrink back"
+      },
+      {
+        "term": "half-drawn",
+        "pos": "adj. 合成形容词",
+        "meaning": "半拉上的，半掩的",
+        "enExample": "A half-drawn curtain let a thin line of light into the room.",
+        "zhExample": "半拉的窗帘漏进一道细光。",
+        "note": "地道用法：half- + 过去分词构成新形容词：half-finished（完成一半的）、half-open（半开的）、half-forgotten（快忘掉的）。原文 a window with its curtain half-drawn 用一个细节暗示屋内有人生活，却不点破。；近义：partly drawn, half-closed / 反义：fully drawn, wide open"
+      },
+      {
+        "term": "for once",
+        "pos": "phr. 副词短语",
+        "meaning": "这一次，破例地",
+        "enExample": "For once, she put her phone away during dinner.",
+        "zhExample": "这一次，她破例在吃饭时把手机收了起来。",
+        "note": "地道用法：常放句中或句首，For once, I agree with you.（这次我同意你。）原文 Attention, for once, is not a tool but a guest 点明主旨：这次我们终于不把注意力当工具使用了。；近义：just this once, exceptionally / 反义：as usual, habitually"
+      },
+      {
+        "term": "loosen",
+        "pos": "v. 动词",
+        "meaning": "松开，放松；使松动",
+        "enExample": "A short walk helped loosen the knot in my chest.",
+        "zhExample": "一小段散步帮我松开了胸口的结。",
+        "note": "地道用法：loosen one's grip（松开手）、loosen up（放松下来）。原文 walking loosens what sitting still cannot 用\"走\"与\"坐\"对比，点出散步独有的解压作用。；近义：release, ease, relax, undo / 反义：tighten, fasten, grip"
+      },
+      {
+        "term": "rearrange",
+        "pos": "v. 动词",
+        "meaning": "重新安排，重新排列",
+        "enExample": "I rearranged my schedule to make room for rest.",
+        "zhExample": "我重新调整了日程，腾出休息的时间。",
+        "note": "地道用法：rearrange the furniture（重新摆家具）、rearrange a meeting（改会议时间）。原文 Problems ... rearrange themselves 用反身形式，好像问题自己悄悄排好了序——散步替我们整理了思绪。；近义：reorganize, reorder, reshuffle / 反义：jumble, disorder"
+      },
+      {
+        "term": "grip",
+        "pos": "v./n. 动词与名词",
+        "meaning": "抓紧，握紧；掌控（力）",
+        "enExample": "He gripped the steering wheel tightly in the rain.",
+        "zhExample": "雨中他把方向盘握得很紧。",
+        "note": "地道用法：get a grip on sth（控制住某事）、lose one's grip（失去掌控）。原文 stop gripping them 表示不再死死攥着那些问题——放下不等于解决，却是解决的开始。；近义：clutch, grasp, hold tight / 反义：release, let go"
+      },
+      {
+        "term": "errand",
+        "pos": "n. 名词",
+        "meaning": "差事，跑腿的活儿",
+        "enExample": "She ran a few errands before lunch.",
+        "zhExample": "午饭前她出去办了几件小事。",
+        "note": "地道用法：run an errand / run errands（出去办点事、跑腿）。原文 a walk with no errand attached 强调这趟散步不搭载任何任务，是纯粹的走动。；近义：chore, task, job / 反义：leisure, pastime"
+      },
+      {
+        "term": "nothing to show for it",
+        "pos": "phr. 习惯表达",
+        "meaning": "到头来什么也没留下；没有看得见的成果",
+        "enExample": "I worked all day but had nothing to show for it.",
+        "zhExample": "我忙了一整天，却什么成果都没有。",
+        "note": "地道用法：不定式作后置定语，结构同 something to eat、nothing to worry about。原文 with nothing to show for it — no photos, no steps worth counting 先抑后扬，为末句的转折蓄势。；近义：no visible result, nothing to prove it / 反义：tangible results, something to show"
+      }
+    ]
+  }
+}
