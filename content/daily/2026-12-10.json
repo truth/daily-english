@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-10",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "account",
+      "pos": "n.",
+      "phonetic": "/əˈkaʊnt/",
+      "meaning": "账户；账目；叙述",
+      "enExample": "I opened a new savings account to set aside money for my upcoming trip.",
+      "zhExample": "我开了一个新的储蓄账户，为即将到来的旅行存钱。",
+      "note": "ac-（向）+ count（计算）→ 要计算记录的账户。高频搭配：bank account（银行账户）、open an account（开户）。它还有「描述、说明」的意思，如 give an account of（讲述）。"
+    },
+    {
+      "word": "interest",
+      "pos": "n.",
+      "phonetic": "/ˈɪntrəst/",
+      "meaning": "利息；兴趣；利益",
+      "enExample": "The bank pays interest on savings accounts, but the rate is quite low.",
+      "zhExample": "银行对储蓄账户支付利息，但利率相当低。",
+      "note": "一词多义：理财里是「利息」（interest rate 利率），日常里是「兴趣」（be interested in 对……感兴趣）。记法：钱放着能生回报，就像生出了兴趣。"
+    },
+    {
+      "word": "transfer",
+      "pos": "v./n.",
+      "phonetic": "/trænsˈfɜːr/",
+      "meaning": "转账；转移；调动",
+      "enExample": "I transferred money from my checking account to my savings account online.",
+      "zhExample": "我在网上把钱从活期账户转到了储蓄账户。",
+      "note": "trans-（跨越）+ fer（拿、带）→ 把钱从一个地方带到另一个地方，就是转账。动词重音在后，名词重音在前；也可指工作调动。"
+    },
+    {
+      "word": "overdraft",
+      "pos": "n.",
+      "phonetic": "/ˈoʊvərdræft/",
+      "meaning": "透支；透支额",
+      "enExample": "I went into overdraft because I spent more than the balance in my account.",
+      "zhExample": "我因为花超了账户余额而透支了。",
+      "note": "over（超过）+ draft（提款、汇票）→ 取款超过余额就是透支。固定说法 go into overdraft（进入透支状态），银行还会收 overdraft fee（透支费）。"
+    },
+    {
+      "word": "statement",
+      "pos": "n.",
+      "phonetic": "/ˈsteɪtmənt/",
+      "meaning": "对账单；声明；陈述",
+      "enExample": "I checked my monthly bank statement and found an unfamiliar charge.",
+      "zhExample": "我查看了月度银行对账单，发现了一笔陌生的扣款。",
+      "note": "state（陈述）+ -ment → 把账目陈述出来的文件，就是对账单。银行每月寄 statement；也可指正式声明，如 make a statement（发表声明）。"
+    }
+  ],
+  "essay": null
+}

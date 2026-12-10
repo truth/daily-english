@@ -300,3 +300,12 @@
 - 内容水位：content/daily 与 dist/daily 均 119 个、最大日期 2026-12-08。12-07「书打开的那个房间」+5 词（efficient/attend/notify/reminder/resign）；12-08「一首歌记得的事」+5 词（luggage/boarding/passport/reservation/destination）。两日各 11 个 mp3（共 22 个）均非 0 字节；全站 0 字节 mp3 = 0。
 - 线上核验：/daily/2026-12-07.html HTTP 200 / 23750B、/daily/2026-12-08.html HTTP 200 / 24357B、首页 200 / 5611B，与本地一致；git 工作区干净。
 - 无报错，无遗留未发布内容。⚠️ 历史缺口：12-04 全盘无源仍未补（本自动化只「有源才合」）。
+
+## 2026-12-09 11:14 (GMT+8) 执行
+- 首跑裸 `node sync.js`：报「📭 无新内容」(exit 0)，但核查为幂等守卫误判：12-09 美文由并发执行直写 content/daily（提交 ae76b1d），单词源 `words-2026-12-09.json`（5 词，11:14 落盘）因 `existing.has('2026-12-09')` 被跳过合并 → content/daily/2026-12-09.json 仅美文、words:0，站点缺当日 5 词。
+- 处置：`node sync.js "<ESSAY_WS>/words-2026-12-09.json"` 单文件导入模式强制补合并单词（仍是只跑 sync.js，未编辑 JSON/未改代码）。
+- ✅ 补合并成功：12-09 words=5（pharmacy/prescription/allergy/fever/clinic），美文「不带目的地的散步」保留。gen-audio 生成 10 个词音频（本体+例句，31~45KB）+ 既有 essay mp3 487440B；全站 0 字节 mp3=0。
+- ✅ 构建成功：120 天内容 -> dist/（120 每日页 + 首页/单词本/美文库/归档，1298 语音文件）。
+- ✅ 部署成功（无人值守）：wrangler Uploaded 0 files（1424 already uploaded）、Deployment complete（cc860336.dailyecho.pages.dev）；git 新提交 7c033e7。线上核验 /daily/2026-12-09.html HTTP 200 / 22004B（较补词前 17753B 增大）、/audio/2026-12-09_w0.mp3(41472B)、_w0_ex.mp3(31392B) 均 200。内容水位推进至 12-09，三方一致。
+- edge-tts 本轮正常（403 自 12-03 恢复后未复发），无 0 字节。无报错。
+- ⚠️ 历史缺口：12-04 全盘无源仍未补。⚠️ 持续问题：上游自动化直写 content/daily 触发幂等守卫、致单词/发布被跳过，本轮靠单文件导入补救，建议用户修上游职责。
