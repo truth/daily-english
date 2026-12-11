@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-11",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "resume",
+      "pos": "n.",
+      "phonetic": "/ˈrezjumeɪ/",
+      "meaning": "简历；履历",
+      "enExample": "I updated my resume to highlight my recent project experience before applying for the job.",
+      "zhExample": "求职前我更新了简历，突出最近的项目经历。",
+      "note": "来自法语，意为「重新开始」——把你的经历浓缩成一页纸，开启新工作。注意动词「恢复」也拼 resume，但重音在后 /rɪˈzjuːm/。常用搭配：send in a resume（投简历）。"
+    },
+    {
+      "word": "interview",
+      "pos": "n./v.",
+      "phonetic": "/ˈɪntərvjuː/",
+      "meaning": "面试；采访；访谈",
+      "enExample": "I have a job interview tomorrow, so I need to prepare answers to common questions.",
+      "zhExample": "我明天有一场工作面试，所以得准备好常见问题的回答。",
+      "note": "inter-（相互）+ view（看）→ 双方互相打量、交流，就是面试或采访。既可作名词（a job interview），也可作动词（interview a candidate）。面试官是 interviewer，应聘者是 interviewee。"
+    },
+    {
+      "word": "qualification",
+      "pos": "n.",
+      "phonetic": "/ˌkwɑːlɪfɪˈkeɪʃn/",
+      "meaning": "资质；资格；学历；技能条件",
+      "enExample": "A bachelor's degree and three years of experience are the basic qualifications for this role.",
+      "zhExample": "本科学历和三年经验是这个岗位的基本条件。",
+      "note": "qualify（使合格）+ -cation → 让你够格的东西，即资质、学历。招聘启事里常见 required qualifications（任职要求）。复数 qualifications 常指学历证书和技能。"
+    },
+    {
+      "word": "hire",
+      "pos": "v./n.",
+      "phonetic": "/ˈhaɪər/",
+      "meaning": "雇用；录用；租用",
+      "enExample": "The company decided to hire her because of her strong communication skills.",
+      "zhExample": "因为她出色的沟通能力，公司决定录用她。",
+      "note": "hire 指「花钱雇人、录用」，反义是 fire（解雇）——一进一出好记。也可指短期租用（hire a car）。名词 hire 指「雇用、租赁」，如 for hire（供出租/待聘）。"
+    },
+    {
+      "word": "recruiter",
+      "pos": "n.",
+      "phonetic": "/rɪˈkruːtər/",
+      "meaning": "招聘人员；招聘官；猎头",
+      "enExample": "A recruiter from the HR team contacted me about an opening that matches my background.",
+      "zhExample": "人力资源团队的一位招聘官联系我，说有个岗位和我的背景很匹配。",
+      "note": "re-（再）+ cruit（招募）+ -er（人）→ 负责招人的人。动词 recruit 是「招聘、招募」，名词 recruitment 是「招聘流程」。猎头也常说 headhunter，但 recruiter 更通用。"
+    }
+  ],
+  "essay": {
+    "title": "玩耍还给我们的",
+    "author": "佚名",
+    "paragraphs": [
+      "Somewhere along the way, we learned to treat play as a treat, something to be earned after the useful work is done. We put it at the end of the list, then watch the list grow until there is no end at all. Yet the children in the park have not read that rule. They build a castle out of nothing, and for an hour the world is wide enough to hold them.",
+      "Play is not the opposite of serious work; it is another way of paying attention. When we play, we stop measuring ourselves by outcomes. A wrong turn becomes a discovery, a clumsy attempt becomes a joke, and failure loses its sharp edge. The mind, released from keeping score, begins to notice what it had overlooked.",
+      "It also returns us to one another. Two people throwing a ball are already speaking without explanations; a shared game dissolves the distance that a serious conversation sometimes builds. Laughter does not solve the problem between us, but it makes the room large enough to keep the problem in.",
+      "So today, spend ten minutes on something with no useful outcome. Hum a tune badly, chase a paper boat across a puddle, or let a conversation wander where it likes. You will not be more efficient tomorrow. You may, however, be a little more awake, and that is a form of wealth no ledger can count."
+    ],
+    "translations": [
+      "不知从什么时候起，我们学会了把玩耍当作一份奖赏——等该做的正事做完，才配拥有。我们把它排在清单末尾，然后看着清单越拉越长，长到根本没有末尾。可公园里的孩子并没读过这条规矩。他们凭空搭起一座城堡，整整一个小时，世界宽阔得足够装下他们。",
+      "玩耍并不是正经工作的反面，它只是另一种投入注意力的方式。玩耍时，我们不再用结果来衡量自己。走错的路变成发现，笨拙的尝试变成笑话，失败也失去了锋利的棱角。当头脑从计分中解脱出来，它便开始留意那些曾被忽略的东西。",
+      "玩耍也把我们带回彼此身边。两个人抛接球，不用解释就已经在交谈；一场共同的游戏，化解了严肃谈话有时会筑起的距离。笑并不能解决我们之间的问题，但它让房间变得足够大，容得下那个问题。",
+      "所以今天，花十分钟做一件没有实际用途的事。跑调地哼一首歌，追着一只纸船穿过水洼，或者任由谈话随意漫游。明天你未必更高效，但也许会清醒一点——而这是一种任何账簿都算不出的财富。"
+    ],
+    "grammar": [
+      {
+        "point": "1. 不定式被动作后置定语 + 省略结构 + watch sb/sth do",
+        "example": "... we learned to treat play as a treat, something to be earned after the useful work is done. We put it at the end of the list, then watch the list grow until there is no end at all.",
+        "note": "结构拆解：something to be earned 中不定式 to be earned 作后置定语修饰 something，因逻辑上 something 是\"被赢得\"的对象，故用被动式；after the useful work is done 为 after 引导的时间状语从句（被动语态）。后半句 watch + 宾语 + 不带 to 的不定式（watch the list grow）表示\"看着清单不断变长\"的全过程，until 引导时间状语从句收尾，把\"清单没有尽头\"的荒谬感推到顶点。 翻译：我们学会了把玩耍当作奖赏——等正事做完才配拥有。我们把它排在清单末尾，然后看着清单越拉越长，长到根本没有末尾。"
+      },
+      {
+        "point": "2. 过去分词短语作插入语 + what 名词性从句作宾语 + 过去完成时",
+        "example": "The mind, released from keeping score, begins to notice what it had overlooked.",
+        "note": "结构拆解：主语 The mind 与谓语 begins 之间插入过去分词短语 released from keeping score，相当于非限制性定语（= which is released from...），表被动与状态，两个逗号使其带上了\"补充说明\"的从容语气。what it had overlooked 是 what 引导的宾语从句，作 notice 的宾语；what 在从句中充当 overlooked 的宾语，不能换成 that。从句用过去完成时 had overlooked，强调\"在解脱之前的很长一段时间里一直忽略\"。 翻译：当头脑从计分中解脱出来，它便开始留意那些曾被忽略的东西。"
+      },
+      {
+        "point": "3. 现在分词作后置定语 + not...but... 并列 + make 复合宾语 + 介词悬空",
+        "example": "Two people throwing a ball are already speaking without explanations; ... Laughter does not solve the problem between us, but it makes the room large enough to keep the problem in.",
+        "note": "结构拆解：Two people throwing a ball 中现在分词短语作后置定语修饰 Two people，相当于 two people who are throwing a ball。not...but... 连接两个并列谓语（does not solve / makes），形成\"不解决……却让……\"的让步式对照。make + 宾语 + 形容词宾补（makes the room large）后接 enough to do 不定式；句末 keep the problem in 的介词 in 悬空（与 room 构成 keep the problem in the room 的语义），这是英语口语与文学中常见而地道的\"介词保留\"现象。 翻译：两个人抛接球，不用解释就已经在交谈；笑并不能解决我们之间的问题，但它让房间变得足够大，容得下那个问题。"
+      },
+      {
+        "point": "4. 省略关系代词的定语从句 + a little 修饰比较级 + 破折号总括",
+        "example": "You may, however, be a little more awake, and that is a form of wealth (that) no ledger can count.",
+        "note": "结构拆解：a little 修饰比较级 more awake，表示\"稍微清醒一点\"；同类修饰语还有 a bit / a lot / much / even / far。a form of wealth (that) no ledger can count 是定语从句，关系代词 that 作 count 的宾语，故可省略；主句谓语 is a form of wealth 与从句 no ledger can count 之间形成\"有\"与\"无法计量\"的张力，正是全文的收束之笔。（注：原文朗读用逗号代替破折号，语义一致。） 翻译：但也许会清醒一点——而这是一种任何账簿都算不出的财富。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "treat ... as ...",
+        "pos": "phr. 固定搭配",
+        "meaning": "把……当作……看待",
+        "enExample": "Don't treat failure as shame.",
+        "zhExample": "别把失败当作耻辱。",
+        "note": "地道用法：treat sth as a joke（当玩笑）、treat sb as an equal（平等对待）。原文 treat play as a treat 妙在 play 与 treat 形近义远：把\"玩耍\"误当成\"奖赏\"，一个搭配就点出全文要纠正的错觉。；近义：regard ... as, consider ... as, view ... as / 反义：mistake ... for（把……错认成……）"
+      },
+      {
+        "term": "earn",
+        "pos": "v. 动词",
+        "meaning": "挣得，赢得；值得，应得",
+        "enExample": "Rest is something we earn, not something we have to justify.",
+        "zhExample": "休息是我们赢得的，而非需要辩解的。",
+        "note": "地道用法：earn a living（谋生）、earn one's trust（赢得信任）、earn the right to do sth（获得做某事的资格）。原文 something to be earned after the useful work is done 用被动不定式写\"必须先干活才配玩\"的功利逻辑。；近义：gain, win, merit / 反义：lose, forfeit, waste"
+      },
+      {
+        "term": "out of nothing",
+        "pos": "phr. 介词短语",
+        "meaning": "凭空地，从无到有地",
+        "enExample": "The children made a whole world out of nothing with two sticks.",
+        "zhExample": "孩子们用两根树枝就造出了一整个世界。",
+        "note": "地道用法：create sth out of nothing（无中生有地创造）、out of thin air（凭空出现）。原文 They build a castle out of nothing 写孩子不需要材料与预算，仅凭想象就造出一座城堡，与大人\"先备齐条件再开始\"形成对照。；近义：from scratch, from nothing, out of thin air / 反义：with ready-made materials"
+      },
+      {
+        "term": "pay attention (to)",
+        "pos": "phr. 动词短语",
+        "meaning": "注意，专注（于）",
+        "enExample": "A good listener pays attention to what is not said.",
+        "zhExample": "好的倾听者会留意没说出口的部分。",
+        "note": "地道用法：pay close attention to details（密切留意细节）、call attention to sth（使注意某事）。原文 another way of paying attention 把玩耍重新定义为一种专注方式，而不是\"注意力涣散\"的证明，是全文的核心翻转。；近义：focus on, concentrate on, attend to / 反义：ignore, tune out, look away"
+      },
+      {
+        "term": "outcome",
+        "pos": "n. 名词",
+        "meaning": "结果，成果，结局",
+        "enExample": "We enjoyed the journey whatever the outcome was.",
+        "zhExample": "无论结果如何，我们都享受了这段旅程。",
+        "note": "地道用法：a positive outcome（好结果）、depend on the outcome（取决于结果）。原文 stop measuring ourselves by outcomes 直指成年人的通病：用结果给一切定价。末段 with no useful outcome 与之呼应，故意挑\"没有用处\"的事来做。；近义：result, consequence, end / 反义：process, input, beginning"
+      },
+      {
+        "term": "clumsy",
+        "pos": "adj. 形容词",
+        "meaning": "笨拙的，不灵巧的；笨手笨脚的",
+        "enExample": "His first clumsy steps on the dance floor made everyone smile.",
+        "zhExample": "他在舞池里笨拙的第一步让大家都笑了。",
+        "note": "地道用法：a clumsy attempt（笨拙的尝试）、clumsy with one's hands（手笨）。原文 a clumsy attempt becomes a joke 写玩耍中的失误会被笑声接住，不再是需要遮掩的羞耻。；近义：awkward, uncoordinated, inept / 反义：skillful, graceful, deft"
+      },
+      {
+        "term": "keep score",
+        "pos": "phr. 动词短语",
+        "meaning": "记分；斤斤计较地算账",
+        "enExample": "In a good friendship, nobody keeps score.",
+        "zhExample": "好的友谊里，没人在心里记账。",
+        "note": "地道用法：keep score of sth（记录……的分数/账目）、stop keeping score（不再计较得失）。原文 released from keeping score 是绝妙的隐喻：一旦停止在心里记分，头脑才腾出空位去发现真正重要的东西。；近义：count, tally, track points / 反义：let go of counting, stop counting"
+      },
+      {
+        "term": "overlook",
+        "pos": "v. 动词",
+        "meaning": "忽略，看漏；俯瞰",
+        "enExample": "We often overlook the ordinary kindness right beside us.",
+        "zhExample": "我们常忽略身边平凡的善意。",
+        "note": "地道用法：overlook a detail（忽略细节）、overlook the fact that ...（忽视……的事实）。原文 notice what it had overlooked 用过去完成时写\"此前一直没看见\"——玩耍带来的不是新眼睛，而是重新打开的眼睛。；近义：miss, neglect, fail to notice / 反义：notice, spot, observe"
+      },
+      {
+        "term": "dissolve",
+        "pos": "v. 动词",
+        "meaning": "溶解；（使）消散、消失；解散",
+        "enExample": "The awkwardness dissolved as soon as we started laughing.",
+        "zhExample": "我们一笑起来，尴尬就消散了。",
+        "note": "地道用法：dissolve in water（溶于水）、the distance dissolves（距离感消散）。原文 a shared game dissolves the distance 把\"隔阂\"写成可以化开的糖块：不必说破，一场游戏就把它溶掉了。；近义：melt away, fade, disperse / 反义：build up, harden, widen"
+      },
+      {
+        "term": "hum a tune",
+        "pos": "phr. 动词短语",
+        "meaning": "哼曲子（随口哼唱）",
+        "enExample": "She hummed a tune while she washed the cups.",
+        "zhExample": "她一边洗杯子一边哼着歌。",
+        "note": "地道用法：hum a tune to oneself（独自哼歌）、hum along with the radio（跟着收音机哼）。原文 Hum a tune badly 特意加上 badly——跑调也没关系，重点不是唱好，而是允许自己投入地玩。；近义：sing softly, croon, chant / 反义：keep silent, hold one's tongue"
+      },
+      {
+        "term": "wander",
+        "pos": "v. 动词",
+        "meaning": "漫步，闲逛；（思绪/话题）游离、漫游",
+        "enExample": "We let our conversation wander from books to childhood.",
+        "zhExample": "我们任由谈话从书聊到童年。",
+        "note": "地道用法：wander around（四处闲逛）、let one's mind wander（任思绪漫游）。原文 let a conversation wander where it likes 把谈话交给偶然：不设议程，才有意外的发现。；近义：roam, stroll, drift / 反义：head straight for, stick to the point"
+      },
+      {
+        "term": "efficient",
+        "pos": "adj. 形容词",
+        "meaning": "效率高的，有效率的",
+        "enExample": "Being efficient is useful; being awake is rarer.",
+        "zhExample": "高效固然有用，清醒却更稀有。",
+        "note": "地道用法：an efficient way to do sth（做某事的高效方式）、time-efficient（省时的）。原文 You will not be more efficient tomorrow 先承认玩乐不提高产出，再用 a little more awake 翻转价值——活得清醒，比活得高效更难得。；近义：productive, effective, streamlined / 反义：inefficient, wasteful, sluggish"
+      }
+    ]
+  }
+}
