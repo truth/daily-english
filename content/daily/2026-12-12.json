@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-12",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "neighbor",
+      "pos": "n.",
+      "phonetic": "/ˈneɪbər/",
+      "meaning": "邻居；邻人；邻国",
+      "enExample": "My neighbor brought over a cake when I moved in.",
+      "zhExample": "我搬进来时，邻居送来了一块蛋糕。",
+      "note": "美式拼 neighbor，英式 neighbour（注意 u）。动词短语 neighbor on = 与…相邻。引申：good-neighborly（睦邻的）。「邻居」不只是住在旁边的人，也是一种关系。"
+    },
+    {
+      "word": "community",
+      "pos": "n.",
+      "phonetic": "/kəˈmjuːnəti/",
+      "meaning": "社区；社群；共同体",
+      "enExample": "The community center offers free classes on weekends.",
+      "zhExample": "社区中心周末提供免费课程。",
+      "note": "com-（共同）+ mun（公共，与 common 同源）+ -ity → 共享同一空间或同一群的人。社区不只是地理概念，也可以是 online community（线上社群）。"
+    },
+    {
+      "word": "lend",
+      "pos": "v.",
+      "phonetic": "/lend/",
+      "meaning": "借出；借给；提供(帮助)",
+      "enExample": "Can you lend me a ladder for the afternoon?",
+      "zhExample": "能把梯子借我用一下午吗？",
+      "note": "lend 是「借出去」（给出），borrow 是「借进来」（拿到），中文都叫「借」，英文看方向：lend sb sth = borrow sth from sb。过去式 lent。搭配 lend a hand（搭把手）。"
+    },
+    {
+      "word": "borrow",
+      "pos": "v.",
+      "phonetic": "/ˈbɑːroʊ/",
+      "meaning": "借入；借用；借用(想法)",
+      "enExample": "I borrowed a drill from the guy next door.",
+      "zhExample": "我向隔壁那位借了一把电钻。",
+      "note": "borrow from（向…借入），与 lend to（借给…）方向相反。借的都是具体物品；借想法、借比喻也说 borrow：The title is borrowed from a poem.（标题借自一首诗。）"
+    },
+    {
+      "word": "gather",
+      "pos": "v.",
+      "phonetic": "/ˈɡæðər/",
+      "meaning": "聚集；收集；推断",
+      "enExample": "The whole street gathered in the courtyard to watch the game.",
+      "zhExample": "整条街的人聚在院子里看比赛。",
+      "note": "gather 强调「从各处聚拢」，人聚、物聚都可以；collect 更侧重「有系统地收集物品」。搭配 gather around（围过来）、gather from（从…推断出）。名词 gathering（聚会）。"
+    }
+  ],
+  "essay": {
+    "title": "借出去的东西",
+    "author": "佚名",
+    "paragraphs": [
+      "The first thing I ever borrowed was a ladder. It leaned against my neighbor's garage, patient and slightly rusty, and I needed it for one afternoon. I asked, she said of course, and that was the whole transaction. No contract, no receipt, no awkward conversation about return dates.",
+      "People who live near each other keep a quiet inventory of what the others own: a drill, a spare key, a folding table, a person who knows how to fix a leak. We rarely say it out loud, but we know where things are. This map is not written down. It is maintained by small acts of asking.",
+      "Borrowing is a modest kind of trust. You admit that you do not have everything, and the other person agrees to be useful to you for a while. What returns is rarely the same object — it is the certainty that you may ask again. A street where people lend to one another is a street where nobody has to pretend to be self-sufficient.",
+      "These days we can buy almost anything in an afternoon, delivered to the door. Convenience has made us forget the small warmth of walking next door and knocking. So I keep the ladder, and I keep lending it. Every time it goes out and comes back, the street becomes a little more like a place where people know each other."
+    ],
+    "translations": [
+      "我借过的第一样东西是一把梯子。它靠在我邻居的车库墙上，安安静静，有点锈，而我只需要用它一个下午。我开口借，她说当然可以，交易就这样完成了。没有合同，没有收据，也没有关于归还日期的尴尬对话。",
+      "住得近的人心里都有一份安静的清单，记着别人家里有什么：一把电钻、一把备用钥匙、一张折叠桌、一个会修漏水的人。我们很少说出口，但知道东西在哪儿。这张地图没有写下来，它靠一次次小小的开口来维护。",
+      "借用是一种朴素的信任。你承认自己并不是什么都具备，对方则同意在一段时间里对你有用。还回来的很少是同一件东西——而是那种「可以再开口」的确定感。一条人们互相出借的街，是一条没人需要假装自给自足的街。",
+      "如今我们几乎任何东西都能在一个下午买到，送到门口。便利让我们忘记了走到隔壁敲门的那点温度。所以我留着那把梯子，也一直把它借出去。它每一次出去又回来，这条街就多一点像人们互相认识的地方。"
+    ],
+    "grammar": [
+      {
+        "point": "1. 形容词短语作伴随状语 + 并列谓语",
+        "example": "It leaned against my neighbor's garage, patient and slightly rusty, and I needed it for one afternoon.",
+        "note": "结构拆解：逗号间的 patient and slightly rusty 是形容词短语作伴随状语，补充说明主语 it（梯子）的状态，相当于 and it was patient and slightly rusty，但更简洁、更有画面感。全句由 and 连接两个并列分句：It leaned... 与 I needed...。lean against 是「倚靠在……上」。 翻译：它靠在我邻居的车库墙上，安安静静，有点锈，而我只需要用它一个下午。"
+      },
+      {
+        "point": "2. what 引导的宾语从句 + 被动语态",
+        "example": "People who live near each other keep a quiet inventory of what the others own. ... This map is not written down. It is maintained by small acts of asking.",
+        "note": "结构拆解：of what the others own 中，what 引导宾语从句作介词 of 的宾语（what = the things that）。句首 People who live near each other 含 who 引导的限定性定语从句。后两句用被动语态 is not written down / is maintained，把「地图」当主语，强调动作本身而非执行者，读起来客观而有余味。 翻译：住得近的人心里都有一份安静的清单，记着别人家里有什么。……这张地图没有写下来，它靠一次次小小的开口来维护。"
+      },
+      {
+        "point": "3. what 主语从句 + that 同位语从句 + where 定语从句",
+        "example": "What returns is rarely the same object — it is the certainty that you may ask again. A street where people lend to one another is a street where nobody has to pretend to be self-sufficient.",
+        "note": "结构拆解：What returns 是 what 引导的主语从句（what = the thing that，在从句中作主语）。the certainty that you may ask again 中 that 引导同位语从句，解释 certainty 的具体内容——注意它不是定语从句（that 在从句中不充当成分，不可省略）。两句中的 where 定语从句分别修饰 street，形成 A street where... is a street where... 的回环句式，是英文里下定义、点主题的常用手法。 翻译：还回来的很少是同一件东西——而是那种「可以再开口」的确定感。一条人们互相出借的街，是一条没人需要假装自给自足的街。"
+      },
+      {
+        "point": "4. 现在分词作后置定语 + make + 宾语 + 宾补 + keep doing",
+        "example": "We can buy almost anything in an afternoon, delivered to the door. Convenience has made us forget the small warmth of walking next door and knocking. So I keep the ladder, and I keep lending it.",
+        "note": "结构拆解：delivered to the door 是过去分词短语作后置定语，修饰 anything（含被动意味：东西「被送到」门口）。make + 宾语 + 动词原形：made us forget，forget 是不带 to 的不定式作宾语补足语。of walking... and knocking 中介词 of 后接两个并列动名词。keep doing 表「持续做某事」，故 keep lending 是「一直借出去」，与 keep the ladder（留着梯子）形成对比：留住东西的方式，是让它不断流动。 翻译：我们几乎任何东西都能在一个下午买到，送到门口。便利让我们忘记了走到隔壁敲门的那点温度。所以我留着那把梯子，也一直把它借出去。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "slightly rusty",
+        "pos": "phr. 形容词短语",
+        "meaning": "有点生锈的",
+        "enExample": "The old bike was slightly rusty but still rode fine.",
+        "zhExample": "那辆旧自行车有点锈，但骑起来照样好。",
+        "note": "地道用法：slightly + adj. 是英语常见的「弱化修饰」，比 very 更含蓄：slightly annoying、slightly surprised。原文 patient and slightly rusty 用两个形容词作伴随状语，把梯子写成一个沉默、有年头的老邻居。；近义：a bit rusty, somewhat rusty / 相关：rusty 也指「生疏的」（rusty English 荒废的英语）"
+      },
+      {
+        "term": "transaction",
+        "pos": "n. 名词",
+        "meaning": "交易；事务；办理",
+        "enExample": "The whole transaction took less than a minute.",
+        "zhExample": "整笔交易不到一分钟就完成了。",
+        "note": "地道用法：a business transaction（一笔交易）、complete a transaction（完成交易）。原文 that was the whole transaction 故意用严肃的商业词形容「借梯子」这样的小事，制造反差幽默：没有合同、没有收据，但信任分毫不少。；近义：deal, exchange, affair / 相关：transact（v. 办理）"
+      },
+      {
+        "term": "inventory",
+        "pos": "n. 名词",
+        "meaning": "清单；库存；存货",
+        "enExample": "She keeps a mental inventory of everyone's birthday.",
+        "zhExample": "她心里记着每个人的生日。",
+        "note": "地道用法：take inventory（盘点）、inventory list（库存清单）。原文 keep a quiet inventory of what the others own 把邻里间的了解写成一份「没写出来的库存表」，既准确又有画面感。；近义：list, stock, catalogue / 相关：inventory（v. 盘点）"
+      },
+      {
+        "term": "spare key",
+        "pos": "n. 名词短语",
+        "meaning": "备用钥匙",
+        "enExample": "I left a spare key with my neighbor in case I got locked out.",
+        "zhExample": "我在邻居那儿留了把备用钥匙，万一被锁在门外。",
+        "note": "地道用法：spare + n. 表示「备用的」：spare key、spare tire（备胎）、spare time（空闲时间）。原文把 spare key 列进邻里的「库存清单」，是信任的最具体象征。；近义：extra key, backup key / 相关：spare（v. 匀出；饶恕）"
+      },
+      {
+        "term": "leak",
+        "pos": "n./v. 名词 / 动词",
+        "meaning": "漏水；泄漏；漏洞",
+        "enExample": "There's a leak under the sink — do you know anyone who can fix it?",
+        "zhExample": "水槽下面漏水——你认识会修的人吗？",
+        "note": "地道用法：fix a leak（修漏水）、leak out（泄漏出去）。原文 a person who knows how to fix a leak 是清单里最珍贵的一项——不是物品，而是一个「会修东西的人」。信息泄露也叫 leak。；近义：seepage, drip, disclosure / 相关：leaky（adj. 漏的）"
+      },
+      {
+        "term": "maintain",
+        "pos": "v. 动词",
+        "meaning": "维护；保持；主张",
+        "enExample": "Friendship has to be maintained, not just kept.",
+        "zhExample": "友谊需要维护，不是放着就行。",
+        "note": "地道用法：maintain a relationship（维系关系）、maintain that...（坚持认为）。原文 It is maintained by small acts of asking 用被动语态：这张「人际地图」不是画出来的，是靠一次次开口借东西维护出来的。；近义：keep up, sustain, preserve / 相关：maintenance（n. 维护）"
+      },
+      {
+        "term": "modest",
+        "pos": "adj. 形容词",
+        "meaning": "朴素的；不大的；谦逊的",
+        "enExample": "It was a modest gesture, but she never forgot it.",
+        "zhExample": "那只是个小小的举动，可她一直记着。",
+        "note": "地道用法：a modest request（不起眼的请求）、modest means（微薄的家境）。原文 a modest kind of trust 定的调很准：借一把梯子不是什么壮举，但那份信任一点不小。；近义：humble, unassuming, small / 反义：grand, boastful, excessive"
+      },
+      {
+        "term": "self-sufficient",
+        "pos": "adj. 形容词",
+        "meaning": "自给自足的；不依赖他人的",
+        "enExample": "He prides himself on being self-sufficient, but he still borrows tools.",
+        "zhExample": "他以自给自足为傲，可还是会借工具。",
+        "note": "地道用法：self- 前缀构词能力强：self-confident（自信）、self-aware（自觉）、self-employed（自雇）。原文 nobody has to pretend to be self-sufficient 点破现代人的逞强：承认「我缺一把梯子」，其实是关系开始的信号。；近义：independent, self-reliant / 反义：dependent, reliant on others"
+      },
+      {
+        "term": "deliver",
+        "pos": "v. 动词",
+        "meaning": "递送；交付；发表(演讲)",
+        "enExample": "Groceries are delivered to the door within an hour.",
+        "zhExample": "杂货一小时内就送到门口。",
+        "note": "地道用法：delivered to the door（送到门口）、deliver a speech（发表演讲）。原文 almost anything ... delivered to the door 概括电商时代的便利，与下句「走到隔壁敲门」形成对比：越方便，越容易丢掉那点温度。；近义：hand over, ship, bring / 相关：delivery（n. 递送）"
+      }
+    ]
+  }
+}

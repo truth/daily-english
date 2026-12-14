@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-04",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "recipe",
+      "pos": "n.",
+      "phonetic": "/ˈresəpi/",
+      "meaning": "食谱；配方；(成功)方法",
+      "enExample": "Can you send me the recipe for that soup you made last week?",
+      "zhExample": "你能把上周你做的那道汤的食谱发给我吗？",
+      "note": "re-（再）+ ceip（拿，与 receive 同源）→ 照着步骤「再拿一遍」的清单。注意重音在首音节 /ˈresəpi/，不是 /rɪˈsiːp/。引申义：the recipe for success（成功之道）。"
+    },
+    {
+      "word": "chop",
+      "pos": "v./n.",
+      "phonetic": "/tʃɑːp/",
+      "meaning": "切碎；砍；排骨",
+      "enExample": "Chop the onions finely before you heat the oil.",
+      "zhExample": "热油前先把洋葱切碎。",
+      "note": "厨房三兄弟别混用：chop 切碎、slice 切片、dice 切丁。作名词是「排骨」（lamb chop 羊排）。chop and change 是「反复无常」。"
+    },
+    {
+      "word": "simmer",
+      "pos": "v.",
+      "phonetic": "/ˈsɪmər/",
+      "meaning": "小火慢炖；将沸未沸；压着(怒火)",
+      "enExample": "Let the soup simmer for twenty minutes instead of boiling it hard.",
+      "zhExample": "让汤小火炖二十分钟，别用大火猛煮。",
+      "note": "simmer 是「将沸未沸、咕嘟小火」，比 boil（滚沸）温和得多。比喻义 simmer with anger = 怒火在酝酿、快压不住了。慢炖出味道，也慢慢憋着情绪。"
+    },
+    {
+      "word": "season",
+      "pos": "v./n.",
+      "phonetic": "/ˈsiːzn/",
+      "meaning": "给…调味；季节；时期",
+      "enExample": "Season the fish with salt and lemon before cooking.",
+      "zhExample": "烹饪前用盐和柠檬给鱼调味。",
+      "note": "同一个词，厨房和日历两用：作动词是「调味」，seasoning 是调味料；作名词是「季节」。in season 当季、out of season 过季。"
+    },
+    {
+      "word": "taste",
+      "pos": "v./n.",
+      "phonetic": "/teɪst/",
+      "meaning": "尝；尝起来；味道；品味",
+      "enExample": "Taste it first and add more salt only if you need to.",
+      "zhExample": "先尝一尝，需要的话再加盐。",
+      "note": "既是动词「尝」，也是名词「味道 / 品味」。搭配：taste like（尝起来像）、have good taste（有品味）、a taste of（一小口；初步体验）。系动词用法后接形容词：It tastes sweet."
+    }
+  ],
+  "essay": {
+    "title": "一锅汤的时间",
+    "author": "佚名",
+    "paragraphs": [
+      "A good soup cannot be hurried. You put the onions in cold oil, turn the heat low, and wait for them to soften at their own pace. Nothing dramatic happens for the first ten minutes. That is the whole point. The kitchen fills with a slow sweetness, and you learn, again, that some things are done before they look done.",
+      "Modern life has taught us to measure everything by speed: faster delivery, quicker replies, shorter waits. But a pot on the stove keeps a different clock. It asks only that you show up now and then, stir once, taste, adjust. In return it gives you something no notification can — a reason to stay in the room for an hour.",
+      "I love the plain honesty of it. You cannot fake the moment when the onions turn golden, or rush a broth into depth. The spoon knows. Your tongue knows. What you put in is what you get back, with interest — a small, edible lesson in cause and effect.",
+      "So on an ordinary evening, make something that takes longer than you want. Let the window fog. Let the phone stay silent in another room. When you finally sit down with a bowl in your hands, you will find that the hour was not spent — it was kept, warm and unhurried, for exactly this moment."
+    ],
+    "translations": [
+      "好汤是急不来的。你把洋葱放进冷油里，把火调小，等它们按自己的节奏变软。头十分钟什么戏剧性的事都不会发生。这正是重点。厨房里慢慢漾开一股甜味，你又一次明白：有些东西在看起来还没完成之前，就已经完成了。",
+      "现代生活教我们用速度衡量一切：更快的配送、更快的回复、更短的等待。可灶上的锅走的是另一种时钟。它只要求你时不时过来一下，搅一搅，尝一尝，调一调。作为回报，它给你任何通知都给不了的东西——一个在房间里待上一个小时的理由。",
+      "我喜欢这种做法里朴素的诚实。你没法伪装洋葱变金黄的那一刻，也没法催一锅汤底凭空变得醇厚。勺子知道，舌头知道。你放进去什么，就拿回什么，还带着利息——一课小小的、可以吃的因果。",
+      "所以在一个寻常的夜晚，做点比你的耐心更耗时的东西吧。让窗户起雾，让手机在另一个房间保持沉默。当你终于捧着一碗汤坐下时，你会发现那一小时并没有被花掉——它被好好留着，温热而不慌，正好留给此刻。"
+    ],
+    "grammar": [
+      {
+        "point": "1. 并列祈使句 + wait for sb to do",
+        "example": "You put the onions in cold oil, turn the heat low, and wait for them to soften at their own pace.",
+        "note": "结构拆解：三个动词原形 put / turn / wait 构成并列祈使句，表示依次发生的动作，语气像面对面指导。wait for sb to do sth 是固定结构：for 后接宾语 them，不定式 to soften 作宾语补足语，说明「等的对象去做某事」。注意不能说 wait them to soften（缺 for）。at their own pace 作方式状语。 翻译：你把洋葱放进冷油里，把火调小，等它们按自己的节奏变软。"
+      },
+      {
+        "point": "2. ask that sb (should) do 虚拟语气 + now and then",
+        "example": "It asks only that you show up now and then, stir once, taste, adjust.",
+        "note": "结构拆解：ask 表「要求」时，其后 that 宾语从句用虚拟语气：(should) + 动词原形，should 常省略，故为 that you show up 而非 shows up。从句里 show up / stir / taste / adjust 四个动词原形并列，共用同一个 should。now and then 是「时不时」，同义短语：from time to time、once in a while。 翻译：它只要求你时不时过来一下，搅一搅，尝一尝，调一调。"
+      },
+      {
+        "point": "3. what 主语从句 + what 表语从句 + with 复合结构",
+        "example": "What you put in is what you get back, with interest — a small, edible lesson in cause and effect.",
+        "note": "结构拆解：句首 What you put in 是 what 引导的主语从句（what = the things that，在从句中作 put in 的宾语）；what you get back 是 what 引导的表语从句，跟在系动词 is 后。两个 what 从句前后对仗，是英语里表达「种瓜得瓜」的经典句型。with interest 是介词短语作状语，此处双关：既指「带利息」，也指「带着兴味」。 翻译：你放进去什么，就拿回什么，还带着利息——一课小小的、可以吃的因果。"
+      },
+      {
+        "point": "4. 定语从句 + than 比较状语从句 + 省略的被动语态",
+        "example": "Make something that takes longer than you want. Let the window fog. ... the hour was not spent — it was kept, warm and unhurried, for exactly this moment.",
+        "note": "结构拆解：that takes longer than you want 是 that 引导的限定性定语从句修饰 something，that 作主语不可省略；其中 than you want 是比较状语从句，want 后省略了 it to（= than you want it to take）。Let the window fog 是 let + 宾语 + 动词原形（省 to 的不定式）。结尾 was not spent / was kept 是一对被动语态的对比：not spent（没被花掉）与 was kept（被留着），把「时间」写成可以被保存的东西。warm and unhurried 是形容词短语作伴随状语。 翻译：做点比你的耐心更耗时的东西吧。让窗户起雾。……那一小时并没有被花掉——它被好好留着，温热而不慌，正好留给此刻。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "soften",
+        "pos": "v. 动词",
+        "meaning": "变软；使温和；缓和",
+        "enExample": "Her voice softened as she spoke about her childhood.",
+        "zhExample": "说起童年时，她的声音柔和了下来。",
+        "note": "地道用法：soften up（使软化；缓和态度）、soften the blow（减轻打击）。原文 wait for them to soften at their own pace 写洋葱在锅里慢慢变软，也暗指人的心绪被时间泡软。；近义：mellow, tenderize, ease / 反义：harden, stiffen"
+      },
+      {
+        "term": "at one's own pace",
+        "pos": "phr. 介词短语",
+        "meaning": "按自己的节奏；不紧不慢地",
+        "enExample": "Everyone learns at their own pace, so don't compare.",
+        "zhExample": "每个人都按自己的节奏学，别比较。",
+        "note": "地道用法：work at your own pace（按自己的节奏来）、set the pace（定步调）。原文 at their own pace 把洋葱写成有自己的时间表的人，与上文「急不来」呼应。；近义：in one's own time, at one's speed / 反义：under pressure, in a rush"
+      },
+      {
+        "term": "show up",
+        "pos": "phr. 动词短语",
+        "meaning": "出现；露面；到场",
+        "enExample": "He showed up with flowers and an apology.",
+        "zhExample": "他带着花和道歉出现了。",
+        "note": "地道用法：show up late（迟到）、show up for sb（为某人到场、支持某人）。原文 It asks only that you show up now and then：锅不要求你全天守着，只要求你偶尔出现——这是「低强度陪伴」的写照。；近义：turn up, appear, arrive / 反义：stay away, vanish"
+      },
+      {
+        "term": "stir",
+        "pos": "v. 动词",
+        "meaning": "搅拌；搅动；打动(情绪)",
+        "enExample": "Stir the sauce gently so it won't split.",
+        "zhExample": "轻轻搅拌酱汁，免得它分层。",
+        "note": "地道用法：stir in（搅入）、stir up（激起；煽动）。原文 stir once, taste, adjust 三个动词并列，写出「只要稍微搭把手就够」的从容；比喻义 stirred by the story 是「被故事打动」。；近义：mix, blend, rouse / 反义：leave still, calm"
+      },
+      {
+        "term": "adjust",
+        "pos": "v. 动词",
+        "meaning": "调整；调节；适应",
+        "enExample": "Give it a moment and then adjust the seasoning.",
+        "zhExample": "稍等片刻，再调整调味。",
+        "note": "地道用法：adjust to sth（适应某事）、adjust the heat（调火）。原文 taste, adjust 把「尝」和「调」连在一起：先感受，再行动，不靠预设的配方。；近义：tune, adapt, tweak / 反义：keep, leave unchanged"
+      },
+      {
+        "term": "broth",
+        "pos": "n. 名词",
+        "meaning": "肉汤；清汤；汤底",
+        "enExample": "The broth simmered all afternoon and tasted deeper by dinner.",
+        "zhExample": "汤底炖了一下午，晚饭时味道更醇了。",
+        "note": "地道用法：chicken broth（鸡汤）、a rich broth（醇厚的汤底）。与 soup 的区别：broth 更清、常作汤底，soup 是成品汤。原文 rush a broth into depth 说汤底的醇厚急不出来。；近义：stock, bouillon, clear soup / 相关：soup（成品汤）"
+      },
+      {
+        "term": "with interest",
+        "pos": "phr. 介词短语",
+        "meaning": "附带利息地；饶有兴趣地（双关）",
+        "enExample": "Kindness comes back with interest.",
+        "zhExample": "善意会连本带利地回来。",
+        "note": "地道用法：pay back with interest（连本带利偿还）、listen with interest（饶有兴致地听）。原文 What you put in is what you get back, with interest 一语双关：既说「付出必有回报且更多」，又说「带着兴趣去做」。；近义：with interest accrued, keenly / 反义：at face value"
+      },
+      {
+        "term": "edible",
+        "pos": "adj. 形容词",
+        "meaning": "可食用的；能吃的",
+        "enExample": "The leftovers were still perfectly edible the next day.",
+        "zhExample": "剩菜第二天依然完全能吃。",
+        "note": "地道用法：edible flowers（可食用花卉）、hardly edible（难以下咽）。原文 a small, edible lesson 把「道理」写成能咬一口的东西，抽象变具体，是点睛之笔。反义词 inedible。；近义：eatable, consumable / 反义：inedible, poisonous"
+      },
+      {
+        "term": "unhurried",
+        "pos": "adj. 形容词",
+        "meaning": "从容的；不慌不忙的",
+        "enExample": "He spoke in an unhurried voice, unshaken by the deadline.",
+        "zhExample": "他用不慌不忙的声音说话，完全没被截止日期打动。",
+        "note": "地道用法：an unhurried pace（从容的步伐）、unhurried manner（不急不躁的举止）。原文 warm and unhurried 与开头的 cannot be hurried 首尾呼应：前面说汤急不得，结尾说那一小时也不慌。；近义：leisurely, relaxed, calm / 反义：hurried, rushed, hasty"
+      }
+    ]
+  }
+}
