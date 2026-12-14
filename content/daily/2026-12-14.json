@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-14",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "host",
+      "pos": "v./n.",
+      "phonetic": "/hoʊst/",
+      "meaning": "主办；主持；主人；东道主",
+      "enExample": "Our company will host the annual conference next month.",
+      "zhExample": "我们公司下个月将主办这场年度会议。",
+      "note": "作动词是主办、主持，作名词是主人、东道主；hostess 指女主人。科技里的 host（主机）也是这个词。常用搭配：host a party（办聚会）。"
+    },
+    {
+      "word": "invite",
+      "pos": "v.",
+      "phonetic": "/ɪnˈvaɪt/",
+      "meaning": "邀请；招致",
+      "enExample": "I'd like to invite you to dinner this Friday.",
+      "zhExample": "我想邀请你这周五共进晚餐。",
+      "note": "in-（向内）+ vite（邀，源自拉丁语召唤）→ 把人请进来。名词是 invitation（请柬）。搭配：invite sb to do sth（邀请某人做某事）。"
+    },
+    {
+      "word": "accompany",
+      "pos": "v.",
+      "phonetic": "/əˈkʌmpəni/",
+      "meaning": "陪伴；陪同；伴随；为…伴奏",
+      "enExample": "Could you accompany me to the airport tomorrow?",
+      "zhExample": "你明天能陪我去机场吗？",
+      "note": "ac-（向）+ company（同伴）→ 与人做伴，即陪同。名词 companion（伙伴）。正式场合比 go with 更礼貌。"
+    },
+    {
+      "word": "entertain",
+      "pos": "v.",
+      "phonetic": "/ˌentərˈteɪn/",
+      "meaning": "招待；款待；使开心；娱乐",
+      "enExample": "We plan to entertain our guests with music and games.",
+      "zhExample": "我们打算用音乐和游戏来招待客人。",
+      "note": "enter（进来）+ tain（保持）→ 让客人进来并留住他们，即款待。名词 entertainment（娱乐）。entertaining 形容人或事很有趣。"
+    },
+    {
+      "word": "recommend",
+      "pos": "v.",
+      "phonetic": "/ˌrekəˈmend/",
+      "meaning": "推荐；建议",
+      "enExample": "Can you recommend a good restaurant nearby?",
+      "zhExample": "你能推荐附近一家不错的餐厅吗？",
+      "note": "re-（再）+ commend（称赞）→ 一再称赞，即推荐。名词 recommendation。搭配：recommend doing sth（推荐做某事），不加 to do。"
+    }
+  ],
+  "essay": {
+    "title": "赞雨",
+    "author": "佚名",
+    "paragraphs": [
+      "We treat rain as an interruption. It cancels the picnic, darkens the street, and finds its way past the best umbrella. We check the forecast, mutter at the sky, and step out into it as quickly as we can, as though wet shoes were a personal insult. Yet no one has ever hurried through a rainy evening and arrived somewhere more themselves.",
+      "A rainy day is a small, legitimate cancellation. The plans fall away, not because we failed to keep them, but because the sky decided for us. What was left undone can stay undone for one more evening, and nobody asks why. In a life that measures us by our output, rain hands us an hour we do not have to justify — a borrowed hour, with no invoice attached.",
+      "I love the sound of it against the window: a steady, indifferent hush that covers the smaller noise inside my head. On those evenings the world shrinks to a manageable size — a lamp, a cup, a page turning. Rain does not ask anything of us. It simply falls, and in falling gives us permission to do the same: to be still, unproductive, and briefly at ease.",
+      "So the next time it pours, resist the urge to close the curtain. Make tea. Sit near the glass. Let the day be smaller than you planned. We spend so much of our lives trying to be somewhere else that we forget the value of being exactly where we are — and rain, patiently, keeps bringing us back."
+    ],
+    "translations": [
+      "我们把雨当作一种打扰。它取消野餐，让街道变暗，还总能绕过最好的那把伞钻进来。我们查看预报，冲着天空嘟囔，然后尽快走进雨里，仿佛湿了的鞋是某种人身冒犯。可是，从没有人匆匆穿过一个雨夜，却在抵达时变得更像自己。",
+      "雨天是一张小小的、名正言顺的取消通知。计划自行散去，不是因为我们没守住它，而是因为天空替我们做了决定。没做完的事可以再搁一个晚上，没人会追问为什么。在一个以产出来衡量我们的生活里，雨递给我们一个小时，不必为此辩解——那是借来的一个钟头，没有附账单。",
+      "我喜欢雨打在窗上的声音：那是一种平稳、不偏不倚的静，盖过我脑子里那些更小的杂音。在这样的夜晚，世界缩成一个握得住的尺寸——一盏灯，一只杯子，一页翻过去的声音。雨什么也不向我们索取。它只是落着，而在落下之中，它准许我们也这样做：静止，无产出，并且短暂地安稳。",
+      "所以下次大雨倾盆时，忍住拉上窗帘的冲动。泡杯茶，坐到玻璃旁边，让这一天比你计划的更小一些。我们花掉一生中那么多时间，只想身在别处，以至于忘了待在此时此地的价值——而雨，耐心地，一次次把我们带回来。"
+    ],
+    "grammar": [
+      {
+        "point": "1. as...as 原级比较 + as though 虚拟语气",
+        "example": "We check the forecast, mutter at the sky, and step out into it as quickly as we can, as though wet shoes were a personal insult.",
+        "note": "结构拆解：as + 副词原级 + as 构成同级比较，as quickly as we can = \"尽可能快地\"，第二个 as 引出比较对象从句。as though（= as if）引导方式状语从句；此处与现在事实相反，用虚拟语气，be 动词在正式语体中用 were（而非 was），故为 wet shoes were a personal insult。三个并列谓语 check / mutter / step 一气呵成，把\"嘴上抱怨、身体照走\"的滑稽感写足。 翻译：我们查看预报，冲着天空嘟囔，然后尽快走进雨里，仿佛湿了的鞋是某种人身冒犯。"
+      },
+      {
+        "point": "2. not because...but because 并列 + what 主语从句 + leave 复合宾语",
+        "example": "The plans fall away, not because we failed to keep them, but because the sky decided for us. What was left undone can stay undone for one more evening.",
+        "note": "结构拆解：not because A, but because B 是两个 because 原因状语从句的并列，表\"不是因为……而是因为……\"。What was left undone 是 what 引导的主语从句（what = the things that，在从句中作主语），并用被动语态 was left。leave sth undone 是\"leave + 宾语 + 过去分词\"复合结构，undone 作宾语补足语，表被动状态；主句中 stay undone 的 stay 是系动词，后接过去分词作表语。 翻译：计划自行散去，不是因为我们没守住它，而是因为天空替我们做了决定。没做完的事可以再搁一个晚上。"
+      },
+      {
+        "point": "3. with 复合结构 + 限定性定语从句 + 破折号列举",
+        "example": "Rain hands us an hour we do not have to justify — a borrowed hour, with no invoice attached. I love the sound of it against the window: a steady, indifferent hush that covers the smaller noise inside my head.",
+        "note": "结构拆解：with + 名词 + 过去分词 构成 with 复合结构作伴随状语：with no invoice attached = \"没有账单附在上面\"，attached 与 invoice 是被动关系。an hour (that) we do not have to justify 是省略了作宾语的关系代词的定语从句。that covers... 是 that 引导的定语从句修饰 hush，that 在从句中作主语，不可省略。冒号后的 a lamp, a cup, a page turning 是三项并列，最后一项为\"名词 + 现在分词\"的独立结构，画面感极强。 翻译：雨递给我们一个小时，不必为此辩解——那是借来的一个钟头，没有附账单。我喜欢雨打在窗上的声音：那是一种平稳、不偏不倚的静，盖过我脑子里那些更小的杂音。"
+      },
+      {
+        "point": "4. so...that 结果状语从句 + spend time doing + where 从句",
+        "example": "We spend so much of our lives trying to be somewhere else that we forget the value of being exactly where we are — and rain, patiently, keeps bringing us back.",
+        "note": "结构拆解：so + 名词短语 + that 引导结果状语从句：so much of our lives 是 so 修饰名词短语（注意 so 修饰形容词/副词，such 修饰名词，但 so much/many/little/few + 名词 是固定例外）。spend + 时间 + (in) doing sth 中 trying 是动名词。the value of being... 中介词 of 后接动名词 being；where we are 是 where 引导的名词性从句，作 being 的表语补足，意为\"我们此刻所在之处\"。句末 keeps bringing us back 用 keep doing 表反复动作，把雨拟人化为不断把我们拉回当下的陪伴者。 翻译：我们花掉一生中那么多时间，只想身在别处，以至于忘了待在此时此地的价值——而雨，耐心地，一次次把我们带回来。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "interruption",
+        "pos": "n. 名词",
+        "meaning": "打断，打扰；中断的事物",
+        "enExample": "She answered the phone with a sigh, treating it as yet another interruption.",
+        "zhExample": "她叹了口气接起电话，把它当成又一次打扰。",
+        "note": "地道用法：without interruption（不间断地）、a brief interruption（短暂的打断）。原文 We treat rain as an interruption 开门见山点出我们对雨的成见：雨不是天气，而是\"插进来的麻烦\"。；近义：disruption, disturbance, break / 反义：continuity, flow"
+      },
+      {
+        "term": "mutter",
+        "pos": "v. 动词",
+        "meaning": "嘟囔，低声抱怨；咕哝",
+        "enExample": "He muttered something about the weather and pulled his coat tighter.",
+        "zhExample": "他低声咕哝了一句天气的话，把外套裹得更紧。",
+        "note": "地道用法：mutter to oneself（自言自语）、mutter about sth（低声抱怨某事）。原文 mutter at the sky 很妙：对着天空嘟囔，是明知无对象可抱怨却仍要抱怨的那种小脾气。；近义：grumble, murmur, mumble / 反义：shout, declare, announce"
+      },
+      {
+        "term": "legitimate",
+        "pos": "adj. 形容词",
+        "meaning": "正当的，合理的；合法的",
+        "enExample": "Taking one evening off was a legitimate rest, not an excuse.",
+        "zhExample": "空出一个晚上是正当的休息，不是借口。",
+        "note": "地道用法：a legitimate reason（正当理由）、legitimate expectation（合理期待）。原文 a small, legitimate cancellation 是全篇立论的关键：雨天给人的停顿，不是偷来的，而是\"合规的\"。；近义：valid, justified, rightful / 反义：illegitimate, unjustified, unlawful"
+      },
+      {
+        "term": "fall away",
+        "pos": "phr. 动词短语",
+        "meaning": "（计划、安排）落空、作罢；逐渐消散",
+        "enExample": "By evening all our tidy plans had fallen away, and that was fine.",
+        "zhExample": "到傍晚，我们那些整齐的计划全泡汤了，而这没什么不好。",
+        "note": "地道用法：plans fall away（计划泡汤）、the noise fell away（噪音渐息）。原文 The plans fall away, not because we failed to keep them, but because the sky decided for us：不是我们失约，是天替我们取消了，于是\"没做成\"不再有负罪感。；近义：drop away, fall through, fade / 反义：hold, stand, go ahead"
+      },
+      {
+        "term": "justify",
+        "pos": "v. 动词",
+        "meaning": "证明……正当；为……辩解",
+        "enExample": "You do not have to justify every quiet hour.",
+        "zhExample": "你不必为每一个安静的时辰辩解。",
+        "note": "地道用法：justify doing sth（证明做某事合理）、there is no need to justify（无需解释）。原文 an hour we do not have to justify：在凡事都要交代产出的生活里，\"不用解释的一小时\"本身就是雨的礼物。；近义：excuse, defend, warrant / 反义：condemn, question"
+      },
+      {
+        "term": "invoice",
+        "pos": "n. 名词",
+        "meaning": "账单，发票；收费单",
+        "enExample": "The afternoon arrived like a gift, with no invoice attached.",
+        "zhExample": "那个下午像一份礼物到来，没有附带账单。",
+        "note": "地道用法：send an invoice（开发票）、settle an invoice（结清账单）。原文 a borrowed hour, with no invoice attached 把雨给的时间写成\"借来且不开账单\"的一小时——幽默又精准，点出它不索取回报。；近义：bill, statement, charge / 反义：receipt（收据，语义不同）"
+      },
+      {
+        "term": "indifferent",
+        "pos": "adj. 形容词",
+        "meaning": "漠不关心的；不偏不倚的，无差别的",
+        "enExample": "The sea kept its indifferent rhythm while he poured his heart out.",
+        "zhExample": "他倾诉心事时，大海仍保持着它漠然的节律。",
+        "note": "地道用法：be indifferent to sth（对某事无动于衷）、an indifferent shrug（无所谓的耸肩）。原文 a steady, indifferent hush 取的是\"不偏不倚\"义：雨声不judge你，只是一视同仁地落着。；近义：unconcerned, impartial, detached / 反义：concerned, caring, partial"
+      },
+      {
+        "term": "hush",
+        "pos": "n. 名词 / v. 动词",
+        "meaning": "安静，寂静；使安静",
+        "enExample": "A gentle hush settled over the house as the rain began.",
+        "zhExample": "雨下起来时，屋子被一层温柔的安静笼住。",
+        "note": "地道用法：a hush fell over the room（全场静了下来）、hush sb up（让某人别出声）。原文 a steady, indifferent hush that covers the smaller noise inside my head：雨声不是\"无声\"，而是另一种更宽的静，盖过脑内的杂音。；近义：silence, stillness, quiet / 反义：noise, clamour, din"
+      },
+      {
+        "term": "manageable",
+        "pos": "adj. 形容词",
+        "meaning": "可管理的；处理得了的，规模适中的",
+        "enExample": "Break the task into manageable pieces and start with one.",
+        "zhExample": "把任务拆成做得动的几块，从一块开始。",
+        "note": "地道用法：a manageable size（大小刚好）、manageable workload（扛得住的工作量）。原文 the world shrinks to a manageable size：不是世界变小，而是被缩到\"此刻能接住\"的范围——一盏灯、一只杯子、一页书。；近义：handleable, tractable, modest / 反义：unmanageable, overwhelming, vast"
+      },
+      {
+        "term": "at ease",
+        "pos": "phr. 介词短语",
+        "meaning": "自在的，放松的，安心的",
+        "enExample": "For the first time that week she felt at ease.",
+        "zhExample": "那一周里，她第一次感到踏实自在。",
+        "note": "地道用法：feel at ease（感到自在）、put sb at ease（使某人放松）。原文 to be still, unproductive, and briefly at ease 三个形容词并列，把\"允许自己不做点什么\"写成一种可被准许的状态。；近义：relaxed, comfortable, at home / 反义：ill at ease, tense, uneasy"
+      },
+      {
+        "term": "pour",
+        "pos": "v. 动词",
+        "meaning": "（雨）倾盆而下；倾倒，涌出",
+        "enExample": "It began to pour just as we stepped outside.",
+        "zhExample": "我们刚出门，雨就倾盆而下。",
+        "note": "地道用法：it is pouring（下大雨）、pour out（倾诉/涌出）。原文 the next time it pours 用 the next time 引导时间状语从句，把建议落在\"下一次\"这样的具体时机上。；近义：bucket down, stream, stream down / 反义：drizzle（下毛毛雨）"
+      },
+      {
+        "term": "patiently",
+        "pos": "adv. 副词",
+        "meaning": "耐心地",
+        "enExample": "The old tree patiently waits for the bird to return.",
+        "zhExample": "那棵老树耐心地等着鸟儿回来。",
+        "note": "地道用法：wait patiently（耐心等待）、patiently explain（耐心解释）。原文 and rain, patiently, keeps bringing us back 把 patiently 用两个逗号隔开插入，拟人化地把雨写成一位不厌其烦、总把我们带回当下的老朋友。；近义：with patience, tolerantly / 反义：impatiently, restlessly"
+      }
+    ]
+  }
+}

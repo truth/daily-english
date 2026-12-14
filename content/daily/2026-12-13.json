@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-13",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "attach",
+      "pos": "v.",
+      "phonetic": "/əˈtætʃ/",
+      "meaning": "附上；系上；连接",
+      "enExample": "Please find the report attached in the email I just sent.",
+      "zhExample": "我刚发的邮件里附上了报告，请查收。",
+      "note": "at-（向）+ tach（钉、系）→ 把东西「钉上去」，即附上、连接。名词 attachment 就是「附件」。商务邮件常用 Please find attached...（附件请查收）。"
+    },
+    {
+      "word": "forward",
+      "pos": "v./adv.",
+      "phonetic": "/ˈfɔːrwərd/",
+      "meaning": "转发；促进；向前",
+      "enExample": "Could you forward the client's email to me so I can follow up?",
+      "zhExample": "你能把客户的邮件转发给我吗，我来跟进？",
+      "note": "fore（前）+ ward（方向）→ 向前；在邮件里指「转发」，把信继续往前送给别人。也常见 look forward to（期待）。"
+    },
+    {
+      "word": "reply",
+      "pos": "v./n.",
+      "phonetic": "/rɪˈplaɪ/",
+      "meaning": "回复；回答",
+      "enExample": "Please reply to this email when you have a moment.",
+      "zhExample": "你有空的时候请回复这封邮件。",
+      "note": "re-（回）+ ply（折）→ 把话「折回去」，即回应。作名词：a quick reply（简短回复）。比 answer 更常用于邮件和消息。"
+    },
+    {
+      "word": "inbox",
+      "pos": "n.",
+      "phonetic": "/ˈɪnbɒks/",
+      "meaning": "收件箱；收件夹",
+      "enExample": "My inbox was full of unread messages after the holiday.",
+      "zhExample": "假期过后我的收件箱塞满了未读邮件。",
+      "note": "in（进入）+ box（盒子）→ 装「进来信件」的盒子，即收件箱。反义 outbox（发件箱）。现在也指手机消息收件箱。"
+    },
+    {
+      "word": "archive",
+      "pos": "v./n.",
+      "phonetic": "/ˈɑːrkaɪv/",
+      "meaning": "归档；存档；档案",
+      "enExample": "I archive old emails every Friday to keep my inbox clean.",
+      "zhExample": "我每周五把旧邮件归档，保持收件箱整洁。",
+      "note": "源自希腊语 archeion（文书存放处）→ 档案。作动词是「归档、存档」，名词是「档案、档案馆」。重音在前 /ˈɑːrkaɪv/。"
+    }
+  ],
+  "essay": {
+    "title": "一封信留住的东西",
+    "author": "佚名",
+    "paragraphs": [
+      "We have traded letters for messages that arrive in seconds and vanish just as quickly. A text is written to be answered, not kept; it lives in a thread that scrolls away. A letter, though, is written to be held. It takes a physical shape — paper folded, ink pressed into fibre, a stamp fixed in place — and that shape gives it a permanence a screen can never offer.",
+      "Someone once told me that a letter is a conversation with a slower clock. You cannot interrupt it, and it cannot interrupt you. The writer has had time to choose each word; the reader has time to stop, to reread a line, to notice the handwriting falter on one particular sentence. What lies between the lines can be as eloquent as what was written.",
+      "I keep a few letters in a drawer — nothing famous, just ordinary notes from people who are now far away, or no longer here. On difficult evenings I take them out, not for the news they carry but for the presence they hold. It is a hand reached across years to say: I saw you, I was here, you were not alone.",
+      "Perhaps that is why letters outlive every new way of communicating. They do not carry information faster; they carry something slower and more stubborn — the proof that someone once sat down, alone, and decided you were worth the time. So this week, write one. Not a message. A letter. Someone will fold it, and keep it, long after the screen has gone dark."
+    ],
+    "translations": [
+      "我们把书信换成了几秒就到、又同样迅速消失的消息。一条信息是为回复而写的，不是为留存；它活在一条不断滚走的对话串里。可一封信，是为被捧在手里而写的。它有实实在在的形状——折好的纸、压进纤维的墨、贴牢的邮票——正是这个形状，给了它屏幕永远给不了的恒久。",
+      "有人曾说，一封信是一场走得慢一些的谈话。你无法打断它，它也无法打断你。写信的人有时间斟酌每一个字；读信的人有时间停下来，把一行重读一遍，注意到笔迹在某一句上忽然迟疑。字里行间没写出来的东西，有时和写出来的一样意味深长。",
+      "我在抽屉里留着几封信——都不是什么名人的信，只是些平常的便条，来自如今远在他乡、或已不在人世的人。在难熬的夜晚，我把它们取出来，不是为了其中的消息，而是为了它们所留存的那份\"在场\"。那是一只穿过岁月伸来的手，在说：我看见过你，我曾在这里，你并不孤单。",
+      "也许这正是书信比每一种新通讯方式都活得久的原因。它们并不把信息送得更快；它们送的是更慢、也更固执的东西——一份证明：曾经有人独自坐下来，认定你值得他花上这段时间。所以这周，写一封吧。不是消息，是信。等屏幕早已熄灭很久之后，仍有人会把它折好，珍藏起来。"
+    ],
+    "grammar": [
+      {
+        "point": "1. 定语从句 + 被动不定式 + 分号并列",
+        "example": "We have traded letters for messages that arrive in seconds and vanish just as quickly. A text is written to be answered, not kept; it lives in a thread that scrolls away.",
+        "note": "结构拆解：messages that arrive... and vanish... 是 that 引导的定语从句，that 作主语不可省略，两个并列谓语 arrive / vanish 共享同一关系词。A text is written to be answered, not kept 用被动语态 + 被动不定式 to be answered 作目的状语；not kept 是省略了 to be 的对照省略（= not to be kept）。分号连接两个独立分句，比句号更紧，把\"为回复而生\"与\"活在滚走的线程里\"捆成同一个判断。 翻译：我们把书信换成了几秒就到、又同样迅速消失的消息。一条信息是为回复而写的，不是为留存；它活在一条不断滚走的对话串里。"
+      },
+      {
+        "point": "2. as...as 等比比较 + 两个 what 名词性从句对仗",
+        "example": "What lies between the lines can be as eloquent as what was written.",
+        "note": "结构拆解：句首 What lies between the lines 是 what 引导的主语从句（what = the things that，在从句中作主语）；句末 what was written 是 what 引导的宾语从句，充当比较结构 as + 形容词原级 + as 的第二比较项。两个 what 从句形成\"未写出的 / 已写出的\"完美对仗，是全文最精炼的一句。 翻译：字里行间没写出来的东西，有时和写出来的一样意味深长。"
+      },
+      {
+        "point": "3. not...but 并列 + 省略关系代词的定从 + 过去分词后置定语",
+        "example": "On difficult evenings I take them out, not for the news (that) they carry but for the presence (that) they hold. It is a hand reached across years to say: I saw you, I was here, you were not alone.",
+        "note": "结构拆解：not for... but for... 是并列的介词短语作状语，表\"不是为了……而是为了……\"。the news (that) they carry 与 the presence (that) they hold 两处定语从句均省略了作宾语的关系代词 that。reached across years 是过去分词短语作后置定语（= a hand that was reached across years），后接不定式 to say 引出内容，冒号后三个短句排比，模拟信中那句朴素的话。 翻译：在难熬的夜晚，我把它们取出来，不是为了其中的消息，而是为了它们所留存的那份\"在场\"。那是一只穿过岁月伸来的手，在说：我看见过你，我曾在这里，你并不孤单。"
+      },
+      {
+        "point": "4. that 同位语从句 + be worth + 祈使句 + 时间状语从句",
+        "example": "They carry something slower and more stubborn — the proof that someone once sat down, alone, and decided you were worth the time. So this week, write one. Someone will fold it, and keep it, long after the screen has gone dark.",
+        "note": "结构拆解：the proof that... 中 that 引导同位语从句，说明 proof 的具体内容（区别于定语从句：that 在从句中不充当成分）。从句谓语 sat down, alone, and decided 为并列动作，decided 后接省略 that 的宾语从句 you were worth the time（be worth + 名词）。So this week, write one 是祈使句，时间状语 this week 前置，叙述由此转向号召。long after... 引导时间状语从句，will fold 与 has gone dark 形成\"屏幕早已熄灭、信仍被珍藏\"的时间落差。 翻译：它们送的是更慢、也更固执的东西——一份证明：曾经有人独自坐下来，认定你值得他花上这段时间。所以这周，写一封吧。等屏幕早已熄灭很久之后，仍有人会把它折好，珍藏起来。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "trade A for B",
+        "pos": "phr. 固定搭配",
+        "meaning": "用 A 换取 B；以 A 交换 B",
+        "enExample": "He traded a stable job for the freedom to write.",
+        "zhExample": "他用一份稳定的工作换取了写作的自由。",
+        "note": "地道用法：trade sth for sth（以物易物）、trade up（换购更好的）。原文 We have traded letters for messages 精准写出\"我们不是主动抛弃书信，而是一笔笔换成了即时消息\"的微妙代价感。；近义：exchange A for B, swap A for B, give up A for B / 反义：keep, hold on to"
+      },
+      {
+        "term": "vanish",
+        "pos": "v. 动词",
+        "meaning": "消失，突然不见",
+        "enExample": "The message vanished from the thread within minutes.",
+        "zhExample": "那条消息几分钟内就从对话串里消失了。",
+        "note": "地道用法：vanish into thin air（凭空消失）、vanish from sight（从视野中消失）。原文 arrive in seconds and vanish just as quickly 把\"到达\"与\"消失\"对称，写尽消息的速生速朽。；近义：disappear, fade away, evaporate / 反义：appear, emerge, linger"
+      },
+      {
+        "term": "scroll away",
+        "pos": "phr. 动词短语",
+        "meaning": "（在屏幕上）滚动着滑走，翻过去",
+        "enExample": "Good jokes scroll away; a good letter stays on the desk.",
+        "zhExample": "好笑话刷刷就过去了，好信却留在桌上。",
+        "note": "地道用法：scroll down/up（向下/向上滚动）、scroll past（划过）。原文 it lives in a thread that scrolls away 把对话串写成一条不断流走的河：信息不是被保存，而是被刷走。；近义：slide away, slip away, drift off / 反义：stay put, remain on screen"
+      },
+      {
+        "term": "permanence",
+        "pos": "n. 名词",
+        "meaning": "永久，恒久，持久性",
+        "enExample": "A handwritten note has a permanence an emoji lacks.",
+        "zhExample": "手写便条有一种表情符号缺乏的恒久。",
+        "note": "地道用法：a sense of permanence（永恒感）、the permanence of print（印刷的持久）。原文 a permanence a screen can never offer 省略了作宾语的关系代词 that，把\"纸\"与\"屏幕\"的差别上升为时间尺度上的差别。；近义：durability, endurance, lastingness / 反义：transience, impermanence"
+      },
+      {
+        "term": "falter",
+        "pos": "v. 动词",
+        "meaning": "（笔迹/声音/脚步）迟疑，发颤，踉跄",
+        "enExample": "Her handwriting faltered at the word \"goodbye\".",
+        "zhExample": "写到\"再见\"两个字时，她的笔迹迟疑了。",
+        "note": "地道用法：the voice faltered（声音发颤）、faltering steps（踉跄的脚步）。原文 notice the handwriting falter on one particular sentence：读信人能看见写信人在某一句上笔迹变了，这就是\"在场\"最具体的证据。；近义：hesitate, waver, tremble / 反义：steady, flow smoothly"
+      },
+      {
+        "term": "between the lines",
+        "pos": "phr. 介词短语",
+        "meaning": "字里行间；言外之意",
+        "enExample": "He never complained, but you could read between the lines.",
+        "zhExample": "他从不抱怨，但你读得出弦外之音。",
+        "note": "地道用法：read between the lines（读出言外之意）。原文 What lies between the lines can be as eloquent as what was written 用两个 what 从句对仗：没写出的与写出的，同样意味深长。；近义：in subtext, implicitly, indirectly / 反义：explicitly, in plain words"
+      },
+      {
+        "term": "eloquent",
+        "pos": "adj. 形容词",
+        "meaning": "雄辩的，有说服力的；（沉默/眼神）意味深长的",
+        "enExample": "His eloquent silence said more than any excuse.",
+        "zhExample": "他意味深长的沉默，比任何辩解说的都多。",
+        "note": "地道用法：an eloquent silence（意味深长的沉默）、eloquent testimony（有力的证明）。原文把\"留白\"说成 eloquent，是全文最文学化的一笔：没说的比说了的更有分量。；近义：expressive, persuasive, articulate / 反义：inarticulate, flat, mute"
+      },
+      {
+        "term": "presence",
+        "pos": "n. 名词",
+        "meaning": "在场，存在；出席",
+        "enExample": "What I miss is not her advice but her presence.",
+        "zhExample": "我想念的不是她的建议，而是她的在场。",
+        "note": "地道用法：a presence in the room（在房间里的存在感）、make one's presence felt（让人感到自己的存在）。原文 not for the news they carry but for the presence they hold：信的价值不在信息，而在\"人曾在此\"的凭证。；近义：existence, being, attendance / 反义：absence, vacancy"
+      },
+      {
+        "term": "outlive",
+        "pos": "v. 动词",
+        "meaning": "比……活得久；比……更持久",
+        "enExample": "Good stories outlive the medium that carried them.",
+        "zhExample": "好故事比承载它的媒介活得更久。",
+        "note": "地道用法：outlive sb（比某人活得久）、outlive its usefulness（早已过时）。原文 letters outlive every new way of communicating：书信比每一种新通讯方式都活得更久，是对\"技术更替\"温柔的反驳。；近义：survive, outlast, endure longer than / 反义：be superseded by, die out"
+      },
+      {
+        "term": "stubborn",
+        "pos": "adj. 形容词",
+        "meaning": "固执的；顽固坚持的",
+        "enExample": "She has a stubborn faith in the power of small acts.",
+        "zhExample": "她对微小行动的力量有种固执的信心。",
+        "note": "地道用法：a stubborn streak（倔强的一面）、stubborn resistance（顽强的抵抗）。原文 something slower and more stubborn 把\"慢\"和\"固执\"当褒义用：信不肯像消息那样速朽。；近义：tenacious, persistent / 反义：yielding, flexible, compliant"
+      },
+      {
+        "term": "be worth the time",
+        "pos": "phr. 常用短语",
+        "meaning": "值得花时间",
+        "enExample": "She decided this quiet conversation was worth the time.",
+        "zhExample": "她认定这场安静的谈话值得花时间。",
+        "note": "地道用法：be worth doing（值得做）、be worth one's while（值得某人花时间）。原文 decided you were worth the time 是全篇情感落点：信的本质是\"我认定你值得我坐下来花这段时间\"。；近义：be worth one's while, deserve the effort / 反义：not be worth the trouble"
+      },
+      {
+        "term": "go dark",
+        "pos": "phr. 动词短语",
+        "meaning": "（屏幕）熄灭；（人）沉默、失联",
+        "enExample": "Her phone went dark after that night, but her letters remained.",
+        "zhExample": "那晚之后她的手机再没亮过，但她的信还在。",
+        "note": "地道用法：go dark（屏幕变黑／突然失联）、stay dark。原文 long after the screen has gone dark 用屏幕熄灭指代消息与设备的速朽，与\"信被折好、被珍藏\"形成时间跨度上的对照。；近义：go black, fade out, fall silent / 反义：light up, stay on, come alive"
+      }
+    ]
+  }
+}
