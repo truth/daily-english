@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-15",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "spreadsheet",
+      "pos": "n.",
+      "phonetic": "/ˈspredʃiːt/",
+      "meaning": "电子表格",
+      "enExample": "Please update the spreadsheet before our meeting this afternoon.",
+      "zhExample": "请在今天下午的会议前更新电子表格。",
+      "note": "spread（铺开）+ sheet（表格）→ 一张展开行列的数据表。Excel 就是一种 spreadsheet software（电子表格软件）。"
+    },
+    {
+      "word": "presentation",
+      "pos": "n.",
+      "phonetic": "/ˌpriːznˈteɪʃn/",
+      "meaning": "演示；报告；展示",
+      "enExample": "She gave a clear presentation about our quarterly results.",
+      "zhExample": "她就我们的季度业绩做了一场清晰的演示。",
+      "note": "present（呈现）+ -ation（名词后缀）→ 把内容呈现给大家。常说 give / make a presentation（做演示）。"
+    },
+    {
+      "word": "projector",
+      "pos": "n.",
+      "phonetic": "/prəˈdʒektər/",
+      "meaning": "投影仪",
+      "enExample": "Could you connect your laptop to the projector?",
+      "zhExample": "你能把笔记本电脑连接到投影仪上吗？",
+      "note": "project（投射；投影）+ -or（设备后缀）→ 把画面投到屏幕上的设备。后缀 -or 常表示做这件事的人或物。"
+    },
+    {
+      "word": "slide",
+      "pos": "n.",
+      "phonetic": "/slaɪd/",
+      "meaning": "幻灯片；滑动",
+      "enExample": "The first slide shows our main goals for next year.",
+      "zhExample": "第一张幻灯片展示了我们明年的主要目标。",
+      "note": "本义是滑动；屏幕上可逐张切换的画面叫幻灯片。搭配：a slide show（幻灯片展示）、next slide（下一页）。"
+    },
+    {
+      "word": "hike",
+      "pos": "v./n.",
+      "phonetic": "/haɪk/",
+      "meaning": "徒步；远足（n. 徒步旅行）",
+      "enExample": "We plan to hike along the lake this weekend.",
+      "zhExample": "我们计划这个周末沿着湖边徒步。",
+      "note": "和 bike（自行车）只差一个字母：bike 骑车，hike 徒步。go hiking（去徒步）比 go hike 更自然。"
+    }
+  ],
+  "essay": {
+    "title": "针脚与第二次机会",
+    "author": "佚名",
+    "paragraphs": [
+      "We live in a world that prizes the new. A chipped cup goes into the bin; a sweater worn threadbare is quietly replaced; a friendship that begins to fray is allowed to drift. We are taught to count what is broken as lost. But every mended thing carries a small, stubborn argument: a thing can be damaged and still be worth keeping.",
+      "My grandmother mended with a needle and a patient eye. She never tried to hide the seam. On the elbow of an old coat her stitches crossed like tiny bridges, and she would run a finger over them with something close to pride. A flaw, in her hands, was never a reason to discard the whole. It was simply a place that had asked to be held together a little longer.",
+      "I used to think repair was a kind of pretending — that the cup would never be whole again, so why bother. But mending asks for something harder than denial: it asks us to look directly at the break and stay. To restore is not to make something new; it is to decide that its story is worth continuing. A scar, after all, is not the opposite of healing. It is the shape healing takes.",
+      "So when something you love comes apart, do not be too quick to call it finished. A stitch, an honest conversation, a second chance — these are small, durable acts. They will not make the object flawless, and they were never meant to. They simply say: this mattered once, and it still does. What is mended does not pretend it was never broken. It quietly insists that it was worth the trouble."
+    ],
+    "translations": [
+      "我们生活在一个推崇崭新的世界里。磕破了口的杯子被丢进垃圾桶，磨得发薄的毛衣被悄悄换掉，开始磨损的友情就任由它渐行渐远。我们被教导，把破损的东西算作失去。可是每一件被修补过的物品，都带着一个微小而执拗的论点：一样东西可以受损，却依然值得留下。",
+      "祖母用一根针和一双耐心的眼睛修补东西。她从不想遮住那道接缝。旧外套的肘部，她的针脚像一座座小桥交错而过，她总会用手指轻轻抚过，带着近乎自豪的神情。在她手里，一处瑕疵从来不是丢弃整件东西的理由，它只是一处请求被多缝合一会儿的地方。",
+      "我从前以为修补只是自欺欺人——杯子再也回不到完好如初，何必费这个力气。但修补索要的东西，比否认更难：它要我们直视裂痕，然后留下来。修复不是把一样东西变新，而是决定它的故事值得继续。伤疤，说到底，并不是痊愈的反面，它就是痊愈呈现出的形状。",
+      "所以，当你钟爱的东西散了架，别急着说它完了。一针针脚、一次坦诚的交谈、一个第二次机会——这些都是微小却耐久的行为。它们不会让物件变得毫无瑕疵，也本就不是为此而生。它们只是说：这东西曾经要紧，如今依然要紧。被修补过的东西，不会假装自己从未破碎，它只是安静地坚持：我值得这份麻烦。"
+    ],
+    "grammar": [
+      {
+        "point": "1. 被动语态 + what 名词性从句作宾语 + count A as B 复合宾语",
+        "example": "We are taught to count what is broken as lost.",
+        "note": "结构拆解：are taught 是一般现在时被动语态（be + 过去分词），后接不定式 to count... 作主语补足语。what is broken 是 what 引导的名词性从句，作 count 的宾语（what = the things that，兼具连接与指代作用）。count A as B 是\"把 A 视作 B\"的复合宾语结构，as lost 为宾语补足语。全句意为\"我们被教导把破损的东西算作失去\"，为下文的反驳埋下伏笔。 翻译：我们被教导，把破损的东西算作失去。"
+      },
+      {
+        "point": "2. 过去分词短语作后置定语 + that 定语从句 + 并列被动结构",
+        "example": "a sweater worn threadbare is quietly replaced; a friendship that begins to fray is allowed to drift.",
+        "note": "结构拆解：worn threadbare 是过去分词短语作后置定语修饰 sweater，相当于 which is worn threadbare（wear 的过去分词 worn + 形容词 threadbare 作主语补足语）。that begins to fray 是 that 引导的限定性定语从句修饰 friendship，that 在从句中作主语，不可省略。两个分句都用被动：is replaced 与 is allowed to drift，形成平行对照，把\"物被换掉、关系被放任\"并置。 翻译：磨得发薄的毛衣被悄悄换掉，开始磨损的友情就任由它渐行渐远。"
+      },
+      {
+        "point": "3. would 表过去习惯性动作 + 形容词短语作后置定语",
+        "example": "She would run a finger over them with something close to pride.",
+        "note": "结构拆解：would + 动词原形 表示过去反复发生的习惯性动作，意为\"总会、过去常常\"，比 used to 更带画面感与情感色彩（此处写祖母一次次抚过针脚）。close to pride 是形容词短语作后置定语修饰不定代词 something，相当于 something that is close to pride；注意形容词修饰 something / anything / nothing 等复合不定代词时须后置。介词 with 短语 with something close to pride 作伴随状语。 翻译：她总会用手指轻轻抚过，带着近乎自豪的神情。"
+      },
+      {
+        "point": "4. 不定式作主语 + not...but 平行表语 + that 宾从 + be worth doing",
+        "example": "To restore is not to make something new; it is to decide that its story is worth continuing. It is the shape healing takes.",
+        "note": "结构拆解：To restore 是动词不定式作主语（= 动名词 Restoring）。表语部分由分号连接两个不定式形成 not to do...; it is to do... 的平行对照结构，it 回指前面的 to restore。that its story is worth continuing 是 decide 的宾语从句。be worth doing 是固定搭配，用主动形式表达被动意义（= deserves to be continued）。末句 healing takes 是省略了关系代词 that / which 的定语从句，修饰 the shape。 翻译：修复不是把一样东西变新，而是决定它的故事值得继续。它就是痊愈呈现出的形状。"
+      }
+    ],
+    "vocab": [
+      {
+        "term": "chipped",
+        "pos": "adj. 形容词",
+        "meaning": "有缺口的，崩了边的（动词 chip「磕掉小块」的过去分词形容词）",
+        "enExample": "The chipped mug was still her favorite.",
+        "zhExample": "那只豁了口的马克杯仍是她的最爱。",
+        "note": "地道用法：a chipped cup（豁口的杯子）、chipped paint（剥落的漆）。原文 A chipped cup goes into the bin 一句就把\"稍微坏了就丢弃\"的心态写活了。；近义：cracked, nicked, damaged / 反义：intact, pristine, unbroken"
+      },
+      {
+        "term": "threadbare",
+        "pos": "adj. 形容词",
+        "meaning": "磨得露线的，破旧的；也喻指论点、借口\"陈腐老套\"",
+        "enExample": "He refused to throw away his threadbare coat.",
+        "zhExample": "他不肯丢掉那件磨旧的外套。",
+        "note": "地道用法：worn threadbare（被穿得磨薄）、a threadbare excuse（蹩脚的借口）。原文 a sweater worn threadbare 中 worn 是 wear 的过去分词，与 threadbare 搭配写尽\"穿到发薄\"。；近义：worn-out, shabby, frayed / 反义：brand-new, immaculate"
+      },
+      {
+        "term": "fray",
+        "pos": "v. 动词",
+        "meaning": "（织物）磨损、散边；（关系、神经）趋于紧张、变脆弱",
+        "enExample": "After years apart, their friendship began to fray.",
+        "zhExample": "分开多年后，他们的友情开始变淡。",
+        "note": "地道用法：tempers fray（脾气变躁）、a fraying friendship（渐渐淡掉的友情）。原文 a friendship that begins to fray 把织物的\"脱线\"巧妙借到人际关系上。；近义：wear, unravel, strain / 反义：mend, strengthen, repair"
+      },
+      {
+        "term": "mend",
+        "pos": "v. / n. 动词 / 名词",
+        "meaning": "修补，缝补；（使）好转，康复",
+        "enExample": "She mended the hole in his sleeve.",
+        "zhExample": "她补好了他袖子上的破洞。",
+        "note": "地道用法：mend a hole（补洞）、mend fences（修复关系）、on the mend（正在好转）。原文反复用 mend / mended / mending，是全篇的题眼。；近义：repair, patch, fix / 反义：break, tear, damage"
+      },
+      {
+        "term": "seam",
+        "pos": "n. 名词",
+        "meaning": "接缝，缝线；煤层（另一常见义）",
+        "enExample": "The seam on the bag was neatly stitched.",
+        "zhExample": "那只包上的接缝缝得整整齐齐。",
+        "note": "地道用法：a hidden seam（看不见的接缝）、burst at the seams（挤得满满当当）。原文 never tried to hide the seam 恰与\"藏起补丁\"的羞耻感相反：祖母坦然留下接缝。；近义：stitch, joint, suture / 反义：gap, split"
+      },
+      {
+        "term": "stitches",
+        "pos": "n. 名词（复数）",
+        "meaning": "针脚，缝线（stitch 的复数）",
+        "enExample": "Her stitches were small and even.",
+        "zhExample": "她的针脚细密而均匀。",
+        "note": "地道用法：a row of stitches（一排针脚）、take stitches（缝针）。原文 her stitches crossed like tiny bridges 把针脚比作一座座小桥——连接的隐喻贯穿全文。；近义：seams, sutures / 相关：needle, thread"
+      },
+      {
+        "term": "flaw",
+        "pos": "n. 名词",
+        "meaning": "瑕疵，缺陷，缺点",
+        "enExample": "Every piece of handmade pottery has its little flaws.",
+        "zhExample": "每件手工陶器都有它的小瑕疵。",
+        "note": "地道用法：a hidden flaw（隐藏的缺陷）、形容词 flawless（完美无瑕）。原文 A flaw, in her hands, was never a reason to discard the whole 是价值观的转折：瑕疵不等于作废。；近义：defect, blemish, imperfection / 反义：perfection, merit"
+      },
+      {
+        "term": "discard",
+        "pos": "v. 动词",
+        "meaning": "丢弃，抛弃，扔掉",
+        "enExample": "Don't discard it just because it's old.",
+        "zhExample": "别因为它旧就把它丢了。",
+        "note": "地道用法：discard sth as useless（当作无用而丢弃）、discarded items（被丢弃的物品）。原文 never a reason to discard the whole 中 the whole 与 a flaw 形成\"局部 vs 整体\"的鲜明对照。；近义：throw away, get rid of, abandon / 反义：keep, retain, cherish"
+      },
+      {
+        "term": "restore",
+        "pos": "v. 动词",
+        "meaning": "修复，使复原；恢复（信心、秩序等）",
+        "enExample": "It took months to restore the old painting.",
+        "zhExample": "修复那幅旧画花了几个月。",
+        "note": "地道用法：restore sth to its original state（使恢复原状）、restore confidence（重建信心）。原文 To restore is not to make something new 重新定义\"修复\"：不是翻新，而是让故事续写。；近义：repair, renew, bring back / 反义：damage, ruin, destroy"
+      },
+      {
+        "term": "scar",
+        "pos": "n. / v. 名词 / 动词",
+        "meaning": "伤疤，疤痕；留下伤痕",
+        "enExample": "The scar faded but never disappeared.",
+        "zhExample": "那道疤淡了，却从未消失。",
+        "note": "地道用法：a healing scar（正在愈合的疤）、scar over（结疤愈合）。原文 A scar is not the opposite of healing. It is the shape healing takes 是全文最漂亮的一句：疤不是痊愈的反面，而是痊愈的形状。；近义：mark, wound, blemish / 相关：heal, mend"
+      },
+      {
+        "term": "durable",
+        "pos": "adj. 形容词",
+        "meaning": "耐久的，耐用；持久的",
+        "enExample": "A well-mended thing can be surprisingly durable.",
+        "zhExample": "修补好的东西反而出奇地耐用。",
+        "note": "地道用法：durable goods（耐用品）、durable material（耐用材料）。原文 small, durable acts 把针脚、谈话、机会称作\"小而耐久的举动\"，与易碎的\"崭新\"形成反差。；近义：long-lasting, sturdy, resilient / 反义：fragile, temporary, flimsy"
+      },
+      {
+        "term": "second chance",
+        "pos": "phr. 短语",
+        "meaning": "第二次机会，重新来过的机会",
+        "enExample": "Everyone deserves a second chance.",
+        "zhExample": "每个人都值得一次重新来过的机会。",
+        "note": "地道用法：give sb a second chance（再给某人一次机会）、deserve a second chance（值得再来一次）。原文把 a second chance 与针脚、谈话并列，从\"补物\"自然升华到\"补关系、补人生\"。；近义：another try, a fresh start / 反义：a final verdict, no return"
+      }
+    ]
+  }
+}
