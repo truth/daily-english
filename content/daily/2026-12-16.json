@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-16",
+  "title": "每日一词一文",
+  "words": [],
+  "essay": {
+    "title": "另一种地图",
+    "author": "佚名",
+    "paragraphs": [
+      "On the worst night of that week, I walked out into the yard and looked up. I had been carrying a small, hard certainty that everything was going wrong. Then the sky opened above me — not dramatically, just there, crowded with light. I had not noticed it in months. We spend so much of our lives looking at the ground immediately in front of us, where every problem is magnified, that we forget the sky has been waiting all along.",
+      "The stars are not comforting because they answer anything. They never do. They are comforting because they refuse to be impressed by our trouble. A worry that felt enormous at the kitchen table becomes a modest thing under that great, indifferent spread. This is not the same as having the problem solved. It is simply being reminded that the frame was smaller than the picture — that our lives are larger than the single hour we are in.",
+      "I think that is what wonder is for. It does not remove difficulty; it resizes it. An old map was made by people who looked up and turned scattered lights into directions, into stories, into a way home. They must have felt very small doing it, and strangely less alone. To look up is to join them, to borrow for a moment the courage of people who navigated by nothing but patience and light.",
+      "So on a night when the day has asked too much of you, step outside. Stay only a minute. Let the distance do its quiet work. You will come back with the same problem, still real, still waiting — but perhaps with a little more room around it, and a little more sky inside you."
+    ],
+    "translations": [
+      "那一周最糟糕的夜里，我走到院子里，抬起头。我心里一直揣着一个小小而坚硬的定论：一切都在变糟。随后天空在我头顶铺展开来——并不戏剧化，只是在那里，挤满了光。我已经好几个月没有注意过它了。我们一生中太多时候，都盯着脚下紧挨着的那块地面，在那里，每个问题都被放大；于是我们忘了，天空一直都在等着我们。",
+      "星星并不因为回答了什么而令人安慰——它们从不回答。它们令人安慰，是因为它们拒绝为我们的烦恼所动。在厨房餐桌旁感觉大得吓人的忧虑，在那片辽阔而漠然的光辉之下，变成了一件不大的事。这与问题被解决不是一回事。它只是提醒我们：取景框比画面小，我们的人生，比此刻正身处其中的这一小时更大。",
+      "我想，这正是惊奇的意义所在。它并不能移除困难，只是重新调整了困难的大小。古老的地图，出自这样一些人：他们抬头仰望，把散落的光点变成方向，变成故事，变成一条回家的路。做这件事的时候，他们一定觉得自己很渺小，却也奇怪地不那么孤单。抬头仰望，就是加入他们，暂时借用一下那些仅凭耐心与微光辨认方向的人的勇气。",
+      "所以，在某个白天对你索取太多的夜晚，走出去吧。只待一分钟就好。让那段距离去做它安静的工作。你会带着同样的问题回来——它依然真实，依然等着你——但也许，它周围会多一点空间，你心里会多一片天空。"
+    ],
+    "grammar": [
+      {
+        "point": "1. 过去完成进行时 + that 同位语从句",
+        "example": "I had been carrying a small, hard certainty that everything was going wrong.",
+        "note": "结构拆解：had been carrying 是过去完成进行时（had + been + doing），表示在\"抬头看天\"这个过去动作之前，某种心态一直在持续。that 从句说明 certainty 的具体内容，是同位语从句——它不修饰、不限定，而是把抽象名词的内容完整展开。 辨析：同位语从句 vs 定语从句——此处 that 从句是完整陈述（everything was going wrong），不缺成分，故为同位语；若 that 在从句中充当主语或宾语，则是定语从句。 仿写：She had been holding a quiet hope that things would improve."
+      },
+      {
+        "point": "2. spend time doing + where 非限制性定语从句 + so...that 结果状语",
+        "example": "We spend so much of our lives looking at the ground ..., where every problem is magnified, that we forget the sky has been waiting all along.",
+        "note": "结构拆解：① spend + 时间/金钱 + (in) doing sth，in 常省略；② where 引导非限制性定语从句，补充说明 the ground 这个\"地点\"，用逗号隔开，译作\"在那里\"；③ so much ... that ... 构成结果状语从句，so 后接数量/程度，that 从句说明导致的结果。 要点：非限制性定语从句不能用 that 引导，指物用 which，指地点用 where。原句把 where 从句插在 spend 与 that 之间，是为了让画面停顿一下。 仿写：We spend so much time scrolling, that we miss the sky where the light is changing."
+      },
+      {
+        "point": "3. must have done 对过去的推测 + 现在分词作伴随状语",
+        "example": "They must have felt very small doing it, and strangely less alone.",
+        "note": "结构拆解：must have + 过去分词，表示对过去情况的肯定推测（\"他们一定曾感到……\"）；doing it 是现在分词短语作伴随状语，说明\"感到渺小\"这个情绪伴随的动作（做这件事的时候）。less alone 是比较级作表语，strangely 为副词修饰比较级。 辨析：must have done（对过去的推测）≠ must do（对现在的推测/义务）。否定推测不用 mustn't，而用 can't/couldn't have done。 仿写：They must have known the answer all along, smiling quietly to themselves."
+      },
+      {
+        "point": "4. not the same as + 动名词复合结构 + have sth done",
+        "example": "This is not the same as having the problem solved. It is simply being reminded that the frame was smaller than the picture.",
+        "note": "结构拆解：① the same as 中的 as 是介词，后接名词或动名词，故用 having；② have the problem solved 是使役结构 have + 宾语 + 过去分词，表示\"让问题被解决\"，过去分词 solved 与宾语 the problem 是被动关系；③ being reminded 同样是动名词被动式，作表语。 要点：对比 have sb do（让某人主动做）、have sth done（让某事被做）、have sb doing（让某人一直做）。 仿写：Listening is not the same as having the problem understood."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "certainty",
+        "pos": "n. 名词",
+        "meaning": "确定；确信；确定无疑的事",
+        "enExample": "I said it with certainty, though inside I was less sure.",
+        "zhExample": "我说得斩钉截铁，尽管心里并不那么确定。",
+        "note": "原文 a small, hard certainty that...：用形容词修饰抽象的\"确信\"，把心态写得像一件实体。常见搭配：with certainty（确定地）、a moral certainty（几乎可以肯定的事）。；近：conviction, assurance 反：doubt, uncertainty"
+      },
+      {
+        "term": "be crowded with",
+        "pos": "phr. 短语",
+        "meaning": "挤满；布满；满是（某物）",
+        "enExample": "The little garden was crowded with wildflowers after the rain.",
+        "zhExample": "雨后，小花园里开满了野花。",
+        "note": "原文 the sky ... crowded with light：过去分词短语作后置定语，比 full of 更有\"密集到溢出\"的画面感。主语也可以是人：be crowded with tourists。；近：be packed with, be filled with 反：be empty of"
+      },
+      {
+        "term": "magnify",
+        "pos": "v. 动词",
+        "meaning": "放大；夸大；使显得更重要",
+        "enExample": "Sleep deprivation magnifies every small irritation.",
+        "zhExample": "睡眠不足会把每一件小烦心事都放大。",
+        "note": "原文 every problem is magnified：被动语态，指问题在近距离审视下被\"放大\"。搭配：magnify a detail（放大细节）、magnify the risk（夸大风险）。名词 magnification。；近：enlarge, amplify, exaggerate 反：minimize, shrink"
+      },
+      {
+        "term": "modest",
+        "pos": "adj. 形容词",
+        "meaning": "不大的；适度的；谦逊的",
+        "enExample": "She made a modest suggestion that we start earlier.",
+        "zhExample": "她提了一个不起眼的建议：我们早点出发。",
+        "note": "原文 a modest thing：取\"规模不大\"这一义项，与前面的 enormous 形成对照。形容人时意为\"谦虚的\"：a modest person。也可指\"体面的、不过分的\"：a modest income。；近：humble, moderate, small 反：enormous, boastful, excessive"
+      },
+      {
+        "term": "indifferent",
+        "pos": "adj. 形容词",
+        "meaning": "漠然的；不感兴趣的；无动于衷的",
+        "enExample": "He seemed indifferent to the praise, which was oddly refreshing.",
+        "zhExample": "他对赞美似乎无动于衷，这反倒令人耳目一新。",
+        "note": "原文 that great, indifferent spread：拟人化，写星空不为人的悲喜所动。搭配：be indifferent to sth（对某事漠不关心）。注意与 different（不同的）拼写区分。；近：unconcerned, detached 反：caring, concerned, sympathetic"
+      },
+      {
+        "term": "spread",
+        "pos": "n. 名词",
+        "meaning": "（一片）广阔的区域；延展；蔓延",
+        "enExample": "Below us lay a wide spread of golden fields.",
+        "zhExample": "我们脚下铺展着一片广阔的金色田野。",
+        "note": "原文 that great, indifferent spread：用名词 spread 指头顶铺展开的整片星空，比 sky 更强调\"横向铺展\"的动作感。常见：a spread of land / the spread of a disease（也可作动词）。；近：expanse, stretch 反：contract（动词义）"
+      },
+      {
+        "term": "frame",
+        "pos": "n. 名词",
+        "meaning": "框；取景框；构成框架的结构",
+        "enExample": "Step back and the frame changes; the picture was always bigger.",
+        "zhExample": "退后一步，取景框就变了；画面一直都比框更大。",
+        "note": "原文 the frame was smaller than the picture：以摄影/绘画的\"画框\"作隐喻——框（我们当下的视角）比画（完整的人生）小。引申义：in the frame of（在……的框架内）。；近：border, structure, perspective 反：—"
+      },
+      {
+        "term": "wonder",
+        "pos": "n. 名词",
+        "meaning": "惊奇；惊叹；想知道（动词义）",
+        "enExample": "Children keep their sense of wonder long after adults lose theirs.",
+        "zhExample": "孩子能长久保有惊奇感，远超过成年人。",
+        "note": "原文 what wonder is for：把 wonder 当作一种有用途的心理能力来写。常见：in wonder（惊奇地）、a sense of wonder（惊奇感）；动词短语 wonder about / wonder whether。；近：awe, amazement 反：indifference, boredom"
+      },
+      {
+        "term": "resize",
+        "pos": "v. 动词",
+        "meaning": "调整……的大小；重新确定尺寸",
+        "enExample": "You cannot resize the mountain, but you can change how close you stand to it.",
+        "zhExample": "你无法改变山的大小，但可以改变你站得有多近。",
+        "note": "原文 It does not remove difficulty; it resizes it. 作者自造感的巧妙用词：与 remove 对仗，表示\"不消除，只是改变比例\"。计算机语境中也指\"调整窗口/图片大小\"。；近：rescale, adjust 反：remove, eliminate"
+      },
+      {
+        "term": "scattered",
+        "pos": "adj. 形容词",
+        "meaning": "散落的；分散的；零星的",
+        "enExample": "Scattered across the field were a few forgotten gravestones.",
+        "zhExample": "田野里散落着几块被遗忘的墓碑。",
+        "note": "原文 scattered lights：散落的星光。既可作定语（scattered papers 散落的文件），也可作表语（The crowd scattered. 人群散开了——动词义）。；近：spread out, dispersed 反：gathered, concentrated"
+      },
+      {
+        "term": "navigate",
+        "pos": "v. 动词",
+        "meaning": "导航；找到方向；驾驭（复杂局面）",
+        "enExample": "Early sailors navigated by the stars alone.",
+        "zhExample": "早期的水手仅靠星星辨认方向。",
+        "note": "原文 people who navigated by nothing but patience and light：by 表示\"凭借\"，nothing but 强调\"仅仅\"。引申用法：navigate a crisis（应对危机）、navigate a relationship（处理关系）。；近：steer, find one's way 反：wander aimlessly"
+      },
+      {
+        "term": "ask too much of sb",
+        "pos": "phr. 短语",
+        "meaning": "对某人要求过高；向某人索取太多",
+        "enExample": "You are allowed to rest; the job has already asked enough of you today.",
+        "zhExample": "你可以休息了；今天这份工作已经从你身上索取够多了。",
+        "note": "原文 the day has asked too much of you：用 ask sth of sb 结构，把\"这一天\"拟人化。反身常用：ask too much of oneself（对自己要求太苛刻）。相关：make demands on sb。；近：demand too much from, push sb too hard 反：go easy on sb"
+      }
+    ]
+  }
+}
