@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-17",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "appetizer",
+      "pos": "n.",
+      "phonetic": "/ˈæpɪtaɪzər/",
+      "meaning": "开胃菜；开胃小吃",
+      "enExample": "We ordered shrimp cocktail as an appetizer before the main course.",
+      "zhExample": "正餐前我们点了虾仁鸡尾酒作为开胃菜。",
+      "note": "appetizer 来自 appetite（食欲），指正餐前的小菜；中餐里说的开胃菜就是它。"
+    },
+    {
+      "word": "beverage",
+      "pos": "n.",
+      "phonetic": "/ˈbevərɪdʒ/",
+      "meaning": "饮料；饮品",
+      "enExample": "Would you like a beverage with your meal, such as soda or juice?",
+      "zhExample": "您用餐时要来点饮料吗，比如苏打水或果汁？",
+      "note": "beverage 泛指各种饮品，比 drink 更正式；餐厅菜单上常见 beverages 一栏。"
+    },
+    {
+      "word": "dessert",
+      "pos": "n.",
+      "phonetic": "/dɪˈzɜːrt/",
+      "meaning": "甜点；甜品",
+      "enExample": "I saved room for dessert, so I ordered a slice of chocolate cake.",
+      "zhExample": "我特意给甜点留了肚子，所以点了一块巧克力蛋糕。",
+      "note": "dessert 是餐后甜点，注意与 desert（沙漠）只差一个 s，别拼错。"
+    },
+    {
+      "word": "menu",
+      "pos": "n.",
+      "phonetic": "/ˈmenjuː/",
+      "meaning": "菜单；菜谱",
+      "enExample": "Could you bring us the menu so we can decide what to order?",
+      "zhExample": "能把菜单拿给我们看看，好决定点什么吗？",
+      "note": "menu 就是菜单，点餐场景高频词；常用搭配 on the menu（在菜单上）。"
+    },
+    {
+      "word": "tip",
+      "pos": "n./v.",
+      "phonetic": "/tɪp/",
+      "meaning": "小费；给小费；提示",
+      "enExample": "It is customary to leave a tip for good service at a restaurant.",
+      "zhExample": "在餐厅服务周到时，按惯例要留一点小费。",
+      "note": "tip 在餐厅是小费，平时也常作小贴士、提示讲，一词多义很常见。"
+    }
+  ],
+  "essay": {
+    "title": "笑声懂得的事",
+    "author": "佚名",
+    "paragraphs": [
+      "We treat laughter like a luxury, something that arrives only when everything else is done — bills paid, emails answered, the day finally forgiven. But laughter is not a reward for a perfect day. It is a small act of rebellion against a heavy one. Even in a week gone wrong, a single genuine laugh can loosen something tight inside us.",
+      "I noticed this most clearly on a difficult afternoon. A friend said something clumsy and unexpected, and before I could stop myself I was laughing — not at her, but at the sheer surprise of it. For a few seconds the problem I had been carrying felt lighter, not because it had shrunk, but because I had stepped outside it. Laughter gives us that step: a brief change of room.",
+      "What laughter knows is that seriousness is not the same as depth. We can care deeply about a thing and still laugh at ourselves on the way through it. The people who laugh most freely are often those who have carried the most — they have simply learned that a straight face does not make the weight any lighter.",
+      "So when some small, ridiculous thing makes you smile today, do not talk yourself out of it. Do not say there is no time, or that the situation is too serious. Let the laugh come. It will not solve what waits for you, but it will send you back with more room to breathe, and a little more kindness toward the person who must carry it — which, in the end, is you."
+    ],
+    "translations": [
+      "我们把笑当成一件奢侈品，仿佛只有其它事都做完了——账单付了、邮件回了、这一天终于被宽恕——它才会到来。但笑并不是完美一天的奖赏，而是对沉重日子的一次小小反叛。即便是在糟糕透顶的一周里，一声真心的笑，也能松开我们内心某处紧绷的东西。",
+      "在一个难熬的下午，我把这一点看得最清楚。一位朋友说了句笨拙又意想不到的话，我还没来得及拦住自己，就已经笑出声来——不是笑她，而是笑那份纯粹的意外。有几秒钟，我一直背负的那个问题变轻了，不是因为它缩小了，而是因为我从它里面走了出来。笑给了我们那一步：一次短暂的换房间。",
+      "笑声懂得：严肃并不等于深刻。我们可以深深地在意一件事，同时仍能在这个过程中笑一笑自己。笑得最畅快的人，往往正是背负得最多的人——他们只是早就明白，绷着一张脸并不会让担子减轻半分。",
+      "所以今天，当某件小小的、荒唐可笑的事让你露出笑意时，别劝自己打消这个念头。别说没时间，也别说情况太严肃。就让这笑来吧。它不会替你解决等在那里的难题，但会让你带着更多喘息的空间回到其中，也对那个必须承担它的人——归根到底，就是你自己——多一份善意。"
+    ],
+    "grammar": [
+      {
+        "point": "1. 独立主格结构（名词 + 过去分词）",
+        "example": "We treat laughter like a luxury, something that arrives only when everything else is done — bills paid, emails answered, the day finally forgiven.",
+        "note": "结构拆解：破折号后的 bills paid, emails answered, the day finally forgiven 是三个并列的独立主格结构（名词/代词 + 过去分词），不是完整句子，而是对 everything else is done 的具体补充说明。因名词与过去分词是被动关系（账单\"被\"付、邮件\"被\"回），故用过去分词。 要点：独立主格在句中作状语，相当于一个省略了 being 的从句（with bills paid...）。若与前面名词是主动关系则用现在分词。 仿写：The meeting over, everyone went home.（会议结束后，大家都回家了。）"
+      },
+      {
+        "point": "2. not because... but because... 并列原因状语",
+        "example": "The problem felt lighter, not because it had shrunk, but because I had stepped outside it.",
+        "note": "结构拆解：not because A, but because B 用并列连词 not...but... 连接两个 because 引导的原因状语从句，形成\"不是因为 A，而是因为 B\"的对比强调。两个从句结构对称，语义上否定前者、肯定后者。 辨析：not...but... 可连接多种并列成分（名词、形容词、从句等），如 not a reward but a rebellion。（见第一段）。 仿写：I stayed calm, not because I was brave, but because I was tired of panicking."
+      },
+      {
+        "point": "3. what 引导主语从句 + that 引导表语从句",
+        "example": "What laughter knows is that seriousness is not the same as depth.",
+        "note": "结构拆解：What laughter knows 是 what 引导的名词性从句，在句中作主语，意为\"笑声所懂得的（事）\"——what 在从句中充当 knows 的宾语；is 后接 that 引导的表语从句，说明主语的具体内容。这是\"what 从句 + be + that 从句\"的主系表结构。 要点：what 从句相当于 the thing that...，本身含一个关系词，不能再加 that。表语从句的 that 一般不省略（正式文体中）。 仿写：What matters is that you keep going."
+      },
+      {
+        "point": "4. those who 定语从句 + which 引导的非限制性定语从句",
+        "example": "The people who laugh most freely are often those who have carried the most — they have simply learned that a straight face does not make the weight any lighter. ...a little more kindness toward the person who must carry it — which, in the end, is you.",
+        "note": "结构拆解：① those who have carried the most 中，who 引导定语从句修饰代词 those（那些人），who 作从句主语不可省；those who... 是\"……的人\"的高频句型。② which, in the end, is you 是 which 引导的非限制性定语从句，用逗号隔开，which 指代前面的 the person（那个人）；in the end 是插入语。 要点：非限制性定语从句不能用 that 引导，指物用 which；which 也可指代整个主句内容。make the weight any lighter 中 any 修饰比较级，起加强语气作用（= 稍微轻一点）。 仿写：He thanked the stranger who helped him — which was the least he could do."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "luxury",
+        "pos": "n. 名词",
+        "meaning": "奢侈品；奢华；难得而令人愉快的事",
+        "enExample": "A few minutes of silence is a luxury in a busy day.",
+        "zhExample": "在忙碌的一天里，几分钟安静都是一种奢侈。",
+        "note": "原文 treat laughter like a luxury：把\"笑\"比作奢侈品，暗示人们误以为它可有可无、需另行\"消费\"。常见搭配：a luxury item（奢侈品）、can't afford the luxury of sth（承担不起……的奢侈）。；近：extravagance, indulgence 反：necessity, basic need"
+      },
+      {
+        "term": "forgive",
+        "pos": "v. 动词",
+        "meaning": "原谅；宽恕；（此处拟人）让……过去、释怀",
+        "enExample": "She forgave him for the mistake and they moved on.",
+        "zhExample": "她原谅了他的过失，两人继续往前走。",
+        "note": "原文 the day finally forgiven：过去分词，把\"这一天\"拟人化——仿佛一天也需要被宽恕才能翻篇。搭配：forgive sb for sth（因某事原谅某人）、forgive and forget（不念旧恶）。名词 forgiveness。；近：pardon, excuse 反：blame, resent"
+      },
+      {
+        "term": "rebellion",
+        "pos": "n. 名词",
+        "meaning": "反叛；反抗；叛逆行为",
+        "enExample": "Eating cake for breakfast was her small rebellion against routine.",
+        "zhExample": "早餐吃蛋糕，是她对刻板日常的小小反叛。",
+        "note": "原文 a small act of rebellion against a heavy one：把笑定义为\"小小的反叛\"，语气轻巧有力。搭配：rebellion against sth（对某事的反抗）、rise in rebellion（起而反抗）。形容词/动词 rebel。；近：defiance, resistance 反：obedience, submission"
+      },
+      {
+        "term": "genuine",
+        "pos": "adj. 形容词",
+        "meaning": "真正的；真诚的；发自内心的",
+        "enExample": "Her genuine smile lit up the whole room.",
+        "zhExample": "她真诚的微笑照亮了整个房间。",
+        "note": "原文 a single genuine laugh：强调\"发自内心\"的笑，与礼貌性的假笑相对。搭配：genuine interest（真心兴趣）、genuine article（真货）。副词 genuinely。；近：sincere, authentic, real 反：fake, forced, insincere"
+      },
+      {
+        "term": "loosen",
+        "pos": "v. 动词",
+        "meaning": "松开；放松；使不再紧绷",
+        "enExample": "A deep breath loosened the knot in his chest.",
+        "zhExample": "一次深呼吸，松开了他胸口的结。",
+        "note": "原文 loosen something tight inside us：既指身体上的\"松开\"，也指心理上的\"松弛\"。搭配：loosen a knot（解开绳结）、loosen up（放松下来）。名词/形容词 loose。；近：relax, slacken, untie 反：tighten, tense"
+      },
+      {
+        "term": "clumsy",
+        "pos": "adj. 形容词",
+        "meaning": "笨拙的；笨手笨脚的；不得体的",
+        "enExample": "He made a clumsy attempt to apologize, and we all laughed kindly.",
+        "zhExample": "他笨拙地想道歉，我们都善意地笑了。",
+        "note": "原文 something clumsy and unexpected：指朋友说了句\"笨拙\"的话——不是恶意，而是笨得可爱、出乎意料，因而好笑。副词 clumsily，名词 clumsiness。；近：awkward, inept, butterfingered 反：graceful, deft, skillful"
+      },
+      {
+        "term": "sheer",
+        "pos": "adj. 形容词",
+        "meaning": "完全的；纯粹的；十足的（用于强调）",
+        "enExample": "By sheer luck, we caught the last train.",
+        "zhExample": "纯属运气，我们赶上了末班火车。",
+        "note": "原文 the sheer surprise of it：强调\"纯粹的意外\"。常见搭配：sheer luck（纯属运气）、sheer nonsense（一派胡言）、by sheer chance（纯靠偶然）。；近：pure, absolute, utter 反：partial, qualified"
+      },
+      {
+        "term": "shrink",
+        "pos": "v. 动词",
+        "meaning": "缩小；收缩；退缩",
+        "enExample": "The problem did not shrink, but my fear of it did.",
+        "zhExample": "问题没有变小，但我对它的恐惧变小了。",
+        "note": "原文 not because it had shrunk：过去完成时，指问题\"并没有变小\"。不规则变化 shrink–shrank–shrunk。搭配：shrink from sth（回避某事）、shrink in size（体积缩小）。；近：contract, diminish, dwindle 反：expand, grow, swell"
+      },
+      {
+        "term": "step outside",
+        "pos": "phr. 短语",
+        "meaning": "走出去；（喻）跳出、抽离（某种处境或情绪）",
+        "enExample": "Sometimes you must step outside the argument to see it clearly.",
+        "zhExample": "有时你必须跳出争论，才能看清它。",
+        "note": "原文 because I had stepped outside it：字面是\"走出问题之外\"，比喻从困扰中抽离、获得距离感。相关：step outside for a moment（出去一下）、step out of one's comfort zone（走出舒适区）。；近：withdraw from, distance oneself from 反：be caught up in, immerse oneself in"
+      },
+      {
+        "term": "seriousness",
+        "pos": "n. 名词",
+        "meaning": "严肃；认真；严重",
+        "enExample": "He spoke with a seriousness that surprised us all.",
+        "zhExample": "他说话的认真劲儿让我们所有人都意外。",
+        "note": "原文 seriousness is not the same as depth：作者刻意把\"严肃\"与\"深刻\"区分开。由形容词 serious + -ness 构成的抽象名词。搭配：with seriousness（认真地）、the seriousness of the situation（局势的严重性）。；近：gravity, solemnity, earnestness 反：frivolity, levity"
+      },
+      {
+        "term": "ridiculous",
+        "pos": "adj. 形容词",
+        "meaning": "荒唐的；可笑的；荒谬的",
+        "enExample": "I felt ridiculous dancing alone, but I could not stop smiling.",
+        "zhExample": "我一个人跳舞觉得挺滑稽，却止不住地笑。",
+        "note": "原文 some small, ridiculous thing：形容微不足道却惹人发笑的小事。搭配：look ridiculous（显得滑稽）、It's ridiculous that...（……太荒唐了）。副词 ridiculously。；近：absurd, silly, laughable 反：sensible, reasonable, serious"
+      },
+      {
+        "term": "talk sb out of sth",
+        "pos": "phr. 短语",
+        "meaning": "劝某人打消（某念头）；说服某人不做某事",
+        "enExample": "My friends talked me out of quitting, and I am glad they did.",
+        "zhExample": "朋友们劝我别辞职，我很庆幸他们那么做了。",
+        "note": "原文 do not talk yourself out of it：反身用法，指\"别把自己想笑的念头劝回去\"。结构 talk sb out of (doing) sth。反义：talk sb into sth（劝某人去做某事）。；近：dissuade sb from, discourage 反：persuade sb to, talk sb into"
+      }
+    ]
+  }
+}
