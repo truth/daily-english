@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-20",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "staple",
+      "pos": "n./v.",
+      "phonetic": "/ˈsteɪpl/",
+      "meaning": "订书钉；用订书机装订；主要的",
+      "enExample": "Could you staple these pages together before the meeting starts?",
+      "zhExample": "会议开始前，你能把这些纸装订起来吗？",
+      "note": "staple 作名词是订书钉，作动词是「用订书机装订」；也引申为「主要的」，如 staple food（主食）。"
+    },
+    {
+      "word": "photocopy",
+      "pos": "n./v.",
+      "phonetic": "/ˈfoʊtoʊkɑːpi/",
+      "meaning": "复印；复印件",
+      "enExample": "Please photocopy this report and hand it out to everyone.",
+      "zhExample": "请把这份报告复印一下，然后发给每个人。",
+      "note": "photo（光）+ copy（复制）= 复印；办公室里的 photocopier 就是复印机。"
+    },
+    {
+      "word": "folder",
+      "pos": "n.",
+      "phonetic": "/ˈfoʊldər/",
+      "meaning": "文件夹；纸夹",
+      "enExample": "I keep all my important documents in a blue folder on my desk.",
+      "zhExample": "我把所有重要文件都放在桌上的一个蓝色文件夹里。",
+      "note": "fold（折叠）+ er = 文件夹；电脑桌面上的文件夹也叫 folder。"
+    },
+    {
+      "word": "clipboard",
+      "pos": "n.",
+      "phonetic": "/ˈklɪpbɔːrd/",
+      "meaning": "写字板；剪贴板",
+      "enExample": "The receptionist carried a clipboard and asked me to fill in the form.",
+      "zhExample": "前台拿着写字板，让我填写表格。",
+      "note": "clip（夹住）+ board（板）= 带夹子的写字板；电脑里的「剪贴板」也是它。"
+    },
+    {
+      "word": "eraser",
+      "pos": "n.",
+      "phonetic": "/ɪˈreɪsər/",
+      "meaning": "橡皮擦；擦除器",
+      "enExample": "I made a mistake, so I reached for an eraser to remove it.",
+      "zhExample": "我写错了，于是拿橡皮擦把它擦掉。",
+      "note": "erase（擦除）+ r = 橡皮擦；美式英语常用 eraser，英式常说 rubber。"
+    }
+  ],
+  "essay": {
+    "title": "一声告别能盛下什么",
+    "author": "佚名",
+    "paragraphs": [
+      "We are taught to begin well, and never taught to end well. A first day arrives with new shoes and clean notebooks; a last day is something we hurry past, as if leaving quickly could make the leaving smaller. We call it \"moving on,\" as though a door could close behind us simply by walking away. But the things we never properly say goodbye to do not vanish. They wait in the background, quietly taking up room.",
+      "A good goodbye is not a verdict that something failed. It is the honest recognition that a season has finished its work. The friend who moved cities, the job that taught you what you needed to learn, the earlier version of yourself who believed a certain dream — each deserves more than a silent exit. To say goodbye is to say: you mattered, and I am willing to name it before I let it go.",
+      "This is why a goodbye is worth doing slowly. A sentence spoken plainly, a hand held a moment longer than usual, an afternoon spent returning what was borrowed. We postpone these small ceremonies because we mistake them for loss. Yet the ritual does not create the absence; it only gives the absence a shape we can carry. What is named can be mourned, and what is mourned can finally be set down.",
+      "So tonight, consider one thing you have been standing beside without acknowledging it. Perhaps an old habit, a finished chapter, or someone no longer in your life. Offer it a few honest words, in your own language, in your own time. Then let the door close gently — not because you did not care, but because you did. Some endings, handled with care, become the first room of a larger life."
+    ],
+    "translations": [
+      "我们被教会如何好好开始，却从没被教会如何好好结束。第一天总是踏着新鞋、带着干净的笔记本而来；最后一天却被我们匆匆略过，仿佛走得快一点，离别就会显得小一点。我们管这叫\"继续往前走\"，好像只要转身离开，门就会自己在身后合上。可那些我们从未好好道别的东西，并不会消失。它们候在背景里，安静地占着位置。",
+      "一场好好的告别，并不是判定某件事失败了。它只是诚实地承认：一个季节已经完成了它的工作。搬去另一座城市的朋友，那份教会了你该学的东西的工作，那个相信过某个梦想的更早的自己——都值得不止一个无声的退场。说再见，其实是在说：你很重要，我愿意在放手之前，把这件事说清楚。",
+      "所以告别值得慢慢做。一句说得坦白的话，一只多握了片刻的手，一个用来归还借走之物的下午。我们推迟这些小小的仪式，是把它们误认成了失去。可仪式并不制造空缺，它只是给空缺一个我们能够捧住的形状。被说出口的，才可以哀悼；被哀悼过的，才终于能够放下。",
+      "所以今晚，想一想有件事你一直守在它旁边，却从未承认它的存在。也许是一个旧习惯，一段翻过去的章节，或者一个已不在你生命里的人。用你自己的语言、你自己的节奏，送它几句诚实的话。然后让门轻轻合上——不是因为你不在乎，而正因为你在乎。有些结束，被郑重对待之后，会成为更大人生的第一个房间。"
+    ],
+    "grammar": [
+      {
+        "point": "1. as if / as though 引导的方式状语从句（虚拟语气）",
+        "example": "A last day is something we hurry past, as if leaving quickly could make the leaving smaller. ... We call it \"moving on,\" as though a door could close behind us simply by walking away.",
+        "note": "结构拆解：as if / as though 意为\"仿佛、好像\"，此处引导方式状语从句，表示对现实情形的夸张式虚拟：事实上走得快并不能让离别变小，门也不会自动合上。因此从句谓语用 could + 动词原形（与现在事实不符的假设）。从句主语分别是动名词短语 leaving quickly 和 a door。 要点：as if 后若所述内容可能为真，可用陈述语气（It looks as if it will rain）；若为不真实或夸张，则用虚拟语气（as if he were a king / could fly）。 仿写：He spoke as though nothing had happened.（他说得好像什么都没发生过。）"
+      },
+      {
+        "point": "2. 省略关系代词的定语从句 + 介词悬空",
+        "example": "But the things (that) we never properly say goodbye to do not vanish.",
+        "note": "结构拆解：先行词 the things 后是一个限制性定语从句：we never properly say goodbye to。关系代词 that/which 本应作介词 to 的宾语，因作宾语而被省略，于是介词 to 留在从句末尾，这叫介词悬空（stranded preposition）。主句谓语 do not vanish 与复数先行词保持一致。 要点：介词悬空在口语和自然书面语中很常见；正式文体可把介词提前——the things to which we never properly say goodbye。注意不可写成 the things we never properly say goodbye（缺介词）。 仿写：The people (that) you work with are not always the people you choose."
+      },
+      {
+        "point": "3. be worth doing + 过去分词后置定语 + 无动词分句排比",
+        "example": "This is why a goodbye is worth doing slowly. A sentence spoken plainly, a hand held a moment longer than usual, an afternoon spent returning what was borrowed.",
+        "note": "结构拆解：① why 引导表语从句（This is why... 这就是……的原因）。② be worth doing 中 worth 后用动名词的主动形式表示被动意义，不说 worth being done。③ 后一句是三个并列的名词短语构成的无动词分句列举：每个名词后接过去分词短语作后置定语（spoken plainly / held a moment longer / spent returning...），相当于 \"a sentence that is spoken plainly...\"。其中 what was borrowed 是 what 引导的宾语从句，作 returning 的宾语。 要点：这种\"名词 + 过去分词\"的并列列举，比写成三个完整从句更简洁、更有画面感，是散文常用手法。 仿写：A word said kindly, a door left open, an hour given without asking."
+      },
+      {
+        "point": "4. what 主语从句 + 被动语态递进 + not...but... 并列原因从句",
+        "example": "What is named can be mourned, and what is mourned can finally be set down. ... Then let the door close gently — not because you did not care, but because you did.",
+        "note": "结构拆解：① 两个 what 从句均作主语（what = the thing that），谓语都用情态动词的被动式 can be done，形成\"被说出→可被哀悼→可被放下\"的递进排比。② not because A, but because B 用 not...but... 连接两个 because 引导的原因状语从句，否定前者、肯定后者；第二个从句中的 did 是助动词替代，代替 cared，避免重复。 要点：what 从句本身已含关系词，前面不能再加 that；注意 What is named 不是疑问句。 仿写：What is shared can be understood, and what is understood can be forgiven — not because it is easy, but because it is honest."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "hurry past",
+        "pos": "phr. 短语动词",
+        "meaning": "匆匆走过；一带而过；急急忙忙略过不做停留",
+        "enExample": "Do not hurry past the small rituals that mark an ending.",
+        "zhExample": "别匆匆略过那些标示结束的小仪式。",
+        "note": "原文 a last day is something we hurry past：把\"最后一天\"当作可以快步跨过的门槛。hurry 既可作动词（hurry through/past），也可作名词（in a hurry）。同类表达：rush past、brush aside（轻视、敷衍处理）。；近：rush past, skim over 反：linger over, dwell on"
+      },
+      {
+        "term": "vanish",
+        "pos": "v. 动词",
+        "meaning": "消失；突然不见；（希望等）化为乌有",
+        "enExample": "The smile vanished as soon as he looked at his phone.",
+        "zhExample": "他一看手机，笑容就消失了。",
+        "note": "原文 do not vanish：强调没被好好道别的事物并不会凭空消失，只是转入背景。搭配：vanish into thin air（凭空消失）、vanish from sight（从视野中消失）。名词 vanishing，形容词 vanished。；近：disappear, evaporate, fade away 反：remain, persist, linger"
+      },
+      {
+        "term": "in the background",
+        "pos": "phr. 介词短语",
+        "meaning": "在背景中；在幕后；不显眼却始终存在地",
+        "enExample": "The worry stayed in the background all through the holiday.",
+        "zhExample": "整个假期，那份担忧都潜藏在心底不曾离开。",
+        "note": "原文 They wait in the background, quietly taking up room：既指视觉上的\"背景\"，也比喻心理上的\"退居幕后却不曾离开\"。对比：in the foreground（在前景、最显眼处）；音乐里的 background music（背景音乐）。；近：behind the scenes, out of sight 反：in the foreground, center stage"
+      },
+      {
+        "term": "verdict",
+        "pos": "n. 名词",
+        "meaning": "裁决；判定；（对事物的）结论性判断",
+        "enExample": "Don't pass a verdict on the whole year because of one bad month.",
+        "zhExample": "别因为一个糟糕的月份就给整年下定论。",
+        "note": "原文 not a verdict that something failed：把\"告别\"从\"宣判失败\"中解放出来。法律义为陪审团/法官的裁决（reach a verdict 作出裁决），日常比喻义为\"定论\"。动词 verdict 较少用，常用 decide/judge。；近：judgment, ruling, conclusion 反：question, doubt（作动词：质疑）"
+      },
+      {
+        "term": "recognition",
+        "pos": "n. 名词",
+        "meaning": "承认；认可；认出；赏识",
+        "enExample": "She nodded in recognition of the effort he had made.",
+        "zhExample": "她点点头，认可他所付出的努力。",
+        "note": "原文 the honest recognition that a season has finished its work：后接 that 同位语从句，说明\"承认\"的具体内容。搭配：in recognition of（为表彰……）、win recognition（获得认可）。动词 recognize，形容词 recognizable。；近：acknowledgment, admission, appreciation 反：denial, ignorance"
+      },
+      {
+        "term": "deserve",
+        "pos": "v. 动词",
+        "meaning": "值得；应得；理应受到（好或坏的对待）",
+        "enExample": "That old photograph deserves a place on the wall, not in a drawer.",
+        "zhExample": "那张老照片值得挂在墙上，而不是塞在抽屉里。",
+        "note": "原文 each deserves more than a silent exit：每个\"季节\"都配得上一场正式告别。搭配：deserve better（值得更好的）、deserve to do（理应做）、deserve doing / to be done（值得被……，主动表被动）。；近：merit, be worthy of, earn 反：forfeit（丧失资格）"
+      },
+      {
+        "term": "be willing to do",
+        "pos": "phr. 形容词短语",
+        "meaning": "愿意做某事；心甘情愿地做（含主动选择意味）",
+        "enExample": "He was willing to admit that the plan had failed.",
+        "zhExample": "他愿意承认那个计划失败了。",
+        "note": "原文 I am willing to name it before I let it go：强调\"我主动选择把话说出来\"。willing 后接不定式；名词 willingness，反义 unwilling / reluctant。对比 would like to（想要，偏愿望）与 be willing to（愿意，偏意志）。；近：be ready to, be prepared to, volunteer to 反：be reluctant to, refuse to"
+      },
+      {
+        "term": "be worth doing",
+        "pos": "phr. 固定结构",
+        "meaning": "值得做……（worth 后用动名词主动形式表被动意义）",
+        "enExample": "This old town is worth visiting slowly, on foot.",
+        "zhExample": "这座老城值得慢慢走、用脚步去看。",
+        "note": "原文 a goodbye is worth doing slowly：注意不能说 worth being done。搭配：be worth it（值当）、be worth + 名词/钱（值……）、It is worth doing sth（做某事是值得的）。近义 worthy to be done / worthy of being done 结构不同，别混用。；近：be worthwhile, repay the effort 反：be a waste of time"
+      },
+      {
+        "term": "postpone",
+        "pos": "v. 动词",
+        "meaning": "推迟；延期；把……搁置到以后",
+        "enExample": "We kept postponing the conversation until it was too late.",
+        "zhExample": "我们一次次推迟那场谈话，直到为时已晚。",
+        "note": "原文 We postpone these small ceremonies：指人把告别仪式一拖再拖。搭配：postpone sth until/to（推迟到……）、postpone doing（推迟做，后接动名词）。名词 postponement。区别 delay（耽搁）与 put off（口语常用）。；近：delay, defer, put off 反：advance, bring forward, hasten"
+      },
+      {
+        "term": "mistake A for B",
+        "pos": "phr. 固定搭配",
+        "meaning": "把 A 误认为 B；错把……当成……",
+        "enExample": "He mistook her silence for anger, when it was only tiredness.",
+        "zhExample": "他把她的沉默误当成生气，其实那只是疲惫。",
+        "note": "原文 we mistake them for loss：把\"仪式\"错当成\"失去\"。注意介词是 for；被动式为 A be mistaken for B（A 被误认为 B）。名词 mistake，副词 mistakenly。；近：take A for B, confuse A with B 反：tell A from B（区分）"
+      },
+      {
+        "term": "mourn",
+        "pos": "v. 动词",
+        "meaning": "哀悼；悼念；（为失去……而）悲伤",
+        "enExample": "They mourned the end of the summer with a quiet walk.",
+        "zhExample": "他们用一次安静的散步，送别夏天的结束。",
+        "note": "原文 What is named can be mourned：说出口的东西才可以被哀悼。搭配：mourn for/over sb（悼念某人）、mourn the loss of（哀悼失去……）；名词 mourning（哀悼期、丧服），形容词 mournful（哀伤的）。；近：grieve, lament, sorrow over 反：celebrate, rejoice"
+      },
+      {
+        "term": "set down",
+        "pos": "phr. 短语动词",
+        "meaning": "放下；把……写下；使（某人/某物）着陆或停留",
+        "enExample": "She set down the pen and felt the decision was finally made.",
+        "zhExample": "她放下笔，觉得这个决定终于落定了。",
+        "note": "原文 what is mourned can finally be set down：双关\"写下\"与\"放下\"——把情绪落于纸面，也就把它放下了。搭配：set down a rule（制定规则）、set sth down gently（轻放）。近义 put down，反义 pick up。；近：put down, lay down, write down 反：pick up, take up"
+      }
+    ]
+  }
+}
