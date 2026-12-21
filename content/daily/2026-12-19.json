@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-19",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "reread",
+      "pos": "v.",
+      "phonetic": "/ˌriːˈriːd/",
+      "meaning": "重读；再读一遍",
+      "enExample": "I reread the letter three times, each time noticing something I had missed before.",
+      "zhExample": "我把那封信读了三遍，每一遍都注意到之前漏掉的东西。",
+      "note": "re（再）+ read（读）= 重读；过去式和过去分词仍是 reread，读作 /ˌriːˈred/。"
+    },
+    {
+      "word": "annotate",
+      "pos": "v.",
+      "phonetic": "/ˈænoʊteɪt/",
+      "meaning": "批注；给……作注解",
+      "enExample": "She annotated every page of the textbook with questions and small drawings.",
+      "zhExample": "她在课本每一页都写满了问题和小图画。",
+      "note": "名词形式是 annotation（批注）；在书页空白处写的笔记叫 margin notes。"
+    },
+    {
+      "word": "browse",
+      "pos": "v.",
+      "phonetic": "/braʊz/",
+      "meaning": "浏览；随意翻阅",
+      "enExample": "I spent the rainy Saturday browsing through old books in a small shop downtown.",
+      "zhExample": "那个下雨的周六，我在市中心一家小店里随意翻旧书。",
+      "note": "browse 指没有明确目的的翻阅；browse the internet 是浏览网页，browse through books 是翻书。"
+    },
+    {
+      "word": "insight",
+      "pos": "n.",
+      "phonetic": "/ˈɪnsaɪt/",
+      "meaning": "洞察力；见解；顿悟",
+      "enExample": "The best essays offer a small insight that changes how you see an ordinary day.",
+      "zhExample": "最好的文章会给你一点小小的洞见，改变你看待平凡日子的方式。",
+      "note": "in（向内）+ sight（看）= 看得深入；insight into sth 表示「对某事的深刻理解」。"
+    },
+    {
+      "word": "absorb",
+      "pos": "v.",
+      "phonetic": "/əbˈsɔːrb/",
+      "meaning": "吸收；使全神贯注",
+      "enExample": "The novel absorbed her so completely that she missed her train stop.",
+      "zhExample": "那本小说让她看得太入迷，结果坐过了站。",
+      "note": "absorb 既指海绵吸水，也指人「被吸引住」；be absorbed in sth 表示「全神贯注于某事」。"
+    }
+  ],
+  "essay": {
+    "title": "同一本书，不同的你",
+    "author": "佚名",
+    "paragraphs": [
+      "There is a particular kind of pleasure in opening a book you have already finished. The plot holds no surprises, the ending is known, and yet the pages feel different in your hands. That is because the book has not changed; you have. A sentence you skimmed at twenty can stop you completely at thirty, not because the words grew heavier, but because you finally have the life that makes them legible.",
+      "We are taught to read for new information, as though a book were a container to be emptied once and set aside. But the best books are not containers; they are instruments that measure who is holding them. The margin notes you left years ago are a record of an earlier self — what worried you, what you believed without question, what you underlined because it sounded wise rather than because it was true.",
+      "Rereading is therefore a quiet form of autobiography. You notice which passages you now skip, and the skipping is data. You find a paragraph you once found dull and discover it has been waiting for you all along. The book becomes a mirror with a delay built in: it shows you not your face today, but the distance between your face today and the one that first read it.",
+      "So keep the books that survived your last move, even the ones you swear you will never open again. Somewhere in a season not yet arrived, you will be the person who needs that exact sentence. And when you turn to the marked page, you will understand something the younger you could only admire: that understanding is not a single event, but a relationship that deepens with every return."
+    ],
+    "translations": [
+      "翻开一本已经读完的书，有一种特别的乐趣。情节不再有悬念，结局早已知道，可书页在手里的感觉却不一样。因为书没变，变的是你。二十岁时一眼扫过的句子，三十岁时会让你彻底停下——不是因为那些字变重了，而是因为你终于拥有了让它们变得可辨读的人生。",
+      "我们被教导读书是为了获取新信息，仿佛书是一只容器，倒空一次就可以搁置一旁。但最好的书不是容器，而是丈量捧书之人的仪器。你几年前写下的页边批注，是更早那个自己的档案：什么让你忧心，什么你不假思索地相信，什么你画线是因为它听起来睿智，而不是因为它真的正确。",
+      "因此，重读是一种安静的自传。你会注意到现在跳过了哪些段落，而「跳过」本身就是数据。你找到一段曾经觉得枯燥的文字，发现它其实一直在等你。这本书变成了一面自带延迟的镜子：它照出的不是今天的你，而是今天的你和最初读它的那个你之间的距离。",
+      "所以，把那些跟着你搬过家的书留下吧，哪怕是你发誓再也不会翻开的那些。在某个尚未到来的季节里，你会成为正好需要那一句话的人。当你翻到做过标记的那页，你会懂得年轻时的自己只能仰望的事：理解从来不是一次性的事件，而是一段随着每次重逢而加深的关系。"
+    ],
+    "grammar": [
+      {
+        "point": "1. 省略关系代词的定语从句 + not...but... 原因状语从句",
+        "example": "A sentence (that) you skimmed at twenty can stop you completely at thirty, not because the words grew heavier, but because you finally have the life (that) makes them legible.",
+        "note": "结构拆解：① 两处定语从句都省略了作宾语／主语的关系代词：you skimmed (that) 中 that 作宾语可省；that makes them legible 中 that 作主语不可省。② not because A, but because B 连接两个 because 引导的原因状语从句，否定前者、肯定后者。③ make + 宾语 + 形容词（legible）是使役结构，意为「使它们变得可辨读」。 要点：关系代词作宾语时可省略，作主语时不可省；not...but... 连接的前后成分必须结构对称。 仿写：The advice (that) you ignored at twenty now makes sense — not because it changed, but because you did."
+      },
+      {
+        "point": "2. as though 引导的虚拟语气 + 不定式被动式",
+        "example": "We are taught to read for new information, as though a book were a container to be emptied once and set aside.",
+        "note": "结构拆解：① as though 引导方式状语从句，表示与现在事实相反的假设，be 动词用虚拟式 were（各人称通用）。② a container 后的 to be emptied once and set aside 是不定式被动式作后置定语：emptied 和 set 并列，共享 to be，完整形式是 to be emptied and to be set aside。 要点：as if / as though 后若所述不真实，用虚拟语气（were / had done / would do）；若可能为真，可用陈述语气。 仿写：He treats the city as though it were a map to be folded away."
+      },
+      {
+        "point": "3. 名词性从句作主语（what / which 引导） + rather than 并列",
+        "example": "The margin notes you left years ago are a record of an earlier self — what worried you, what you believed without question, what you underlined because it sounded wise rather than because it was true.",
+        "note": "结构拆解：破折号后是三个 what 引导的名词性从句，作 a record 的同位语（列举「记录」的具体内容）。第一个 what 在从句中作主语（what worried you），后两个作宾语（what you believed / underlined）。句末 because it sounded wise 与 because it was true 由 rather than 连接，形成对等比较。 要点：what = the thing that，本身已含关系词，前面不能再加 that；rather than 前后连接的成分词性／结构须一致（此处都是 because 从句）。 仿写：What excited you, what frightened you, what you kept rather than what you chose."
+      },
+      {
+        "point": "4. not A but B 结构 + 定语从句 + 比较级",
+        "example": "It shows you not your face today, but the distance between your face today and the one that first read it ... a relationship that deepens with every return.",
+        "note": "结构拆解：① not A but B（不是 A，而是 B）连接两个并列宾语：your face today 与 the distance。② the one 替代 the face，后接 that 引导的定语从句（that first read it），that 作主语不可省。③ a relationship 后同样是 that 引导的定语从句，谓语 deepens 用一般现在时，with every return 作方式状语表示「随着每一次回来」。 要点：not...but... 连接的成分必须对称；the one 是常见的替代词，避免重复前文名词；with + 名词短语可表示伴随或原因（with every return＝每次回来时）。 仿写：It measures not what you know, but the distance between what you knew and what you can now see."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "skim",
+        "pos": "v. 动词",
+        "meaning": "略读；扫读；掠过（表面）",
+        "enExample": "He skimmed the report and missed the one line that mattered.",
+        "zhExample": "他草草扫了报告，漏掉了最关键的那一行。",
+        "note": "原文 A sentence you skimmed at twenty：skim 指快速浏览以获取大意，与 scan（扫读找特定信息）、read closely（细读）相对。搭配：skim through a book（略读一本书）、skim the surface（只触及表面）。；近：glance over, browse, scan 反：study, read closely, pore over"
+      },
+      {
+        "term": "legible",
+        "pos": "adj. 形容词",
+        "meaning": "（字迹、文字）清晰可辨的；易读的",
+        "enExample": "Her handwriting was barely legible, even to herself.",
+        "zhExample": "她的字迹连她自己都快认不出来了。",
+        "note": "原文 the life that makes them legible：把「人生经历」比作让字迹可辨的条件。名词 legibility（清晰度），副词 legibly，反义 illegible（难以辨认的）。区别 readable：readable 侧重「内容值得一读」，legible 侧重「字形看得清」。；近：readable, clear, decipherable 反：illegible, blurred, indecipherable"
+      },
+      {
+        "term": "as though",
+        "pos": "conj. 连词短语",
+        "meaning": "仿佛；好像（引导方式状语从句）",
+        "enExample": "He spoke as though he had all the answers.",
+        "zhExample": "他说起话来仿佛答案尽在掌握。",
+        "note": "原文 as though a book were a container：与 as if 同义，此处用虚拟语气 were（与现在事实不符）。搭配：as though / as if + 从句；it seems as though...（看起来好像……）。口语中 as if 更常见，as though 略正式。；近：as if, as though, like（口语） 反：in fact, actually"
+      },
+      {
+        "term": "container",
+        "pos": "n. 名词",
+        "meaning": "容器；集装箱；容纳物之物",
+        "enExample": "Treat the classroom as a container of facts, and you miss the point.",
+        "zhExample": "把教室当成装事实的容器，你就抓不住重点。",
+        "note": "原文 a book were a container to be emptied once：作者用 container 比喻「书是装信息的容器」，随即否定这一看法。搭配：a container of / for sth（……的容器）、container ship（集装箱货轮）。；近：vessel, receptacle, holder 反：process, relationship（此处语境中的反义概念）"
+      },
+      {
+        "term": "set aside",
+        "pos": "phr. 短语动词",
+        "meaning": "把……放到一边；搁置；留出（时间、钱）",
+        "enExample": "Set aside ten minutes each evening for reading.",
+        "zhExample": "每晚留出十分钟来读书。",
+        "note": "原文 emptied once and set aside：set aside 在文中是「搁置不用」。另两个高频义：留出（set aside an hour for reading 留出一小时读书）、撤销（set aside a decision 撤销判决）。；近：put aside, shelve, reserve 反：take up, resume, keep at"
+      },
+      {
+        "term": "margin notes",
+        "pos": "n. 名词短语",
+        "meaning": "页边批注；傍注（写在书页空白处的话）",
+        "enExample": "Her margin notes were more interesting than the text itself.",
+        "zhExample": "她的页边批注比正文还有意思。",
+        "note": "原文 The margin notes you left years ago：margin 是「页边空白、边缘」。搭配：in the margin（在页边）、margin note / marginalia（页边批注）。作者把它们比作「记录早期自我的档案」。；近：annotations, marginalia, notes in the margin 反：clean copy（无批注的干净本）"
+      },
+      {
+        "term": "without question",
+        "pos": "phr. 介词短语",
+        "meaning": "不假思索地；毫无疑问地",
+        "enExample": "He accepted the verdict without question.",
+        "zhExample": "他毫不质疑地接受了那个裁决。",
+        "note": "原文 what you believed without question：作状语修饰 believed，强调「不加质疑地接受」。同义：unquestioningly、without a second thought。反义：with skepticism、critically。；近：unquestioningly, without a doubt, implicitly 反：critically, skeptically"
+      },
+      {
+        "term": "underline",
+        "pos": "v. 动词",
+        "meaning": "在……下面画线；强调；凸显",
+        "enExample": "The incident underlined how fragile the plan really was.",
+        "zhExample": "那件事凸显了计划有多脆弱。",
+        "note": "原文 what you underlined because it sounded wise：字面「画线」，引申为「强调」。搭配：underline a sentence（给句子画线）、underline the importance of（强调……的重要性）。名词 underlining。；近：highlight, emphasize, underscore 反：ignore, overlook"
+      },
+      {
+        "term": "dull",
+        "pos": "adj. 形容词",
+        "meaning": "枯燥的；乏味的；（感官）迟钝的；（光、色）暗淡的",
+        "enExample": "What was dull at fifteen can be startling at thirty.",
+        "zhExample": "十五岁觉得乏味的东西，三十岁可能会感到震惊。",
+        "note": "原文 a paragraph you once found dull：find + 宾语 + 形容词（宾语补足语）。dull 在此指「觉得无聊」，不是「愚蠢」（那是 dull-witted）。比较：boring 侧重令人厌烦，dull 侧重缺乏生气与趣味。；近：boring, tedious, uninspiring 反：lively, gripping, fascinating"
+      },
+      {
+        "term": "all along",
+        "pos": "phr. 副词短语",
+        "meaning": "一直；始终；从一开始就",
+        "enExample": "The answer was in front of me all along.",
+        "zhExample": "答案一直就在我眼前。",
+        "note": "原文 it has been waiting for you all along：all along 常与完成时态或过去时态连用，强调「事情一直如此，只是你现在才发现」。位置多在句末。区别 all the way（一路上、完全地）。；近：all the time, from the start, all this while 反：only now, at last"
+      },
+      {
+        "term": "survive",
+        "pos": "v. 动词",
+        "meaning": "幸存；留存下来；比……活得久",
+        "enExample": "Only two books survived the move across the country.",
+        "zhExample": "搬到另一个州后，只剩两本书留了下来。",
+        "note": "原文 the books that survived your last move：指「搬了几次家仍保留下来的书」——被你舍不得扔掉。survive 作及物动词时后面直接接灾难（survive the crash），不加 from。名词 survival，幸存者 survivor。；近：last, endure, remain 反：perish, discard, lose"
+      },
+      {
+        "term": "swear",
+        "pos": "v. 动词",
+        "meaning": "发誓；断言；咬定（某事是真的）",
+        "enExample": "She swore she would never reread it — and she has, twice.",
+        "zhExample": "她发誓再也不会重读——结果已经读了两次。",
+        "note": "原文 even the ones you swear you will never open again：swear 后接宾语从句，表示「信誓旦旦地说」。过去式 swore，过去分词 sworn。搭配：swear to do（发誓做）、swear by（极其信任）、swear at（咒骂）。；近：vow, pledge, insist 反：deny, doubt, retract"
+      },
+      {
+        "term": "deepen",
+        "pos": "v. 动词",
+        "meaning": "加深；深化；变得更深",
+        "enExample": "Each conversation deepened their friendship.",
+        "zhExample": "每一次交谈都让他们的友谊更深。",
+        "note": "原文 a relationship that deepens with every return：deep 的动词形式，既可作及物（deepen one's understanding 加深理解），也可作不及物（the bond deepened 纽带加深）。同类构词：wide → widen、strong → strengthen、broad → broaden。；近：intensify, strengthen, grow 反：weaken, shallow（使变浅）, fade"
+      }
+    ]
+  }
+}

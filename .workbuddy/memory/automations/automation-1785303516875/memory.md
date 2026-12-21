@@ -380,3 +380,12 @@
 - ✅ 部署成功（无人值守）：wrangler Uploaded 16 files (1517 already uploaded)、Deployment complete（61f1e286.dailyecho.pages.dev）；git 新提交 7ed31e0「chore: 同步每日英语内容 2026-12-20」已推送 GitHub main。
 - 线上核验：/daily/2026-12-20.html(200,24375B)、/audio/2026-12-20_essay.mp3(200,607536B)、首页(200,5704B) 均与本地一致。三方（content/daily / dist / 线上）水位推进至 2026-12-20。
 - 无报错，无遗留未发布内容。历史缺口 12-18、12-19 两日 content/daily 中仍不存在（12-17 直接跳 12-20），疑上游断更，本自动化只「有源才合」未补。
+
+## 2026-12-21 21:10 (GMT+8) 执行
+- 运行 `node sync.js`（秒级，exit 0）：stdout「📭 无新内容，跳过构建与部署。」stderr 空。
+- 交叉核验确认为并发执行导致的正确幂等跳过（同 12-06/08/11/15/17/20 款）：12-21 源三件套（essay html+mp3、words json）已由另一并发执行在 21:12 完成合并+构建+部署+提交——git 最新 570771a「chore: 同步每日英语内容 2026-12-21」，main 与 origin/main 同步、工作区干净。
+- 12-21 内容完整：美文《最长的夜之后》+ 5 词（stretch/jog/dumbbell/treadmill/endurance）；11 个 mp3 全部非 0 字节（essay 451440B + 10 词音频 25~40KB）。
+- 三方水位：content/daily 与 dist/daily 均 131 个、最大日期同为 2026-12-21；全站 0 字节 mp3 = 0。
+- 线上核验：/daily/2026-12-21.html(200,24517B)、/audio/2026-12-21_essay.mp3(200,451440B)、首页(200,5604B) 均与本地一致。
+- 本次未合并新日期、未构建、未部署、未改 JSON/站点代码。无报错，无遗留未发布内容。
+- ⚠️ 历史缺口：12-18、12-19 两日全盘无源仍未补（12-17 直接跳 12-20），本自动化只「有源才合」未补。

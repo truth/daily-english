@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-18",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "weary",
+      "pos": "adj.",
+      "phonetic": "/ˈwɪri/",
+      "meaning": "疲惫的；厌倦的",
+      "enExample": "After a long week of deadlines, she was too weary to cook and ordered soup instead.",
+      "zhExample": "在赶了一周的最后期限后，她累得做不动饭，干脆点了汤。",
+      "note": "weary 指「筋疲力尽的」，比 tired 更书面；也可作动词，weary of sth 表示「厌倦某事」。"
+    },
+    {
+      "word": "nap",
+      "pos": "n./v.",
+      "phonetic": "/næp/",
+      "meaning": "小睡；打盹",
+      "enExample": "A twenty-minute nap after lunch can restore your focus for the rest of the afternoon.",
+      "zhExample": "午饭后小睡二十分钟，能让你一下午都保持专注。",
+      "note": "nap 专指白天的短时间睡眠；take a nap 是固定搭配，别说 sleep a nap。"
+    },
+    {
+      "word": "recharge",
+      "pos": "v.",
+      "phonetic": "/ˌriːˈtʃɑːrdʒ/",
+      "meaning": "充电；恢复精力",
+      "enExample": "I went to the coast for the weekend to recharge before the new project began.",
+      "zhExample": "新项目开始前，我去海边过周末给自己充充电。",
+      "note": "re（再）+ charge（充电）= 重新蓄能；既可指给设备充电，也可比喻人恢复精力。"
+    },
+    {
+      "word": "restless",
+      "pos": "adj.",
+      "phonetic": "/ˈrestləs/",
+      "meaning": "坐立不安的；无法安睡的",
+      "enExample": "He spent a restless night worrying about the meeting the next morning.",
+      "zhExample": "他一整晚辗转反侧，担心第二天早上的会议。",
+      "note": "rest（休息）+ less（无）= 得不到休息的；a restless night 指「不眠之夜」。"
+    },
+    {
+      "word": "unwind",
+      "pos": "v.",
+      "phonetic": "/ˌʌnˈwaɪnd/",
+      "meaning": "放松；解压；解开（缠绕物）",
+      "enExample": "After work, I like to unwind with a walk and some music, without checking my phone.",
+      "zhExample": "下班后，我喜欢散散步、听听音乐来放松，不看手机。",
+      "note": "un（解开）+ wind（缠绕）= 把拧紧的发条松开；unwind after work 是常见搭配。"
+    }
+  ],
+  "essay": {
+    "title": "忙碌不是勋章，休息不是欠债",
+    "author": "佚名",
+    "paragraphs": [
+      "We have made a strange bargain with rest. We treat it as something to be earned — a reward at the end of a long list of finished tasks, a small allowance granted only when the day has been sufficiently productive. By that logic, a tired person has not failed to rest; they have failed to work enough to deserve it. The equation is backwards, and we feel its cost in the tightness of our shoulders.",
+      "Rest is not the absence of work. It is a different kind of work: the quiet labor of repair. Muscle grows in the hours after lifting, not during the lift itself. Memory settles while we sleep, not while we reread. Even a machine needs to cool down before it can run again at full speed. To skip rest is not to gain time; it is to borrow energy from a future version of yourself, with interest.",
+      "This is why the most useful question at the end of a long week is not \"What else can I squeeze in?\" but \"What would let me stop well?\" A walk without a podcast. A meal eaten without a screen. An hour of sleep that you do not apologize for. These are not indulgences; they are the maintenance that keeps the whole structure standing. Neglect them long enough, and the structure will make the decision for you.",
+      "So tonight, let the week end without a trial. You do not need to prove how busy you were. Put the list down, let the unread messages wait, and give your body the one thing it has been asking for in the only language it has — a slower breath, an earlier light, a morning you can meet without dread. Rest is not what happens after the work. It is part of the work."
+    ],
+    "translations": [
+      "我们和休息做了一笔奇怪的交易。我们把它当成需要「挣来」的东西——一长串任务完成后的奖赏，只有当这一天足够高效时才被批准的一点点配额。按那种逻辑，一个疲惫的人不是没休息好，而是工作得还不够、还不配休息。这个等式是反的，而它的代价，就藏在我们紧绷的肩膀里。",
+      "休息不是工作的缺席。它是另一种工作：一种安静的修复之力。肌肉在举铁之后的几小时里生长，不是在举起的那一刻。记忆在我们睡觉时沉淀，不是在重读时。连机器都需要冷却，才能再次全速运转。跳过休息并不是省下时间，而是向未来的自己借能量——还要付利息。",
+      "所以，漫长一周结束时最有用的问题不是「我还能再塞进什么？」，而是「怎样才算好好停下来？」一次不带播客的散步，一顿不看着屏幕的饭，一段你不必道歉的睡眠。这些不是放纵，而是让整座结构不倒的维护。忽视它们够久，结构会替你做决定。",
+      "所以今晚，让这一周不被审判地结束。你不需要证明自己有多忙。把清单放下，让未读消息等着，用身体唯一会用的语言，给它一直想要的那件东西——更慢的呼吸，更早熄的灯，一个你能坦然迎上去的清晨。休息不是工作之后才发生的事。它就是工作的一部分。"
+    ],
+    "grammar": [
+      {
+        "point": "1. 不定式被动式作后置定语（something to be earned）",
+        "example": "We treat it as something to be earned — a reward at the end of a long list of finished tasks, a small allowance granted only when the day has been sufficiently productive.",
+        "note": "结构拆解：不定式的被动式 to be + 过去分词 作后置定语，修饰 something，表示「有待被……的东西」。主动形式是 something to earn，但这里强调「休息被我们当成需要挣来的」，故用被动。后面两个名词短语 a reward... / a small allowance... 是同位语，进一步解释 something。 要点：当不定式与被修饰词构成被动关系、且动作尚未发生时，用 to be done：a meeting to be held（将要举行的会议）、a problem to be solved（待解决的问题）。 仿写：Treat rest as a need to be met, not a prize to be won."
+      },
+      {
+        "point": "2. 分号连接的转折并列句 + enough to do 结构",
+        "example": "By that logic, a tired person has not failed to rest; they have failed to work enough to deserve it.",
+        "note": "结构拆解：分号 ; 连接两个独立但语义对照的分句：has not failed to rest（不是没能休息）／they have failed to work enough to deserve it（是没能工作到配得上休息）。第二分句中 work enough to deserve it 是 形容词／副词 enough + 不定式 结构，不定式作结果状语，表示「足够到可以做某事」。 要点：fail to do 表示「未能做到」；enough 修饰形容词或副词时必须后置（work hard enough，不是 enough hard），修饰名词时前置（enough time）。 仿写：He did not fail to try; he failed to prepare enough to succeed."
+      },
+      {
+        "point": "3. while 引导时间状语从句 + not...but... 对比并列",
+        "example": "Muscle grows in the hours after lifting, not during the lift itself. Memory settles while we sleep, not while we reread. Even a machine needs to cool down before it can run again at full speed.",
+        "note": "结构拆解：① while 引导时间状语从句，强调「在……期间」，此处 compared with 的意味很强：while we sleep / not while we reread 形成对称对照。② not during... / not while... 是省略后的对比成分，承接前句的肯定陈述，属于修辞上的 not A, but B 变体（先肯定，再否定常见误解）。③ before 引导时间状语从句，主句 needs 用一般现在时。 要点：while 从句的主语与主句不同时不可省略；while 还可表让步（「虽然」）或对比（「而」），需结合语境判断。 仿写：Ideas clarify while we walk, not while we stare at a blank page."
+      },
+      {
+        "point": "4. 祈使句 + and + 陈述句（条件隐含结构）",
+        "example": "Neglect them long enough, and the structure will make the decision for you.",
+        "note": "结构拆解：「祈使句 + and + 陈述句（常用一般将来时）」相当于一个隐含条件的复合句：If you neglect them long enough, the structure will...。祈使句部分常带 long enough / once more 等时长或程度状语，加强「只要继续这样」的意味。 要点：同类结构：Work hard, and you will succeed.（＝If you work hard, you will succeed.）；对比「祈使句 + or + 陈述句」表示「否则」：Hurry up, or you will miss the train. 仿写：Ignore the warning signs long enough, and your body will speak for you."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "make a bargain with",
+        "pos": "phr. 固定搭配",
+        "meaning": "与……做交易；和……达成（往往暗含不妥的）约定",
+        "enExample": "He made a bargain with himself: one more hour of work, then bed.",
+        "zhExample": "他跟自己做了笔交易：再工作一小时，然后就睡觉。",
+        "note": "原文 We have made a strange bargain with rest：bargain 作名词是「交易、讨价还价」，作动词是「讨价还价」。搭配：strike a bargain（成交）、a good bargain（划算的买卖）。这里用 strange 点出这笔「交易」其实不合理。；近：strike a deal with, cut a deal with 反：refuse terms"
+      },
+      {
+        "term": "earn",
+        "pos": "v. 动词",
+        "meaning": "挣得；赢得；值得获得",
+        "enExample": "Rest is a need, not a prize you have to earn.",
+        "zhExample": "休息是需求，不是你必须挣来的奖品。",
+        "note": "原文 something to be earned：不定式被动式作后置定语，「需要被挣来的东西」。earn 不只指挣钱，也指「凭表现赢得」：earn trust（赢得信任）、earn a place（争得一席之地）。名词 earner，形容词 earned。；近：deserve, gain, win 反：lose, forfeit"
+      },
+      {
+        "term": "allowance",
+        "pos": "n. 名词",
+        "meaning": "配额； allowance 限额；补贴；（给孩子或动物的）零用钱／定量",
+        "enExample": "She allowed herself a small allowance of screen time after dinner.",
+        "zhExample": "她只允许自己晚饭后看一小会儿屏幕。",
+        "note": "原文 a small allowance granted only when...：把休息比作「被批准的一点点配额」，带讽刺意味。常见搭配：make an allowance for（考虑到、为……留余量）、daily allowance（每日津贴）。；近：quota, ration, stipend 反：plenty, abundance"
+      },
+      {
+        "term": "sufficiently",
+        "pos": "adv. 副词",
+        "meaning": "足够地；充分地",
+        "enExample": "The evidence was sufficiently strong to change his mind.",
+        "zhExample": "证据足够有力，改变了他的想法。",
+        "note": "原文 the day has been sufficiently productive：sufficiently 修饰形容词 productive，置于其前。形容词 sufficient（足够的），反义 insufficient。区别 enough：enough 通常放在被修饰的形容词／副词之后（productive enough），而 sufficiently 必须前置。；近：adequately, enough, amply 反：barely, scarcely"
+      },
+      {
+        "term": "by that logic",
+        "pos": "phr. 逻辑连接语",
+        "meaning": "按那种逻辑；照此推理",
+        "enExample": "By that logic, we should never eat because we might get hungry again.",
+        "zhExample": "按那种逻辑，我们就不该吃饭，因为还可能再饿。",
+        "note": "原文 By that logic, a tired person has not failed to rest...：用于顺着对方（这里是我们自己的错误观念）的逻辑往下推，以显露其荒谬。类似表达：by that reasoning、following that logic、by the same token。；近：by that reasoning, following that logic 反：on the contrary"
+      },
+      {
+        "term": "the absence of",
+        "pos": "phr. 名词短语",
+        "meaning": "缺乏；没有；不在场",
+        "enExample": "In the absence of evidence, we should not jump to conclusions.",
+        "zhExample": "在缺乏证据时，我们不该急着下结论。",
+        "note": "原文 Rest is not the absence of work：absence 是 absent（缺席的）的名词形式。搭配：in the absence of（在……缺席／缺乏时）、absence from work（缺勤）。作者用这个短语推翻「休息＝不工作」的误解。；近：lack of, shortage of, absence of 反：presence of, abundance of"
+      },
+      {
+        "term": "repair",
+        "pos": "n./v. 名词／动词",
+        "meaning": "修复；修理；修补（也可指恢复健康或关系）",
+        "enExample": "Sleep is the body's nightly repair work.",
+        "zhExample": "睡眠是身体每晚的修复工程。",
+        "note": "原文 the quiet labor of repair：of 后接抽象名词，指「修复这一安静的劳作」。搭配：in repair（状况良好）、under repair（在修理中）、repair a relationship（修复关系）。比 fix 更正式。；近：fix, mend, restore 反：damage, break, wreck"
+      },
+      {
+        "term": "with interest",
+        "pos": "phr. 介词短语",
+        "meaning": "附带利息地；（听、看）兴致勃勃地",
+        "enExample": "Skipping sleep is borrowing time with interest.",
+        "zhExample": "熬夜是带利息地借时间。",
+        "note": "原文 borrow energy from a future version of yourself, with interest：字面「带利息地」，把透支精力比作借钱。另一个常见义是「饶有兴趣地」：watch with interest（兴致勃勃地看）。这里显然是前者。；近：at interest, with extra cost 反：interest-free（无息的）"
+      },
+      {
+        "term": "squeeze in",
+        "pos": "phr. 短语动词",
+        "meaning": "挤出时间；硬塞进（日程、空间）",
+        "enExample": "I squeezed in a quick walk before the call.",
+        "zhExample": "我在电话会议前挤时间快速散了个步。",
+        "note": "原文 What else can I squeeze in?：squeeze 本义是「挤压」，引申为「在紧张安排里挤进一件事」。搭配：squeeze in a meeting（挤时间开会）、squeeze into a crowded lift（挤进拥挤的电梯）。；近：fit in, cram in, wedge in 反：leave out, drop"
+      },
+      {
+        "term": "indulgence",
+        "pos": "n. 名词",
+        "meaning": "放纵；沉溺；纵容；（也指）享受的乐事",
+        "enExample": "A hot bath after a long day is a small indulgence she allows herself.",
+        "zhExample": "漫长一天后泡个热水澡，是她允许自己的小小享受。",
+        "note": "原文 These are not indulgences; they are the maintenance...：动词 indulge（放纵、纵容），形容词 indulgent（放纵的、宽容的）。搭配：guilty indulgence（带负罪感的享受）、indulge in（沉溺于）。；近：luxury, extravagance, self-indulgence 反：necessity, restraint"
+      },
+      {
+        "term": "neglect",
+        "pos": "v./n. 动词／名词",
+        "meaning": "忽视；疏于照顾；玩忽",
+        "enExample": "Neglect your health long enough, and it will demand your attention.",
+        "zhExample": "忽视健康够久，它就会来要求你的注意。",
+        "note": "原文 Neglect them long enough, and the structure will make the decision for you.：祈使句 + and + 陈述句，表示「只要……就会……」。搭配：neglect one's duties（玩忽职守）、neglect to do（疏于做某事）。形容词 neglected（被忽视的）、negligent（疏忽的）。；近：ignore, overlook, disregard 反：attend to, care for, nurture"
+      },
+      {
+        "term": "without dread",
+        "pos": "phr. 介词短语",
+        "meaning": "毫无畏惧地；不再惴惴不安地",
+        "enExample": "She opened the email without dread this time.",
+        "zhExample": "这一次，她毫无负担地打开了那封邮件。",
+        "note": "原文 a morning you can meet without dread：dread 作名词是「恐惧、忧虑」，作动词是「畏惧、极不愿做」。搭配：dread doing sth（害怕做某事）、in dread of（害怕……）。without dread 是作者自造的搭配，反衬常见的 with dread（忐忑地）。；近：fearlessly, without anxiety, at ease 反：with dread, in fear"
+      }
+    ]
+  }
+}
