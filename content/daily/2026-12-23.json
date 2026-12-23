@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-23",
+  "title": "每日一词一文",
+  "words": [
+    {
+      "word": "hanger",
+      "pos": "n.",
+      "phonetic": "/ˈhæŋər/",
+      "meaning": "衣架；挂东西的人",
+      "enExample": "She hung her coat on a hanger and placed it in the closet.",
+      "zhExample": "她把外套挂在衣架上，放进了衣柜。",
+      "note": "hang（悬挂）+ er = 衣架；clothes hanger 就是日常说的衣架。"
+    },
+    {
+      "word": "shelf",
+      "pos": "n.",
+      "phonetic": "/ʃelf/",
+      "meaning": "搁板；架子；一层",
+      "enExample": "Please put the books back on the shelf after you finish reading.",
+      "zhExample": "看完后请把书放回架子上。",
+      "note": "shelf 是架子的一块搁板，复数 shelves 变 f 为 v；a shelf of books 就是一架书。"
+    },
+    {
+      "word": "basket",
+      "pos": "n.",
+      "phonetic": "/ˈbæskɪt/",
+      "meaning": "篮子；筐；一篮之量",
+      "enExample": "I put the dirty clothes in a basket and took them to the laundry room.",
+      "zhExample": "我把脏衣服放进篮子，带去了洗衣房。",
+      "note": "常与事物搭配：shopping basket（购物篮）、laundry basket（洗衣篮）、basket of fruit（一篮水果）。"
+    },
+    {
+      "word": "tidy",
+      "pos": "adj./v.",
+      "phonetic": "/ˈtaɪdi/",
+      "meaning": "整洁的；整理；收拾",
+      "enExample": "Please tidy your desk before you leave the office.",
+      "zhExample": "离开办公室前请把桌面收拾整洁。",
+      "note": "tidy up 是常用短语，表示收拾、整理；a tidy room 就是整洁的房间。"
+    },
+    {
+      "word": "storage",
+      "pos": "n.",
+      "phonetic": "/ˈstɔːrɪdʒ/",
+      "meaning": "储存；储藏；存储空间",
+      "enExample": "We bought a small cabinet to provide extra storage for our kitchen tools.",
+      "zhExample": "我们买了一个小柜子，为厨房用具增加储物空间。",
+      "note": "store（储存）+ age = 储存；data storage 是数据存储，storage space 是储物空间。"
+    }
+  ],
+  "essay": null
+}
