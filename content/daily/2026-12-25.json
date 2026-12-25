@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-25",
+  "title": "每日一词一文",
+  "words": [],
+  "essay": {
+    "title": "被看见，是最贵的礼物",
+    "author": "佚名",
+    "paragraphs": [
+      "We are taught to judge a gift by its price, its size, and the paper it arrives in. By that measure, a scarf folded in an old box can look like an apology. Yet anyone who has kept a small, odd present for twenty years knows the wrapping was never the point. What lasts is the sudden proof that someone was paying attention.",
+      "Think of the gifts that survive every move: a chipped mug from a sister who remembers how you take your tea, a pressed leaf from a walk you almost forgot, a note tucked into a book exactly where you would open it. None could be bought in a hurry. Each says, quietly, I noticed the shape of your days when you were not asking to be noticed.",
+      "That is why the finest presents are slightly embarrassing to receive. They name us more accurately than we name ourselves. We think of ourselves as practical, and someone hands us a box of paints; we think we have outgrown small comforts, and someone brings the very soup we loved as children. For a moment we are seen not as we intend to appear, but as we are — and being seen, truly, is a kind of shelter.",
+      "So this Christmas, do not measure what you give by what it costs. Ask instead what it proves you have noticed. A remembered phrase, an hour of undivided time, a letter in your own handwriting: these are the gifts that need no receipt. Long after the ribbons are swept away, they stay in the house like a lamp left on for someone still finding their way home."
+    ],
+    "translations": [
+      "我们从小被教着用价格、尺寸和包装纸来评判一件礼物。照这个标准，一条折在旧盒子里的围巾，看上去倒像一句道歉。可但凡有人把一件不起眼的小礼物留了二十年，就会明白：包装从来不是重点。真正留得住的，是那一瞬间的确证——有人曾认真留意过你。",
+      "想想那些历经一次次搬家仍被留下的礼物：一只缺了口的杯子，来自记得你喝茶放多少糖的姐姐；一片压平的书签叶，来自一趟你几乎已经忘掉的散步；一张字条，恰好夹在书里你会翻开的那一页。它们没有一件是匆忙间买得来的。每一件都轻轻说着同一句话：在你并未要求被看见的时候，我留意过你日子的模样。",
+      "也正因如此，最用心的礼物收到时反而会让人有些不好意思。它们比我们自己更准确地叫出了我们的名字。我们自认务实，有人却递来一盒颜料；我们以为早已长大、不再需要那些小小的慰藉，有人却端来童年时最爱喝的那碗汤。有那么一瞬，我们被看见了——不是照着我们希望呈现的样子，而是照着我们本来的样子。而真正被看见，本身就是一处栖身之所。",
+      "所以这个圣诞节，别用花费去衡量你送出的东西。不妨问问：它证明了你留意到了什么？一句被记住的话、一个小时不分心的陪伴、一封亲笔写下的信——这些都是不需要收据的礼物。等彩带被扫走很久以后，它们仍会留在屋里，像一盏为某个仍在找回家路的人亮着的灯。"
+    ],
+    "grammar": [
+      {
+        "point": "1. what 主语从句 + 抽象名词的同位语从句",
+        "example": "What lasts is the sudden proof that someone was paying attention.",
+        "note": "结构拆解：① What lasts 是 what 引导的主语从句，what 在从句中作主语，等于 the thing that lasts，整体视为单数，故谓语用 is；② the sudden proof 是表语，后接 that 同位语从句，具体说明 \"proof（确证）\" 的内容是什么——that 不做成分、不可省，区别于定语从句；③ 从句用过去进行时 was paying attention，把\"留意\"还原成过去那段持续的动作，比 paid attention 更温柔。 要点：同位语从句常跟在 fact / proof / news / belief / hope 等抽象名词后，that 只起连接作用；而定语从句中 that 要充当主语或宾语。 仿写：What remains is the quiet certainty that someone remembered.（留下来的，是有人记得这件事的安静确证。）"
+      },
+      {
+        "point": "2. 三层定语叠加：who 定从套 how 宾从 + 省略关系词定从 + 过去分词短语 + where 状从",
+        "example": "Think of the gifts that survive every move: a chipped mug from a sister who remembers how you take your tea, a pressed leaf from a walk (that) you almost forgot, a note tucked into a book exactly where you would open it. None could be bought in a hurry.",
+        "note": "结构拆解：① 冒号后三项平行名词短语，修饰方式层层变换以免呆板；② 第一项 who remembers how you take your tea 是 who 引导的定语从句，内部又嵌套 how 引导的宾语从句（陈述语序，不用倒装）；③ 第二项 (that) you almost forgot 省略了作宾语的关系代词，修饰 walk；④ 第三项 tucked into a book 是过去分词短语作后置定语（= which was tucked into...），其后 where you would open it 为地点状语从句，精确描摹\"恰好在你翻开的那页\"；⑤ 末句 could be bought 为含情态动词的被动语态，主语 None 指\"这些礼物中没有一件\"。 要点：名词后可叠加\"介词短语 + 定语从句 + 分词短语\"多重后置修饰；关系代词作宾语可省，作主语不可省。 仿写：A note slipped into a pocket where you would find it days later."
+      },
+      {
+        "point": "3. 比较状语从句 + 分号并列对照 + the very 强调 + not...but 并列与动名词主语",
+        "example": "They name us more accurately than we name ourselves. We think of ourselves as practical, and someone hands us a box of paints; we think we have outgrown small comforts, and someone brings the very soup (that) we loved as children. For a moment we are seen not as we intend to appear, but as we are — and being seen, truly, is a kind of shelter.",
+        "note": "结构拆解：① more accurately than we name ourselves 是比较状语从句，前后同名动词 name 形成镜像对照；② 分号连接两组对称的 \"We think...; and someone brings...\"，the very soup 用 the very 强调\"正是那一碗\"，后接省略关系代词的定语从句 (that) we loved as children；③ not as..., but as... 连接两个并列的 as 方式状语从句，构成\"我们以为的样子 vs 我们本来的样子\"的转折；④ 破折号后 being seen 是动名词的被动式作主语（being + 过去分词），truly 为插入语，谓语用单数 is。 要点：动名词作主语表抽象行为，被动式须用 being done（不可用 been done）；not...but... 连接平行成分时前后结构须一致（此处均为 as 从句）。 仿写：Being understood, quietly, is more than we dare to ask for."
+      },
+      {
+        "point": "4. 双 what 宾语从句 + 定语从句 + Long after 时间状从 + 过去分词与现在分词后置定语",
+        "example": "So this Christmas, do not measure what you give by what it costs. Ask instead what it proves you have noticed ... Long after the ribbons are swept away, they stay in the house like a lamp left on for someone still finding their way home.",
+        "note": "结构拆解：① 首句否定祈使句中，介词 by 前后各有一个 what 引导的宾语从句（what you give 作 measure 的宾语，what it costs 作 by 的介词宾语）；② Ask 后又接一个 what 宾从 what it proves you have noticed，其中 proves 后是省略 that 的宾语从句，层层递进；③ Long after 引导时间状语从句，后接被动 are swept away，强调\"彩带被扫走很久之后\"；④ like a lamp... 是介词短语作比喻状语，left on 为过去分词短语后置定语（= that is left on，含被动），still finding their way home 为现在分词短语后置定语（= who are still finding...，含主动进行），一被动一主动相映成趣。 要点：what 从句兼具\"连接 + 充当成分\"双重身份，等于 the thing(s) that；分词作后置定语时，主动/进行用 doing，被动/完成用 done。 仿写：Long after the noise fades, a kind word stays like a window left open for someone still finding their way."
+      }
+    ],
+    "vocab": [
+      {
+        "term": "by that measure",
+        "pos": "phr. 固定搭配",
+        "meaning": "按那个标准／照那种衡量方式",
+        "enExample": "By that measure, a quiet life is no less successful than a famous one.",
+        "zhExample": "照这个标准，安静的人生并不比声名显赫的人生逊色。",
+        "note": "原文 By that measure, a scarf folded in an old box can look like an apology：measure 在这里是名词\"尺度、标准\"，by 引出评判依据。同源表达：by any measure（无论按什么标准）、by every measure（各项指标都）、the measure of sth（……的尺度）。注意与动词短语 measure A by B（用 B 衡量 A）呼应记忆。；近：by that standard, by that criterion, in that light 反：regardless of, setting aside"
+      },
+      {
+        "term": "odd",
+        "pos": "adj. 形容词",
+        "meaning": "不起眼的；零碎的；有点古怪的",
+        "enExample": "She kept an odd little stone on her desk for thirty years.",
+        "zhExample": "她把一块不起眼的小石头在桌上放了三十年。",
+        "note": "原文 a small, odd present：不是\"奇怪的礼物\"这种贬义，而是\"不值钱、不按常理、却让人记挂的小物件\"，带温柔的亲昵感。常见搭配：odd jobs（零工）、odd moments（零星时间）、an odd sort of comfort（说不上来的安慰）；the odd one out（不合群的那个）。；近：quirky, peculiar, humble, unassuming 反：ordinary, conventional, grand"
+      },
+      {
+        "term": "survive every move",
+        "pos": "phr. 动词短语",
+        "meaning": "历经每一次搬家／变故仍被保留下来",
+        "enExample": "The only thing that survived every move was a notebook of his grandmother's recipes.",
+        "zhExample": "唯一陪她熬过每次搬家的，是一本祖母的食谱手记。",
+        "note": "原文 the gifts that survive every move：survive 作及物动词，宾语是\"险些被丢弃／遗失的经历\"，意为\"挺过、留存下来\"，比 last 更有\"劫后余生\"的质感。同类：survive a fire / a breakup / the winter；名词 survival，幸存者 survivor。；近：outlast, endure, weather, live through 反：be discarded, be lost, perish"
+      },
+      {
+        "term": "chipped",
+        "pos": "adj. 过去分词形容词",
+        "meaning": "磕出缺口的；有崩瓷的",
+        "enExample": "He refused to replace the chipped mug; it was the one his sister gave him.",
+        "zhExample": "他不肯换掉那只豁了口的杯子，那是姐姐送的。",
+        "note": "原文 a chipped mug：由 chip（v. 崩掉一小块／n. 碎片）的过去分词转化而来，专指杯沿、碗边、漆面被磕掉一小角。搭配：a chipped cup / plate / painted door；动词短语 chip away at 另有\"一点点削弱\"的比喻义（chip away at one's confidence）。；近：cracked, nicked, worn, damaged 反：intact, pristine, flawless"
+      },
+      {
+        "term": "tuck ... into",
+        "pos": "phr. 短语动词",
+        "meaning": "把……塞进／夹进（某个狭小或妥帖的位置）",
+        "enExample": "She tucked a ticket into my coat pocket before I noticed.",
+        "zhExample": "我还没察觉，她已把一张票悄悄塞进我外套口袋。",
+        "note": "原文 a note tucked into a book exactly where you would open it：tuck 强调\"轻手轻脚地塞好、掖好\"，比 put / insert 更细腻体贴。常见搭配：tuck a child into bed（给孩子掖好被角）、tuck one's shirt into one's trousers（把衬衫塞进裤腰）、tuck away（收好、藏起）。；近：slip into, tuck away, insert neatly 反：pull out, leave out"
+      },
+      {
+        "term": "in a hurry",
+        "pos": "phr. 介词短语",
+        "meaning": "匆忙地；仓促间（= hurriedly）",
+        "enExample": "Trust is never built in a hurry, no matter how urgent the deadline is.",
+        "zhExample": "无论期限多紧，信任都不可能仓促建立。",
+        "note": "原文 None could be bought in a hurry：含情态动词的被动语态 could be bought，强调\"这些礼物背后需要时间，不可能临时买来\"。固定表达：in no hurry（不急）、be in a hurry to do（急于做）、hurry through（匆匆做完）。；近：hurriedly, in haste, at short notice 反：unhurriedly, at leisure, carefully"
+      },
+      {
+        "term": "embarrassing",
+        "pos": "adj. 形容词",
+        "meaning": "令人不好意思的；略显窘迫的（此处含温情）",
+        "enExample": "It was almost embarrassing how well she remembered the words I had forgotten.",
+        "zhExample": "她连我早已忘记的话都记得，几乎让人不好意思。",
+        "note": "原文 the finest presents are slightly embarrassing to receive：因礼物太懂你、说中了你没说出口的自己，反而有点\"被拆穿\"的羞赧。副词 slightly 把分寸收得很轻。区分：embarrassing（令人窘迫的，修饰事物）vs embarrassed（感到窘迫的，修饰人）；名词 embarrassment。；近：awkward, self-conscious, disconcerting 反：comfortable, composed, indifferent"
+      },
+      {
+        "term": "name",
+        "pos": "v. 动词（非常规用法）",
+        "meaning": "准确说出……的名字；点明、道破、把……认出来",
+        "enExample": "She named the sadness I had been carrying all winter without a word.",
+        "zhExample": "她一字未提，却准确说出了我整个冬天揣着的那份难过。",
+        "note": "原文 They name us more accurately than we name ourselves：由\"给……命名\"引申为\"恰如其分地描述、认出真实的你\"，是全文最精炼的一处动词。搭配：name a feeling（说出一种感受）、name the problem（点破问题所在）、name sb after（以某人给……取名）。；近：identify, describe, pinpoint, call 反：misname, mistake, overlook"
+      },
+      {
+        "term": "outgrow",
+        "pos": "v. 动词（out- + grow）",
+        "meaning": "长大／成熟后不再需要（或不再喜欢）；长得超过",
+        "enExample": "We never really outgrow the stories we were told as children.",
+        "zhExample": "我们其实从未真正走出小时候听过的那些故事。",
+        "note": "原文 we think we have outgrown small comforts：现在完成时，指\"自以为已经长大到不屑于那些小慰藉\"。两类用法：① outgrow a habit / a toy / a phase（摆脱、不再适合）；② outgrow one's clothes / a company（长得穿不下／发展得超出）。out- 前缀表\"超过、胜过\"：outlive, outrun, outlast。；近：move beyond, grow out of, leave behind 反：hold on to, cling to, retain"
+      },
+      {
+        "term": "the very",
+        "pos": "det. 限定词（强调）",
+        "meaning": "正是那一个；恰恰是（= exactly the）",
+        "enExample": "He brought the very book we had talked about the night before.",
+        "zhExample": "他带来的恰恰是前一晚我们聊起的那本书。",
+        "note": "原文 brings the very soup we loved as children：the very + 名词，用来强调\"不多不少、正是记忆里那一碗\"，比 the exact 更有感情温度。另可修饰形容词／副词表极致：the very best（最好的）、at the very moment（就在那一刻）；注意与 very 作副词（very good）区分。；近：exactly the, precisely the, the very same 反：a different, some other"
+      },
+      {
+        "term": "undivided",
+        "pos": "adj. 形容词",
+        "meaning": "全神贯注的；不分心的；完整的",
+        "enExample": "Children can tell at once whether they have your undivided attention.",
+        "zhExample": "孩子一眼就能分辨出你是否真的在专心听他说话。",
+        "note": "原文 an hour of undivided time：un- + divided（被分割的），指\"没有被消息、杂念切碎的一整段时光\"。高频搭配：give sb one's undivided attention（全神贯注地听某人说话）、undivided loyalty（毫无保留的忠诚）。反义词 divided attention 常见于\"边回消息边听人讲话\"的语境。；近：undistracted, wholehearted, unbroken, full 反：divided, distracted, fragmented"
+      },
+      {
+        "term": "sweep away",
+        "pos": "phr. 短语动词",
+        "meaning": "扫走；一扫而空；彻底清除",
+        "enExample": "The decorations were swept away by Monday, but the memory stayed.",
+        "zhExample": "周一时装饰已全部收走，可那份记忆留下了。",
+        "note": "原文 Long after the ribbons are swept away：被动语态，具体的\"把彩带扫走\"，暗喻节日的热闹终会散去。比喻用法：sweep away old habits / doubts / a feeling（一扫而空）。相关：sweep aside（不理会、搁置）、sweep sb off their feet（令某人神魂颠倒）。；近：clear away, carry off, wipe out, dispose of 反：keep, retain, hold on to"
+      }
+    ]
+  }
+}
