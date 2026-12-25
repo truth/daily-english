@@ -1,7 +1,53 @@
 {
   "date": "2026-12-25",
   "title": "每日一词一文",
-  "words": [],
+  "words": [
+    {
+      "word": "apologize",
+      "pos": "v.",
+      "phonetic": "/əˈpɒlədʒaɪz/",
+      "meaning": "道歉；认错",
+      "enExample": "I apologize for the delay; I will send the updated file before five.",
+      "zhExample": "我为延误道歉，五点前会把更新后的文件发给你。",
+      "note": "固定搭配 apologize to sb. for sth. 因某事向某人道歉；名词形式是 apology。"
+    },
+    {
+      "word": "compliment",
+      "pos": "n./v.",
+      "phonetic": "/ˈkɒmplɪmənt/",
+      "meaning": "赞美；恭维",
+      "enExample": "A sincere compliment about her presentation made the whole team smile.",
+      "zhExample": "一句对她演示的真诚赞美让整个团队都笑了。",
+      "note": "和 complement（补充物）只差一个字母；pay someone a compliment 就是夸奖某人。"
+    },
+    {
+      "word": "tactful",
+      "pos": "adj.",
+      "phonetic": "/ˈtæktfl/",
+      "meaning": "得体的；有分寸的",
+      "enExample": "She gave tactful feedback without embarrassing anyone in the meeting.",
+      "zhExample": "她给出了得体的反馈，没有让会上任何人难堪。",
+      "note": "tact（分寸、机敏）+ ful = 说话有分寸的；反义词 tactless（不得体的）。"
+    },
+    {
+      "word": "follow up",
+      "pos": "phr.v.",
+      "phonetic": "/ˈfɒləʊ ʌp/",
+      "meaning": "跟进；后续处理",
+      "enExample": "Please follow up with the client after sending the quote.",
+      "zhExample": "发出报价后请跟进客户。",
+      "note": "follow up with sb. 表示继续联系某人跟进；名词 follow-up 指后续行动或回访。"
+    },
+    {
+      "word": "accountable",
+      "pos": "adj.",
+      "phonetic": "/əˈkaʊntəbl/",
+      "meaning": "负有责任的；需要交代的",
+      "enExample": "Each team member is accountable for their own part of the project.",
+      "zhExample": "每位团队成员都要对自己负责的项目部分担责。",
+      "note": "account（账目、说明）+ able = 需要给出交代的；be accountable for 比 responsible 更强调担责。"
+    }
+  ],
   "essay": {
     "title": "被看见，是最贵的礼物",
     "author": "佚名",
